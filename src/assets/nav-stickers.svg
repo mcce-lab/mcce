@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <title>Navigation illustrations</title>
+  <symbol id="browse" viewBox="0 0 64 64">
+    <path d="M6 48V14Q6 9 11 9H24L30 16H51Q56 16 56 21V48Z" />
+    <path d="M12 40V21H49V40" fill="#fff8e5" />
+    <path d="M18 27H37" stroke-width="3" />
+    <path d="M5 31Q4 28 9 28H55Q61 28 60 33L56 51Q55 55 50 55H13Q9 55 8 51Z" />
+    <path d="M13 34H51" stroke="#fff8e5" stroke-width="3" />
+    <path d="M39 45H49" stroke-width="3" />
+  </symbol>
+  <symbol id="program" viewBox="0 0 64 64">
+    <path d="M5 16L22 8L42 16L59 8V48L42 56L22 48L5 56Z" />
+    <path d="M22 8L42 16V56L22 48Z" fill="#fff8e5" />
+    <path
+      d="M12 42Q9 26 24 31T46 32"
+      fill="none"
+      stroke-dasharray="4 6"
+      stroke-width="3"
+    />
+    <path
+      d="M50 21Q50 27 42 35Q34 27 34 21A8 8 0 0 1 50 21Z"
+      fill="#ff7066"
+      stroke-width="3"
+    />
+    <circle cx="42" cy="21" fill="#171310" r="2.5" stroke="none" />
+  </symbol>
+  <symbol id="resources" viewBox="0 0 64 64">
+    <path
+      d="M20 18V12Q20 8 24 8H40Q44 8 44 12V18"
+      fill="none"
+      stroke-width="6"
+    />
+    <rect height="34" rx="5" width="52" x="6" y="21" />
+    <path d="M5 33V23Q5 17 11 17H53Q59 17 59 23V33Z" />
+    <path d="M12 23H50" stroke="#fff8e5" stroke-width="3" />
+    <g fill="#ffdc58" stroke-width="3">
+      <rect height="13" rx="2" width="9" x="14" y="28" />
+      <rect height="13" rx="2" width="9" x="41" y="28" />
+    </g>
+  </symbol>
+  <symbol id="thesis" viewBox="0 0 64 64">
+    <path d="M11 49V15Q11 7 20 7H52V56H19Q11 56 11 49Z" />
+    <path d="M52 43H19Q11 43 11 50T19 57H52" fill="#fff8e5" />
+    <path d="M20 9V41M52 43V57" />
+    <path d="M28 17H44M28 25H39" stroke="#fff8e5" stroke-width="3" />
+    <path d="M33 44H44V61L38 57L33 61Z" fill="#ffdc58" stroke-width="3" />
+  </symbol>
+  <symbol id="site" viewBox="0 0 64 64">
+    <path
+      d="M18 9H46Q59 9 59 22V35Q59 48 46 48H32L16 58L18 48Q5 48 5 35V22Q5 9 18 9Z"
+    />
+    <path
+      d="M12 22Q12 15 21 15H39"
+      fill="none"
+      stroke="#fff8e5"
+      stroke-width="3"
+    />
+    <path d="M19 30H19.1M32 30H32.1M45 30H45.1" stroke-width="7" />
+  </symbol>
+</svg>

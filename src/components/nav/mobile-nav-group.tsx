@@ -2,6 +2,8 @@ import { ChevronDownIcon } from "lucide-react";
 import { AnimatePresence, m, useReducedMotion } from "motion/react";
 import { useCallback } from "react";
 import { MobileNavRow } from "@/components/nav/mobile-nav-row";
+import { NavLabel } from "@/components/nav/nav-label";
+import { NavSticker } from "@/components/nav/nav-sticker";
 import {
   NAV_GROUP_EXIT_MS,
   NAV_GROUP_TRANSITION,
@@ -12,11 +14,8 @@ import type { NavGroup } from "@/config/navigation";
 import { useDelayedUnmount } from "@/hooks/use-delayed-unmount";
 import { cn } from "@/lib/utils";
 
-const INDEX_PAD_LENGTH = 2;
-
 interface MobileNavGroupProps {
   group: NavGroup;
-  index: number;
   isActive: boolean;
   isExpanded: boolean;
   onNavigate: () => void;
@@ -25,7 +24,6 @@ interface MobileNavGroupProps {
 
 export function MobileNavGroup({
   group,
-  index,
   isActive,
   isExpanded,
   onNavigate,
@@ -33,7 +31,6 @@ export function MobileNavGroup({
 }: MobileNavGroupProps) {
   const shouldReduceMotion = useReducedMotion();
   const shouldRenderPanel = useDelayedUnmount(isExpanded, NAV_GROUP_EXIT_MS);
-  const Icon = group.icon;
   const panelId = `mobile-nav-group-${group.value}`;
 
   const handleToggle = useCallback(
@@ -46,25 +43,18 @@ export function MobileNavGroup({
       <button
         aria-controls={panelId}
         aria-expanded={isExpanded}
-        className="flex w-full items-center gap-3 py-4 text-left"
+        className="nav-trigger group flex w-full items-center gap-3 py-4 text-left"
+        data-active={isActive}
         onClick={handleToggle}
         type="button"
       >
-        <span className="font-head text-muted-foreground text-xs">
-          {String(index + 1).padStart(INDEX_PAD_LENGTH, "0")}
-        </span>
-        <span
-          className={cn(
-            "flex size-9 items-center justify-center rounded border-2 border-black transition-transform duration-300",
-            isExpanded && "scale-110 -rotate-6"
-          )}
-          style={{ backgroundColor: `var(--${group.color})` }}
-        >
-          <Icon className="size-4 text-black" />
-        </span>
+        <NavSticker
+          className="size-10 shrink-0 motion-safe:transition-transform motion-safe:group-aria-expanded:-rotate-6"
+          group={group}
+        />
         <span className="flex min-w-0 flex-1 flex-col">
           <span className="font-head flex items-center gap-2 text-xl">
-            {group.label}
+            <NavLabel group={group} />
             {isActive ? (
               <span className="bg-primary font-head text-primary-foreground rounded border-2 px-1.5 py-0.5 text-[0.625rem] uppercase">
                 Here

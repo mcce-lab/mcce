@@ -1,0 +1,35 @@
+.nav-stroke {
+  position: absolute;
+  inset: auto -0.12em 0.1em;
+  z-index: -1;
+  height: 0.44em;
+  opacity: 0.6;
+  clip-path: polygon(2% 15%, 100% 0, 97% 100%, 0 90%);
+  transform: scaleX(0) rotate(-2deg);
+  transform-origin: left;
+}
+
+.nav-trigger:is(
+    [data-active="true"],
+    [data-popup-open],
+    [aria-expanded="true"],
+    :focus-visible
+  )
+  .nav-stroke {
+  transform: scaleX(1) rotate(-2deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nav-stroke {
+    transition: transform 180ms ease-out;
+  }
+}
+
+.nav-summary {
+  background-color: var(--background);
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--foreground) 9%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 14px 14px;
+}

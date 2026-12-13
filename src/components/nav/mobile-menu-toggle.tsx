@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const BAR_CLASSES =
-  "absolute h-[2px] w-4 rounded-[1px] bg-current transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]";
+  "absolute h-[2px] w-4 rounded-[1px] bg-current motion-safe:transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]";
 
 interface MobileMenuToggleProps {
   isOpen: boolean;
@@ -23,17 +23,17 @@ export function MobileMenuToggle({
       className="size-8 p-0 lg:hidden"
       onClick={onClick}
       size="sm"
-      variant="outline"
     >
       <span
         aria-hidden="true"
         className="relative flex size-4 items-center justify-center"
       >
         <span
-          className={cn(BAR_CLASSES, isOpen ? "rotate-45" : "-translate-y-1")}
+          className={cn(BAR_CLASSES, isOpen ? "rotate-45" : "-translate-y-1.5")}
         />
+        <span className={cn(BAR_CLASSES, isOpen && "scale-x-0")} />
         <span
-          className={cn(BAR_CLASSES, isOpen ? "-rotate-45" : "translate-y-1")}
+          className={cn(BAR_CLASSES, isOpen ? "-rotate-45" : "translate-y-1.5")}
         />
       </span>
     </Button>

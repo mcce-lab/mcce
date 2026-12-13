@@ -11,10 +11,9 @@ export function MobileNavGroups({ onNavigate }: MobileNavGroupsProps) {
 
   return (
     <ul className="flex flex-col">
-      {NAV_GROUPS.map((group, index) => (
+      {NAV_GROUPS.map((group) => (
         <MobileNavGroup
           group={group}
-          index={index}
           isActive={activeGroupValue === group.value}
           isExpanded={expandedValue === group.value}
           key={group.value}
