@@ -4,6 +4,7 @@ import { LINKS_FOLDER_ACTION } from "@/config/links";
 import { formatCount } from "@/lib/drive/format";
 import type { SemesterFolder } from "@/lib/drive/types";
 import { cn } from "@/lib/utils";
+import { FolderRobot } from "./folder-robot";
 
 const FOLDER_LINK_CLASSES = cn(
   "group lift-hit-area relative block rounded-lg pt-6 text-black transition duration-200",
@@ -14,12 +15,14 @@ const FOLDER_LINK_CLASSES = cn(
 interface LinksFolderCardProps {
   color: string;
   folder: SemesterFolder;
+  isFirst: boolean;
   tabLeftPercent: number;
 }
 
 export function LinksFolderCard({
   color,
   folder,
+  isFirst,
   tabLeftPercent,
 }: LinksFolderCardProps) {
   const fill = `var(--${color})`;
@@ -31,6 +34,7 @@ export function LinksFolderCard({
       rel="noopener"
       target="_blank"
     >
+      {isFirst ? <FolderRobot /> : null}
       {/* The ::after reaches 2px past the body's top border. Ending level with the
           border would leave an anti-aliased edge over black, which shows as a
           dark line whenever the hover lift lands on a fractional pixel. */}

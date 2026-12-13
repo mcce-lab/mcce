@@ -25,10 +25,10 @@ export function LinksIntro() {
       </div>
 
       <div className="flex flex-col gap-2 lg:gap-4">
-        <h1 className="font-head text-3xl leading-[1.05] tracking-tight sm:text-4xl lg:text-6xl">
+        <h1 className="font-head text-3xl leading-[1.05] tracking-[-.05em] sm:text-4xl lg:text-6xl">
           {LINKS_TITLE}
           <br />
-          <span className="text-primary">{LINKS_TITLE_HIGHLIGHT}</span>
+          <span className="headline-accent">{LINKS_TITLE_HIGHLIGHT}</span>
         </h1>
         <p className="text-muted-foreground text-sm text-pretty sm:text-base lg:text-lg">
           {PROGRAM_UNIVERSITY_SHORT} {PROGRAM_NAME}

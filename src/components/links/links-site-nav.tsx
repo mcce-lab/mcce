@@ -1,12 +1,19 @@
 import { Link } from "@tanstack/react-router";
+import { PaperPlane } from "@/components/links/paper-plane";
 import { LINKS_SITE_ENTRIES, LINKS_SITE_HEADING } from "@/config/links";
 
 export function LinksSiteNav() {
   return (
-    <nav aria-labelledby="links-site-heading" className="flex flex-col gap-3">
-      <h2 className="font-head text-base" id="links-site-heading">
-        {LINKS_SITE_HEADING}
-      </h2>
+    <nav
+      aria-labelledby="links-site-heading"
+      className="group flex flex-col gap-2"
+    >
+      <div className="flex items-center gap-3">
+        <h2 className="font-head text-base sm:text-xl" id="links-site-heading">
+          {LINKS_SITE_HEADING}
+        </h2>
+        <PaperPlane />
+      </div>
 
       <ul className="grid grid-cols-2 gap-2">
         {LINKS_SITE_ENTRIES.map(({ icon: Icon, label, to }) => (

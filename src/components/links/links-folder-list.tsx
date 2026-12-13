@@ -12,7 +12,7 @@ export function LinksFolderList({ folders }: LinksFolderListProps) {
       <h2 className="sr-only" id="links-folders-heading">
         {LINKS_FOLDERS_HEADING}
       </h2>
-      <ul className="flex flex-col gap-3 lg:gap-5">
+      <ul className="flex flex-col gap-3 pt-9 sm:pt-14 lg:gap-5 lg:pt-20">
         {folders.map((folder, index) => {
           const style = getLinksFolderStyle(index);
 
@@ -21,6 +21,7 @@ export function LinksFolderList({ folders }: LinksFolderListProps) {
               <LinksFolderCard
                 color={style.color}
                 folder={folder}
+                isFirst={index === 0}
                 tabLeftPercent={style.tabLeftPercent}
               />
             </li>

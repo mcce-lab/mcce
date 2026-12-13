@@ -31,7 +31,7 @@ export const LINKS_FOLDER_ACTION = "Opens in Google Drive";
 export const LINKS_SITE_HEADING = "On this site";
 export const LINKS_COURSES_HEADING = "What is in each folder";
 export const LINKS_COURSES_INTRO =
-  "The shared Google Drive folders for MCCE, the two-year M.S. in Computer and Communication Engineering at Lebanese International University. They hold lecture materials, videos, exercises, and past exams.";
+  "Open a semester to find lecture notes, videos, exercises, and past exams by course.";
 
 export const LINKS_SHARE_LABEL = "Share";
 export const LINKS_SHARE_COPIED_LABEL = "Copied";
