@@ -9,9 +9,8 @@ import { AppErrorBoundary } from "@/components/app-error-boundary";
 import { AppHeader } from "@/components/app-header";
 import { DevToolsPanel } from "@/components/dev-tools-panel";
 import { SiteFooter } from "@/components/footer/site-footer";
-import { MarginPattern } from "@/components/margin-pattern";
 import { NotFound } from "@/components/not-found";
-import { PageRails } from "@/components/page-rails";
+import { PageMargins } from "@/components/page-margins";
 import { RecentNodesProvider } from "@/components/providers/recent-nodes-provider";
 import { SavedNodesProvider } from "@/components/providers/saved-nodes-provider";
 import { RouteError } from "@/components/route-error";
@@ -235,8 +234,7 @@ function AppShell({ children }: { children: React.ReactNode }) {
       <AppHeader />
       <div className="flex-1">{children}</div>
       <SiteFooter />
-      <MarginPattern />
-      <PageRails />
+      <PageMargins />
     </div>
   );
 }

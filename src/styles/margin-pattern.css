@@ -1,0 +1,20 @@
+.margin-column {
+  --grid-line: color-mix(in srgb, var(--foreground) 4%, transparent);
+  container-type: inline-size;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-position: center top;
+  background-size: 1.5rem 1.5rem;
+}
+
+.margin-sketches {
+  display: none;
+  opacity: 0.52;
+}
+
+@container (min-width: 7.5rem) {
+  .margin-sketches {
+    display: flex;
+  }
+}

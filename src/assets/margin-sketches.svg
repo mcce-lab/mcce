@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <title>Engineering margin sketches</title>
+  <symbol id="satellite" viewBox="0 0 160 128">
+    <path
+      d="M8 111C58 125 166 33 148 15Q141 8 109 20"
+      stroke-dasharray="4 6"
+      stroke-width="1.5"
+    />
+    <g transform="rotate(-30 79 66)">
+      <path d="M26 61H132V68H26Z" fill="var(--background)" />
+      <rect fill="#bda4f6" height="34" rx="3" width="37" x="12" y="48" />
+      <rect fill="#bda4f6" height="34" rx="3" width="37" x="110" y="48" />
+      <path
+        d="M24 49V81M37 49V81M13 65H48M122 49V81M135 49V81M111 65H146"
+        stroke-width="1.5"
+      />
+      <path d="M73 49V34H86V49M69 82V91H90V82" fill="var(--background)" />
+      <rect fill="#ffb33f" height="41" rx="7" width="39" x="60" y="44" />
+      <rect
+        fill="var(--background)"
+        height="15"
+        rx="3"
+        width="26"
+        x="66"
+        y="50"
+      />
+      <path d="M67 75H75M84 75H90M80 30V15" />
+      <path d="M59 24Q80 56 101 24Z" fill="var(--background)" />
+      <circle cx="80" cy="13" fill="#fd7061" r="3.5" />
+      <path d="M71 7Q80 1 89 7M72 98V104M80 98V113M88 98V104" />
+    </g>
+    <path d="M14 43H26M20 37V49M126 99H138M132 93V105" stroke-width="2" />
+    <circle cx="43" cy="28" fill="currentColor" r="2" />
+  </symbol>
+  <symbol id="period" viewBox="0 0 160 128">
+    <path
+      d="M11 60H152M146 56L152 60L146 64M22 94V15M18 21L22 15L26 21"
+      stroke-width="1.6"
+    />
+    <path d="M40 18V89M112 18V89" stroke-dasharray="3 5" stroke-width="1.3" />
+    <path
+      d="M22 60C34 24 46 24 58 60S82 96 94 60S118 24 130 60Q138 84 148 87"
+      opacity=".65"
+      stroke="#14c5a4"
+      stroke-width="8"
+    />
+    <path
+      d="M22 60C34 24 46 24 58 60S82 96 94 60S118 24 130 60Q138 84 148 87"
+    />
+    <path
+      d="M41 21H65M87 21H111M46 17L41 21L46 25M106 17L111 21L106 25"
+      stroke-width="1.6"
+    />
+    <g fill="currentColor" stroke="none" text-anchor="middle">
+      <text x="76" y="26">T</text>
+      <text x="80" y="114">f = 1 / T</text>
+    </g>
+  </symbol>
+  <symbol id="resistor" viewBox="0 0 160 128">
+    <path d="M9 67V56Q9 50 15 50H145Q151 50 151 44V32" stroke-width="3" />
+    <path
+      d="M29 40Q32 29 47 32L58 36H102L113 32Q130 29 131 44V56Q130 71 113 68L102 64H58L47 68Q29 72 29 56Z"
+      fill="#ffdfa3"
+    />
+    <path
+      d="M47 33V67"
+      stroke="#884320"
+      stroke-linecap="butt"
+      stroke-width="7"
+    />
+    <path d="M64 37V63" stroke="#111" stroke-linecap="butt" stroke-width="7" />
+    <path
+      d="M81 37V63"
+      stroke="#ef3125"
+      stroke-linecap="butt"
+      stroke-width="7"
+    />
+    <path
+      d="M114 33V67"
+      stroke="#d9a122"
+      stroke-linecap="butt"
+      stroke-width="7"
+    />
+    <path d="M47 77V84H114V77" stroke-width="1.5" />
+    <text fill="currentColor" stroke="none" text-anchor="middle" x="80" y="110">
+      1 kΩ ±5%
+    </text>
+  </symbol>
+  <symbol id="receiver" viewBox="0 0 160 128">
+    <path d="M18 115H142M62 113L84 72L109 113Z" fill="var(--background)" />
+    <circle cx="85" cy="79" fill="#ffbe42" r="9" />
+    <path
+      d="M29 57Q79 122 114 17Z"
+      fill="#9fe4dd"
+      transform="rotate(-16 74 50)"
+    />
+    <path d="M33 69L48 21L104 7M48 21L69 38" />
+    <circle cx="48" cy="21" fill="#ffac36" r="6" />
+    <path d="M23 28Q25 6 48 3M33 27Q34 15 47 12M125 61H139M132 54V68" />
+    <path d="M79 104H92M55 114H117" stroke-width="5" />
+  </symbol>
+  <symbol id="byte" viewBox="0 0 160 128">
+    <path d="M10 36H150V70H10Z" fill="#c4a1ff" fill-opacity=".4" />
+    <path
+      d="M27 37V69M45 37V69M62 37V69M80 37V69M97 37V69M115 37V69M132 37V69M10 77V84H150V77"
+      stroke-width="1.5"
+    />
+    <g fill="currentColor" stroke="none" text-anchor="middle">
+      <text x="80" y="24">8 bits</text>
+      <text letter-spacing="6.7" x="83" y="59">01001101</text>
+      <text x="80" y="109">1 byte</text>
+    </g>
+  </symbol>
+  <symbol id="xor" viewBox="0 0 160 128">
+    <path d="M25 39H67M25 69H67M102 54H133" />
+    <path d="M49 24Q92 23 119 54Q92 85 49 84Q73 54 49 24Z" fill="#ffdc58" />
+    <path d="M39 24Q63 54 39 84" />
+    <g fill="currentColor" stroke="none" text-anchor="middle">
+      <text x="14" y="45">1</text>
+      <text x="14" y="75">0</text>
+      <text x="144" y="60">1</text>
+      <text x="80" y="112">XOR</text>
+    </g>
+  </symbol>
+  <symbol id="star" viewBox="0 0 160 128">
+    <path d="M80 56V14M80 56L25 39M80 56L135 39M80 56L48 91M80 56L112 91" />
+    <g fill="var(--background)">
+      <circle cx="80" cy="14" r="8" />
+      <circle cx="25" cy="39" r="8" />
+      <circle cx="135" cy="39" r="8" />
+      <circle cx="48" cy="91" r="8" />
+      <circle cx="112" cy="91" r="8" />
+    </g>
+    <rect fill="#60e6c7" height="26" rx="5" width="30" x="65" y="43" />
+    <path d="M72 52H88M72 60H81" />
+    <text fill="currentColor" stroke="none" text-anchor="middle" x="80" y="120">
+      Star topology
+    </text>
+  </symbol>
+  <symbol id="pulse" viewBox="0 0 160 128">
+    <path
+      d="M11 75H148M23 20V89M83 20V89M143 20V89"
+      stroke-dasharray="3 5"
+      stroke-width="1.4"
+    />
+    <path
+      d="M23 32H53V75H23ZM83 32H113V75H83Z"
+      fill="#ffac36"
+      opacity=".5"
+      stroke="none"
+    />
+    <path d="M9 75H23V32H53V75H83V32H113V75H143V32H152" />
+    <text fill="currentColor" stroke="none" text-anchor="middle" x="80" y="109">
+      50% duty cycle
+    </text>
+  </symbol>
+  <symbol id="rsa-key-pair" viewBox="0 0 160 128">
+    <g transform="rotate(39 80 53)">
+      <path
+        d="M51 47H132L138 53L132 59H124V68H114V59H106V65H96V59H51Z"
+        fill="#60e6c7"
+      />
+      <path d="M25 40L33 32H52L61 41V65L52 74H33L25 66Z" fill="#60e6c7" />
+      <circle cx="40" cy="53" fill="var(--background)" r="7" />
+      <path d="M69 52H89M29 45L37 37H49" stroke-width="1.7" />
+    </g>
+    <g transform="rotate(-39 80 53)">
+      <path
+        d="M100 47H27L21 53L27 59H34V68H44V59H53V65H62V59H100Z"
+        fill="#ffbc4e"
+      />
+      <circle cx="117" cy="53" fill="#ffbc4e" r="21" />
+      <circle cx="121" cy="53" fill="var(--background)" r="7" />
+      <path d="M37 52H86M103 47Q107 37 119 37" stroke-width="1.7" />
+    </g>
+    <path d="M12 51H26M19 44V58M135 51H147M141 45V57" stroke-width="2" />
+    <text fill="currentColor" stroke="none" text-anchor="middle" x="80" y="121">
+      RSA key pair
+    </text>
+  </symbol>
+  <symbol id="neural-net" viewBox="0 0 160 128">
+    <g opacity=".8" stroke-width="1.7">
+      <path
+        d="M21 32L78 14M21 32L78 48M21 32L78 82M21 64L78 14M21 64L78 48M21 64L78 82"
+      />
+      <path d="M78 14L137 48L78 82M78 48H137" />
+    </g>
+    <g fill="#60e6c7">
+      <circle cx="21" cy="32" r="9" />
+      <circle cx="21" cy="64" r="9" />
+    </g>
+    <g fill="#bda4f6">
+      <circle cx="78" cy="14" r="9" />
+      <circle cx="78" cy="48" r="9" />
+      <circle cx="78" cy="82" r="9" />
+    </g>
+    <circle cx="137" cy="48" fill="#ffb33f" r="10" />
+    <text fill="currentColor" stroke="none" text-anchor="middle" x="80" y="118">
+      Neural net
+    </text>
+  </symbol>
+</svg>
