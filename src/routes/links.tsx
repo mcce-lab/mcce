@@ -4,6 +4,7 @@ import { LinksFolderList } from "@/components/links/links-folder-list";
 import { LinksFooter } from "@/components/links/links-footer";
 import { LinksIntro } from "@/components/links/links-intro";
 import { LinksSiteNav } from "@/components/links/links-site-nav";
+import { PageMargins } from "@/components/page-margins";
 import { JsonLd } from "@/components/seo/json-ld";
 import {
   LINKS_META_DESCRIPTION,
@@ -41,9 +42,11 @@ function LinksPage() {
     <div className="relative isolate min-h-dvh shrink-0">
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 opacity-[0.07]"
+        className="absolute inset-0 -z-10 opacity-[0.07] xl:hidden"
         style={DOT_GRID_BACKGROUND}
       />
+
+      <PageMargins />
 
       <main className="mx-auto max-w-lg p-4 pb-8 sm:p-6 lg:flex lg:min-h-dvh lg:max-w-6xl lg:items-center lg:py-10">
         {/* One column in reading order until there is room for two. The second
