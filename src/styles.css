@@ -7,6 +7,12 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@utility headline-accent {
+  color: var(--primary);
+  -webkit-text-stroke: 0.035em var(--border);
+  text-shadow: 0.05em 0.05em var(--border);
+}
+
 @theme inline {
   --font-head: var(--font-head);
   --font-sans: var(--font-sans);

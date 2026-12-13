@@ -7,8 +7,8 @@ import {
 import { useEffect, useRef } from "react";
 import { EYE_SPRING, HEAD_SPRING } from "@/config/study-stack";
 
-export function useStackGaze() {
-  const ref = useRef<HTMLButtonElement>(null);
+export function useStackGaze<T extends Element = HTMLButtonElement>() {
+  const ref = useRef<T | null>(null);
   const reduced = useReducedMotion();
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -23,20 +23,20 @@ export function useStackGaze() {
   const pupilY = useTransform(eyeY, [-1, 1], [-12, 12]);
   const pencil = useTransform(nod, [-1, 1], [-12, 12]);
   useEffect(() => {
-    const button = ref.current;
-    if (!button || reduced) {
+    const element = ref.current;
+    if (element === null || reduced) {
       return;
     }
     let visible = false;
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
     });
-    observer.observe(button);
+    observer.observe(element);
     function handleMove(event: PointerEvent) {
       if (!visible) {
         return;
       }
-      const rect = button?.getBoundingClientRect();
+      const rect = element?.getBoundingClientRect();
       if (!rect) {
         return;
       }

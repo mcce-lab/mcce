@@ -33,9 +33,7 @@ export function HeroSection({ courses, stats }: HeroSectionProps) {
         <h1 className="font-head max-w-xl text-[clamp(3rem,12vw,5rem)] leading-[.98] tracking-[-.055em] md:text-[clamp(3rem,7vw,5.15rem)]">
           The whole <br />
           program, <br />
-          <span className="text-primary [-webkit-text-stroke:0.035em_var(--border)] [text-shadow:.05em_.05em_var(--border)]">
-            indexed.
-          </span>
+          <span className="headline-accent">indexed.</span>
         </h1>
 
         <p className="text-muted-foreground max-w-xl text-base lg:text-lg">
