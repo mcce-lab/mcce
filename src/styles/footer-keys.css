@@ -1,0 +1,111 @@
+.footer-key {
+  outline-offset: 9px;
+  border: 2px solid var(--secondary-foreground);
+  box-shadow:
+    inset 0 3px #ffffff5c,
+    inset 0 -5px #0002,
+    0 5px var(--secondary-foreground);
+}
+
+.footer-key:focus-visible {
+  outline: 2px solid var(--secondary-foreground);
+}
+
+.footer-light {
+  background: color-mix(in srgb, var(--secondary-foreground) 24%, transparent);
+}
+
+.footer-light[data-lit="true"] {
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.footer-note {
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  .footer-key:hover {
+    box-shadow:
+      inset 0 3px #ffffff5c,
+      inset 0 -5px #0002,
+      0 7px var(--secondary-foreground);
+    translate: 0 -2px;
+  }
+}
+
+.footer-key:active {
+  box-shadow:
+    inset 0 3px #0002,
+    0 1px var(--secondary-foreground);
+  translate: 0 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .footer-key {
+    transition:
+      translate 90ms ease,
+      box-shadow 90ms ease;
+  }
+
+  .footer-note {
+    animation: play-note 640ms ease-out;
+  }
+
+  .footer-cap {
+    animation: cap-drop 550ms ease-out;
+  }
+}
+
+@keyframes play-note {
+  0% {
+    translate: -50% 0;
+  }
+  30%,
+  65% {
+    opacity: 1;
+  }
+  100% {
+    rotate: 20deg;
+    translate: 15% -2.75rem;
+  }
+}
+
+@keyframes cap-drop {
+  0% {
+    rotate: -40deg;
+    translate: 0 -100%;
+  }
+  60% {
+    rotate: 7deg;
+    translate: 0 6%;
+  }
+  80% {
+    rotate: -4deg;
+    translate: 0 -8%;
+  }
+}
+
+.footer-wave {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .footer-wave {
+    animation: key-wave 680ms ease-out;
+  }
+}
+
+@keyframes key-wave {
+  from {
+    opacity: 1;
+    clip-path: inset(0 100% 0 0);
+  }
+  50% {
+    opacity: 1;
+    clip-path: inset(0 15% 0 20%);
+  }
+  to {
+    clip-path: inset(0 0 0 100%);
+  }
+}

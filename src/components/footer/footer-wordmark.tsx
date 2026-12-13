@@ -1,29 +1,44 @@
-const WORDMARK_LETTERS = [
-  { char: "M", token: "chart-1" },
-  { char: "C", token: "chart-2" },
-  { char: "C", token: "chart-3" },
-  { char: "E", token: "chart-4" },
-] as const;
+import "@/styles/footer-keys.css";
+import {
+  FOOTER_KEYBOARD_LABEL,
+  FOOTER_KEYS,
+  FOOTER_SUCCESS,
+} from "@/config/footer-keys";
+import { useFooterKeys } from "@/hooks/use-footer-keys";
+import { FooterKey } from "./footer-key";
+import { FooterWave } from "./footer-wave";
 
 export function FooterWordmark() {
+  const { progress, press, isComplete, handlePlay, waveColor } =
+    useFooterKeys();
+
+  const wave = <FooterWave color={waveColor} key={press.count} />;
   return (
     <div
-      aria-hidden="true"
-      className="bg-secondary text-secondary-foreground relative border-y-2"
+      className="bg-secondary text-secondary-foreground relative flex items-center justify-center overflow-clip border-y-2 px-4 py-12 sm:py-14"
+      id="mcce-keys"
     >
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-4 py-8 sm:px-6 sm:py-12">
-        <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-          {WORDMARK_LETTERS.map((letter) => (
-            <span
-              className="lift-hit-area border-secondary-foreground font-head flex size-16 items-center justify-center rounded border-2 text-4xl text-black shadow-[4px_4px_0_0_var(--secondary-foreground)] transition duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--secondary-foreground)] active:translate-x-0.5 active:translate-y-0.5 sm:size-20 sm:text-5xl"
-              key={letter.token}
-              style={{ backgroundColor: `var(--${letter.token})` }}
-            >
-              {letter.char}
-            </span>
-          ))}
-        </div>
+      <div className="hidden max-w-52 min-w-0 -scale-x-100 pl-6 sm:block">
+        {wave}
       </div>
+      <fieldset className="grid w-full max-w-[18.25rem] shrink-0 grid-cols-4 gap-3 sm:max-w-[23rem] sm:gap-4">
+        <legend className="sr-only">{FOOTER_KEYBOARD_LABEL}</legend>
+        {FOOTER_KEYS.map((item, index) => (
+          <FooterKey
+            hasCap={isComplete && index === 0}
+            index={index}
+            isLit={index < progress}
+            item={item}
+            key={item.color}
+            onPlay={handlePlay}
+            pressCount={press.index === index ? press.count : 0}
+          />
+        ))}
+      </fieldset>
+      <div className="hidden max-w-52 min-w-0 pl-6 sm:block">{wave}</div>
+      <span aria-live="polite" className="sr-only">
+        {isComplete ? FOOTER_SUCCESS : null}
+      </span>
     </div>
   );
 }
