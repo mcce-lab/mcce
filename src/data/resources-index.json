@@ -72,7 +72,7 @@
       "prior-theses": 7,
       "integrity": 11
     },
-    "generatedAt": "2026-12-11T11:52:22.255Z",
+    "generatedAt": "2026-12-15T03:07:29.488Z",
     "repoCount": 283,
     "toolCount": 409
   },
@@ -771,7 +771,7 @@
         "kind": "monogram",
         "text": "ZO"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "ok",
       "url": "https://github.com/zotero/citeproc-js"
     },
     {
@@ -9034,7 +9034,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -13666,7 +13666,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "ok",
+      "linkStatus": "redirect",
       "repoId": "google-or-tools"
     },
     {
@@ -15883,7 +15883,7 @@
         "kind": "brand",
         "light": "/resources/icons/tensorboard.svg"
       },
-      "linkStatus": "ok"
+      "linkStatus": "redirect"
     },
     {
       "access": "free",
