@@ -1,7 +1,7 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-15T00:11:08.021Z",
+    "generatedAt": "2026-12-21T13:58:59.819Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
@@ -12,10 +12,10 @@
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
-        "fileCount": 335,
+        "fileCount": 337,
         "folderCount": 84,
         "id": "year2",
-        "totalBytes": 6656896211
+        "totalBytes": 6678003422
       },
       {
         "description": "LIU - MCCE | Second Year, Spring Semester | materials, videos, exercises, and previous exams.",
@@ -39085,6 +39085,43 @@
       "courseCode": "CENG625",
       "courseName": "Cryptography & Advanced Computer Security",
       "depth": 4,
+      "extension": "pdf",
+      "id": "16mWELg0Gap2XSblhbygDjHMYDp_awxCB",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-15T20:16:07.978Z",
+      "name": "Chapter8-alternative.pdf",
+      "parentId": "1ssN5tdQGSzP70-I7B6ABFle7Fe3bxb_t",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+        "1ssN5tdQGSzP70-I7B6ABFle7Fe3bxb_t",
+        "16mWELg0Gap2XSblhbygDjHMYDp_awxCB"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "Lectures",
+        "Chapter 08",
+        "Chapter8-alternative.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 18971464,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/16mWELg0Gap2XSblhbygDjHMYDp_awxCB/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-21T13:58:59.819Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Chapter 08"
+      ],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 4,
       "extension": "mp4",
       "id": "16KkSRRVC_BI7r52lx3wYdBH9c4PXNiXx",
       "kind": "video",
@@ -39187,6 +39224,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1uQJsscs4nVqNv37Vd63gktM5FPv4wtFk/view?usp=drivesdk",
       "firstSeenAt": "2026-08-31T12:24:54.641Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Chapter 07"
+      ],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 4,
+      "extension": "pptx",
+      "id": "1UfL6jkoMAC3hphjeejp6gHAd6cPb6LvW",
+      "kind": "slides",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "modifiedTime": "2026-12-15T20:14:04.502Z",
+      "name": "Chapter7-alternative.pptx",
+      "parentId": "1aB7MjII-qNG6DYj4-LOvvzvGQFtUzTvO",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+        "1aB7MjII-qNG6DYj4-LOvvzvGQFtUzTvO",
+        "1UfL6jkoMAC3hphjeejp6gHAd6cPb6LvW"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "Lectures",
+        "Chapter 07",
+        "Chapter7-alternative.pptx"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 2135747,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/presentation/d/1UfL6jkoMAC3hphjeejp6gHAd6cPb6LvW/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-21T13:58:59.819Z"
     },
     {
       "categoryPath": [
