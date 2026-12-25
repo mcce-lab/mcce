@@ -26,6 +26,8 @@ export interface ReadmeContext {
   /** Folder id to the README doc that lives directly inside it. */
   readmeIds: Map<string, string>;
   semesters: SemesterFolder[];
+  /** Undefined until the thesis kit guide exists in Drive. */
+  thesisKitDocId?: string;
 }
 
 function buildCourses(): Map<string, CourseEntry> {

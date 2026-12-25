@@ -1,5 +1,3 @@
-import { README_NAME_PATTERN } from "./config";
-
 const DRIVE_FILES_ENDPOINT = "https://www.googleapis.com/drive/v3/files";
 const DRIVE_UPLOAD_ENDPOINT =
   "https://www.googleapis.com/upload/drive/v3/files";
@@ -11,8 +9,9 @@ export type ReadmeLookup =
   | { kind: "missing" }
   | { kind: "ambiguous"; names: string[] };
 
-export async function findReadmeDoc(
+export async function findDoc(
   folderId: string,
+  namePattern: RegExp,
   accessToken: string
 ): Promise<ReadmeLookup> {
   const url = new URL(DRIVE_FILES_ENDPOINT);
@@ -33,7 +32,7 @@ export async function findReadmeDoc(
   const { files } = (await res.json()) as {
     files: Array<{ id: string; name: string }>;
   };
-  const matches = files.filter((file) => README_NAME_PATTERN.test(file.name));
+  const matches = files.filter((file) => namePattern.test(file.name));
 
   if (matches.length === 1) {
     return { docId: matches[0].id, kind: "found" };

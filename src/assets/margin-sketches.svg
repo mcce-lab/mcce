@@ -1,12 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg">
   <title>Engineering margin sketches</title>
   <symbol id="satellite" viewBox="0 0 160 128">
-    <path
-      d="M8 111C58 125 166 33 148 15Q141 8 109 20"
-      stroke-dasharray="4 6"
-      stroke-width="1.5"
-    />
     <g transform="rotate(-30 79 66)">
+      <ellipse
+        cx="79.5"
+        cy="64.5"
+        pathLength="390"
+        rx="86"
+        ry="31"
+        stroke-dasharray="4 6"
+        stroke-width="1.5"
+      />
       <path d="M26 61H132V68H26Z" fill="var(--background)" />
       <rect fill="#bda4f6" height="34" rx="3" width="37" x="12" y="48" />
       <rect fill="#bda4f6" height="34" rx="3" width="37" x="110" y="48" />

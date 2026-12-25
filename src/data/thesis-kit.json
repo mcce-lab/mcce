@@ -2,10 +2,10 @@
   "license": "Apache-2.0",
   "pluginName": "thesis",
   "release": {
-    "name": "v0.6.0: The reference check",
-    "publishedAt": "2026-12-14T16:32:16Z",
-    "tag": "v0.6.0",
-    "url": "https://github.com/mcce-lab/agentic-thesis-kit/releases/tag/v0.6.0"
+    "name": "v0.7.1: Tracked changes that belong together",
+    "publishedAt": "2026-12-23T00:54:58Z",
+    "tag": "v0.7.1",
+    "url": "https://github.com/mcce-lab/agentic-thesis-kit/releases/tag/v0.7.1"
   },
   "skills": [
     {
@@ -63,6 +63,12 @@
       "startsFrom": "finished drafts"
     },
     {
+      "description": "Take in a thesis report the students already have, and answer their supervisor's notes on it, in a workspace made by agentic-thesis-kit (Windows with desktop Word). Use when students bring a Word report to fix or improve (\"we wrote up to Chapter 4\", \"our doctor sent notes\", \"fix my report\", \"apply these comments\", \"accept the tracked changes\", \"make my citations and captions automatic\", \"what changed since the last version\"), and for any change to a chapter that is already in the report. Says what state the report is in, turns typed citations, captions and numbers into ones Word keeps up to date, applies agreed edits in place, and gives a before-and-after table for the supervisor. Never changes the original file, and never applies an edit the students did not agree to.",
+      "givesYou": "the state the report is in and what to do in which order; the template's styles; typed citations, captions and numbers turned into ones Word keeps up to date; the agreed edits applied in place, with a before-and-after table for the supervisor. The original file is never changed",
+      "name": "revise",
+      "startsFrom": "a Word report written without the kit, or the supervisor's notes on a chapter already in the report"
+    },
+    {
       "description": "Keep what the supervisor says and sends, in a workspace made by agentic-thesis-kit. Use after a meeting, an email, a message, a voice note or a report returned with comments (\"the supervisor said ...\", \"here are my meeting notes\", \"he sent the chapter back\"), and before one (\"prepare for the meeting\", \"what do we send\"). Writes one dated record per exchange, turns decisions into rules the other skills follow (each with its scope, check and source), keeps the questions and the actions, and drafts what to send. Never sends anything and never adds a rule the students did not agree to.",
       "givesYou": "one record per exchange, the open questions and actions, and feedback turned into rules the other skills follow; before a meeting, what to send and a draft message for the students to send",
       "name": "supervisor",
@@ -87,5 +93,5 @@
       "startsFrom": "the computer"
     }
   ],
-  "version": "0.6.0"
+  "version": "0.7.1"
 }

@@ -28,6 +28,8 @@ import {
   sitePage,
   sourceHolds,
 } from "./sections";
+import { THESIS_STUDY_TIPS } from "./thesis-kit-config";
+import { thesisSupportSection } from "./thesis-kit-sections";
 import type { ReadmeDoc } from "./types";
 
 const STUDY_TIPS = [
@@ -79,6 +81,7 @@ export function buildCourseDoc(
   folder: DriveNode
 ): ReadmeDoc {
   const { code } = course;
+  const isThesis = course.kind === "thesis";
   const stats = computeCourseStats(filesUnder(ctx, folder.id));
   const coursePage = sitePage(
     `/course/${code}`,
@@ -95,6 +98,7 @@ export function buildCourseDoc(
     ),
     heading(2, "Quick links"),
     quickLinksTable(code, folder.id, stats),
+    isThesis ? thesisSupportSection(ctx) : "",
     aboutSection(course),
     heading(2, "Before and after this course"),
     requirementsTable(ctx, course),
@@ -102,7 +106,7 @@ export function buildCourseDoc(
     examsSection(code, stats),
     heading(2, "How to use this folder"),
     list([
-      ...STUDY_TIPS,
+      ...(isThesis ? THESIS_STUDY_TIPS : STUDY_TIPS),
       `Short on time? The ${sitePage(`/course/${code}`, "course page")} previews files in the browser, so there is nothing to download.`,
     ]),
     heading(2, "Find your way around"),
