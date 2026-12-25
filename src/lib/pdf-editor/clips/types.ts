@@ -2,10 +2,7 @@ import type { Box, OpenFile } from "../types";
 
 /** The corner of the pages a card keeps to as the space around it changes. */
 export type ClipCorner =
-  | "bottom-left"
-  | "bottom-right"
-  | "top-left"
-  | "top-right";
+  "bottom-left" | "bottom-right" | "top-left" | "top-right";
 
 /** Where a card sits: how far its nearest corner is from the same corner of
  * the pages, and how wide it is. Its height follows from its picture. */

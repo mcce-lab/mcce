@@ -3,12 +3,7 @@ import type { CourseContribution } from "@/lib/gpa/contribution";
 import type { GpaTotals, Projection, TargetOutcome } from "@/lib/gpa/types";
 
 export type GpaExportSection =
-  | "summary"
-  | "courses"
-  | "chart"
-  | "contribution"
-  | "projection"
-  | "target";
+  "summary" | "courses" | "chart" | "contribution" | "projection" | "target";
 
 export type GpaExportSections = Record<GpaExportSection, boolean>;
 

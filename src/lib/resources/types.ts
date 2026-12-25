@@ -54,13 +54,7 @@ export type ThesisStageId =
 export type ThesisTerm = "A" | "B";
 
 export type Platform =
-  | "web"
-  | "desktop"
-  | "cli"
-  | "library"
-  | "dataset"
-  | "service"
-  | "reference";
+  "web" | "desktop" | "cli" | "library" | "dataset" | "service" | "reference";
 
 export interface Resource {
   access: AccessBadge;
@@ -124,11 +118,7 @@ export type RepoDomainGroupId = "backbone" | "track";
 export type ReuseClass = "permissive" | "weak-copyleft" | "copyleft" | "check";
 
 export type MaintenanceState =
-  | "active"
-  | "steady"
-  | "dormant"
-  | "archived"
-  | "unverified";
+  "active" | "steady" | "dormant" | "archived" | "unverified";
 
 export interface Repository {
   courses?: string[];

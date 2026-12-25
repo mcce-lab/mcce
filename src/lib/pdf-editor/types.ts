@@ -91,15 +91,7 @@ export interface PaneLock {
 
 /** The short tag a tab carries for what its file is for. */
 export type FileChip =
-  | "book"
-  | "ex"
-  | "exam"
-  | "hw"
-  | "lab"
-  | "lec"
-  | "quiz"
-  | "sheet"
-  | "sol";
+  "book" | "ex" | "exam" | "hw" | "lab" | "lec" | "quiz" | "sheet" | "sol";
 
 /** How a tab names its file: a tag for what it is, and a short name. */
 export interface TabLabel {
@@ -409,10 +401,7 @@ export interface PageNavigation {
 
 /** Which corner of a selected markup's frame a resize drag has hold of. */
 export type FrameCorner =
-  | "bottom-left"
-  | "bottom-right"
-  | "top-left"
-  | "top-right";
+  "bottom-left" | "bottom-right" | "top-left" | "top-right";
 
 /** Which side of a text box a resize drag has hold of. */
 export type TextBoxEdge = "left" | "right";
