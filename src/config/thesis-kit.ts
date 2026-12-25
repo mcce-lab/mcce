@@ -11,7 +11,7 @@ import type {
 /**
  * Copy for /thesis/kit. Every claim here comes from the kit's repository
  * (README, CHANGELOG, docs/design.md, docs/decisions.md, ACCESSIBILITY.md,
- * the skills and the LIU pack) as of v0.5.1, read 2026-12-11. The version,
+ * the skills and the LIU pack) as of v0.7.1, read 2026-12-26. The version,
  * the release, and the skill list are not here: they come from
  * src/data/thesis-kit.json, which a scheduled sync keeps current.
  */
@@ -128,7 +128,7 @@ export const THESIS_KIT_ORDER = [
 export const THESIS_KIT_HERO = {
   badge: "THESIS KIT",
   description:
-    "agentic-thesis-kit is a set of agent skills and a Claude Code plugin that take a thesis from the first idea to the finished report, written in the university's own Word template. Every step ends with a check, and the choices stay with you.",
+    "agentic-thesis-kit is a set of agent skills and a Claude Code plugin that take a thesis from the first idea to the finished report, written in the university's own Word template, or revise the report you already have. Every step ends with a check, and the choices stay with you.",
   highlight: "to the finished report.",
   installLabel: "Install",
   releaseNotesLabel: "Release notes",
@@ -172,14 +172,15 @@ export const THESIS_KIT_START_POINTS: ThesisKitStartPoint[] = [
     skills: ["write", "report"],
   },
   {
-    detail: "The report you already have, brought in and audited.",
+    detail:
+      "Your Word file, read to say what state it is in and what to do in which order, then revised in a copy: the template's styles, live citations and captions, and your supervisor's notes answered.",
     entry: "I have a report to fix",
-    skills: ["report"],
+    skills: ["revise", "audit"],
   },
 ];
 
 export const THESIS_KIT_START_NOTE =
-  "`/thesis:start` asks where you are, which program pack to use, and which part is under way, then sets up the workspace for that point.";
+  "`/thesis:start` asks where you are, which program pack to use, and which part is under way, then sets up the workspace for that point. For a report you already have, `/thesis:revise` then asks for the Word file and the supervisor's notes in whatever form you have them: comments in the file, an email, or a photo. Close the report in Word while the kit works on it.";
 
 /** The guide's stages, with the skills that help at each one. */
 export const THESIS_KIT_STAGES: ThesisKitStage[] = [
@@ -213,10 +214,17 @@ export const THESIS_KIT_STAGES: ThesisKitStage[] = [
   },
   {
     guideSection: THESIS_GUIDE_SECTIONS.template,
-    note: "Drafts placed in the department template by Word, then audited against it.",
+    note: "Drafts placed in the department template by Word, then audited against it, with every reference and cited sentence checked against its source.",
     part: BOTH_PARTS,
-    skills: ["report"],
+    skills: ["report", "audit"],
     title: "Build the report",
+  },
+  {
+    guideSection: THESIS_GUIDE_SECTIONS.template,
+    note: "A report written without the kit brought in line with the template, and the supervisor's notes answered with edits you agree to.",
+    part: BOTH_PARTS,
+    skills: ["revise"],
+    title: "Revise the report",
   },
   {
     guideSection: THESIS_GUIDE_SECTIONS.howItWorks,
@@ -243,7 +251,7 @@ export const THESIS_KIT_SETUP_PROMPT: ThesisKitCommand = {
     "",
     "1. Check this computer and tell me what you find:",
     "   - Windows",
-    "   - desktop Microsoft Word (Microsoft 365, or Office 2016 or later), not Word for the web",
+    "   - desktop Microsoft Word (the kit is tested with Microsoft 365; Office 2016 or later should work but is untested), not Word for the web",
     "   - Python 3.11 or later, with the py launcher (py --version)",
     "   - Git for Windows (recommended, not required)",
     "   For anything missing, tell me where to get it, wait until I have installed it, then check again.",
@@ -312,7 +320,7 @@ export const THESIS_KIT_INSTALL_COPY = {
   pluginTitle: "1. Install the plugin",
   terminalIntro: "Or from PowerShell, in two steps:",
   update:
-    "A workspace made by an earlier version keeps working. When it is older than the kit, `/thesis:status` suggests `kit.py update`: `update --dry-run` shows what it would add, and `update --set-version --brief` adds it.",
+    "A workspace made by an earlier version keeps working. When it is older than the kit, `/thesis:status` suggests `kit.py update`: `update --dry-run` shows what it would add, and `update --set-version --brief` adds it and rewrites the workspace's `AGENTS.md`, keeping the old one in `.cache/`.",
   updateTitle: "Update",
 } as const;
 
@@ -323,6 +331,7 @@ export const THESIS_KIT_ENGINE_SKILLS = [
   "literature",
   "audit",
   "report",
+  "revise",
   "supervisor",
   "progress",
   "experiments",
@@ -352,12 +361,22 @@ export const THESIS_KIT_CHECKS: ThesisNamedItem[] = [
   },
   {
     detail:
+      "Before the report goes to your supervisor, every entry of its reference list is checked: its link, its DOI, and its record. Every cited sentence is listed with what was found in its source. The dated report shows the correct items too.",
+    title: "The report's references, one by one",
+  },
+  {
+    detail:
       "The report engine drives desktop Word, so every style, caption, cross-reference, and reference is Word's own. The report is then audited against the template, with PDF pages to look at.",
     title: "Built by Word, then audited",
   },
   {
     detail:
-      "The kit works in a copy and never changes the template. In Claude Code, a hook keeps the template, the report snapshots, and the recorded runs read-only.",
+      "Your original file is never changed. You see each edit before it is made, nothing is saved if any other text would change, and a before-and-after table shows your supervisor how each note was answered.",
+    title: "Only the edits you agreed to",
+  },
+  {
+    detail:
+      "The kit works in a copy and never changes the template. In Claude Code, a hook keeps the template, the report snapshots, the files your supervisor returned, and the recorded runs read-only.",
     title: "The template stays read-only",
   },
 ];
@@ -411,7 +430,7 @@ export const THESIS_KIT_PRIVACY: ThesisNamedItem[] = [
   },
   {
     detail:
-      "Scholarly services get a generic client name that names the kit, never your name or email. Their answers are cached in the workspace, so asking again is free and works offline.",
+      "Scholarly services, and the pages your references link to, get a generic client name that names the kit, never your name or email. Their answers are cached in the workspace, so asking again is free and works offline.",
     title: "No personal data to outside services",
   },
   {
@@ -429,7 +448,7 @@ export const THESIS_KIT_PRIVACY: ThesisNamedItem[] = [
 export const THESIS_KIT_LIMITS: ThesisNamedItem[] = [
   {
     detail:
-      "The report module drives desktop Microsoft Word on Windows. macOS, Linux, and Word for the web are not supported. It is tested on Microsoft 365 Word on Windows 11.",
+      "The report module drives desktop Microsoft Word on Windows. macOS, Linux, and Word for the web are not supported. It is tested with Microsoft 365 Word on Windows 11. Office 2016 or later should work but is untested.",
     title: "Windows and desktop Word only",
   },
   {
@@ -454,8 +473,18 @@ export const THESIS_KIT_LIMITS: ThesisNamedItem[] = [
   },
   {
     detail:
-      "A report already placed in one template cannot be moved into a newer one yet.",
-    title: "No template migration",
+      "Chapters can be written out of a report and placed in a fresh copy of the template. Moving a report from one university template to a newer one this way has not been tried yet.",
+    title: "Changing templates is untested",
+  },
+  {
+    detail:
+      "Citations made with Zotero, Mendeley, EndNote, or Word stay with that program unless you hand them to the kit. While they do, the kit's reference checks cannot see them.",
+    title: "Reference managers stay separate",
+  },
+  {
+    detail:
+      "Equations, and numbers typed in footnotes or text boxes, are not changed for you. The kit lists what each typed number should be, and you correct it in Word.",
+    title: "Some fixes are by hand",
   },
 ];
 
@@ -469,6 +498,7 @@ export const THESIS_KIT_DEMO = {
     "Chapter 1 in the kit's draft format",
     "Supervisor records, the rules they became, and a weekly progress summary",
     "A pilot experiment on synthetic data: ten recorded runs, one failed and kept, a results table, and figures made from the runs",
+    "The reference check of a report with Chapter 1 placed: 5 references and 14 claims read against their sources",
   ],
 } as const;
 
@@ -518,7 +548,7 @@ export const THESIS_KIT_FAQ: ThesisKitQuestion[] = [
   },
   {
     answer:
-      "No. The kit never sends anything: it drafts messages and you send them. Scholarly services are called with a generic client name and no personal data, and their answers are cached in your workspace.",
+      "No. The kit never sends anything: it drafts messages and you send them. Scholarly services and the pages your references link to are called with a generic client name and no personal data, and their answers are cached in your workspace.",
     question: "Does it send my thesis anywhere?",
   },
   {
@@ -554,7 +584,7 @@ export const THESIS_KIT_LINK_LABEL = "Thesis kit";
 /** Shown on the guide and the resources page, which link here. */
 export const THESIS_KIT_CALLOUT = {
   linkLabel: "See the thesis kit",
-  text: "agentic-thesis-kit is a set of Claude Code skills for this project. It checks topic ideas, finds and verifies sources, drafts chapters from checked sources, records experiments, and builds the report in LIU's Word template. The choices stay with you.",
+  text: "agentic-thesis-kit is a set of Claude Code skills for this project. It checks topic ideas, finds and verifies sources, drafts chapters from checked sources, records experiments, and builds the report in LIU's Word template or revises the one you have. The choices stay with you.",
   title: "The thesis kit",
 } as const;
 

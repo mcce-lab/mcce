@@ -89,7 +89,7 @@ export const STATIC_PAGES: StaticPage[] = [
   },
   {
     changefreq: "weekly",
-    lastmod: "2026-12-11",
+    lastmod: "2026-12-26",
     path: THESIS_KIT_PATH,
     priority: "0.7",
   },
