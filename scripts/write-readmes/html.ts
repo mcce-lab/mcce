@@ -16,11 +16,11 @@ export function link(href: string, text: string): string {
 }
 
 export function heading(level: 1 | 2 | 3, html: string): string {
-  return `<h${level}>${html}</h${level}>`;
+  return `<h${level} style="margin-top:18pt;margin-bottom:6pt">${html}</h${level}>`;
 }
 
 export function paragraph(html: string): string {
-  return `<p>${html}</p>`;
+  return `<p style="margin-top:6pt;margin-bottom:6pt">${html}</p>`;
 }
 
 export function list(items: string[]): string {
@@ -30,12 +30,24 @@ export function list(items: string[]): string {
 const TABLE_OPEN =
   '<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%">';
 
-export function table(rows: string[][], header?: string[]): string {
+function widthAttribute(widths: readonly number[] | undefined, index: number) {
+  return widths ? ` width="${widths[index]}"` : "";
+}
+
+/** `widths` are in pixels; without them Drive makes every column equal. */
+export function table(
+  rows: string[][],
+  header?: string[],
+  widths?: readonly number[]
+): string {
   const head = header
-    ? `<tr>${header.map((cell) => `<td style="background:#eeeeee"><b>${cell}</b></td>`).join("")}</tr>`
+    ? `<tr>${header.map((cell, i) => `<td${widthAttribute(widths, i)} style="background:#eeeeee"><b>${cell}</b></td>`).join("")}</tr>`
     : "";
   const body = rows
-    .map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join("")}</tr>`)
+    .map(
+      (row) =>
+        `<tr>${row.map((cell, i) => `<td${widthAttribute(widths, i)}>${cell}</td>`).join("")}</tr>`
+    )
     .join("");
   return `${TABLE_OPEN}${head}${body}</table>`;
 }
@@ -43,6 +55,21 @@ export function table(rows: string[][], header?: string[]): string {
 /** A one-cell shaded table, the closest a converted Doc gets to a callout box. */
 export function callout(html: string): string {
   return `${TABLE_OPEN}<tr><td style="background:#fff4cc">${html}</td></tr></table>`;
+}
+
+const INLINE_CODE = /`([^`]+)`/gu;
+
+export function code(text: string): string {
+  return `<span style="font-family:'Courier New'">${escapeHtml(text)}</span>`;
+}
+
+/** Turns backticked parts into monospace text; the rest is taken as HTML. */
+export function codeText(html: string): string {
+  return html.replaceAll(INLINE_CODE, (_match, text: string) => code(text));
+}
+
+export function codeBlock(lines: readonly string[]): string {
+  return `${TABLE_OPEN}<tr><td style="background:#f3f3f3">${lines.map(code).join("<br>")}</td></tr></table>`;
 }
 
 export function wrapDocument(body: string): string {

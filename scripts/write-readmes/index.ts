@@ -3,12 +3,19 @@ import { resolve } from "node:path";
 import { DRIVE_SOURCES } from "../../src/config/sources";
 import type { DriveIndex } from "../../src/lib/drive/types";
 import { DRIVE_WRITE_SCOPE, getAccessToken } from "../sync-drive/auth";
+import { README_NAME_PATTERN } from "./config";
+import type { ReadmeContext } from "./context";
 import { buildReadmeContext, findCourseFolder } from "./context";
 import { buildCourseDoc } from "./course-doc";
-import { findReadmeDoc } from "./drive-docs";
+import { findDoc } from "./drive-docs";
 import { buildLectureVideoDocs } from "./lecture-videos-doc";
 import { buildRootDoc } from "./root-doc";
 import { buildSemesterDoc } from "./semester-doc";
+import {
+  THESIS_KIT_DOC_COURSE,
+  THESIS_KIT_DOC_PATTERN,
+} from "./thesis-kit-config";
+import { buildThesisKitDoc } from "./thesis-kit-doc";
 import type { ReadmeDoc } from "./types";
 import { writeDocs } from "./write";
 
@@ -31,7 +38,9 @@ async function discoverReadmes(
 ): Promise<Map<string, string>> {
   const folders = readmeFolders(index);
   const lookups = await Promise.all(
-    folders.map((folder) => findReadmeDoc(folder.id, accessToken))
+    folders.map((folder) =>
+      findDoc(folder.id, README_NAME_PATTERN, accessToken)
+    )
   );
   const ids = new Map<string, string>();
   lookups.forEach((lookup, i) => {
@@ -46,15 +55,19 @@ async function discoverReadmes(
   return ids;
 }
 
-function buildAllDocs(
-  index: DriveIndex,
-  readmeIds: Map<string, string>
-): ReadmeDoc[] {
-  const ctx = buildReadmeContext(
-    index.nodes,
-    index.meta.generatedAt,
-    readmeIds
-  );
+async function discoverThesisKitDoc(
+  ctx: ReadmeContext,
+  accessToken: string
+): Promise<string | undefined> {
+  const folder = findCourseFolder(ctx, THESIS_KIT_DOC_COURSE);
+  if (!folder) {
+    return;
+  }
+  const lookup = await findDoc(folder.id, THESIS_KIT_DOC_PATTERN, accessToken);
+  return lookup.kind === "found" ? lookup.docId : undefined;
+}
+
+function buildAllDocs(ctx: ReadmeContext): ReadmeDoc[] {
   const courseDocs = [...ctx.courses.values()].flatMap((course) => {
     const folder = findCourseFolder(ctx, course.code);
     return folder ? [buildCourseDoc(ctx, course, folder)] : [];
@@ -64,16 +77,24 @@ function buildAllDocs(
     ...ctx.semesters.map((semester) => buildSemesterDoc(ctx, semester)),
     ...courseDocs,
     ...buildLectureVideoDocs(ctx),
+    ...buildThesisKitDoc(ctx),
   ];
 }
 
 async function main(): Promise<void> {
   const shouldApply = process.argv[2] === "apply";
+  const nameFilter = process.argv[3] ?? "";
   const index = JSON.parse(readFileSync(INDEX_PATH, "utf8")) as DriveIndex;
   const accessToken = await getAccessToken(DRIVE_WRITE_SCOPE);
 
   const readmeIds = await discoverReadmes(index, accessToken);
-  const docs = buildAllDocs(index, readmeIds);
+  const ctx = buildReadmeContext(
+    index.nodes,
+    index.meta.generatedAt,
+    readmeIds
+  );
+  ctx.thesisKitDocId = await discoverThesisKitDoc(ctx, accessToken);
+  const docs = buildAllDocs(ctx).filter((doc) => doc.name.includes(nameFilter));
   const missing = docs.filter((doc) => !doc.docId);
 
   console.log(
