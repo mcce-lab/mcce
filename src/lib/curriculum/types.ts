@@ -1,9 +1,7 @@
 export type CurriculumTerm = "fall" | "spring" | "summer";
 export type CurriculumCourseKind = "course" | "lab" | "thesis";
 export type CurriculumRequirementCategory =
-  | "core"
-  | "major-requirement"
-  | "major-elective";
+  "core" | "major-requirement" | "major-elective";
 
 export interface CurriculumCourse {
   code: string;

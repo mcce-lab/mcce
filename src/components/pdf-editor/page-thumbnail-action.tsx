@@ -9,10 +9,7 @@ type ButtonPointerEvent = Parameters<
 >[0];
 
 type ThumbnailCorner =
-  | "bottom-left"
-  | "bottom-right"
-  | "top-left"
-  | "top-right";
+  "bottom-left" | "bottom-right" | "top-left" | "top-right";
 
 const CORNER_CLASS: Record<ThumbnailCorner, string> = {
   "bottom-left": "-bottom-1 -left-2",
