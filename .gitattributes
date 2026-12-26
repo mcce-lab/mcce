@@ -1,0 +1,2 @@
+# Biome and some tests expect LF, and Git for Windows checks files out as CRLF by default.
+* text=auto eol=lf
