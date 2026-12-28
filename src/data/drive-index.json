@@ -1,7 +1,7 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-21T13:58:59.819Z",
+    "generatedAt": "2026-12-28T15:21:10.609Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
@@ -12,10 +12,10 @@
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
-        "fileCount": 337,
+        "fileCount": 338,
         "folderCount": 84,
         "id": "year2",
-        "totalBytes": 6678003422
+        "totalBytes": 6678016817
       },
       {
         "description": "LIU - MCCE | Second Year, Spring Semester | materials, videos, exercises, and previous exams.",
@@ -29935,11 +29935,41 @@
       "courseName": "Master Thesis Project (Part I)",
       "depth": 2,
       "extension": null,
+      "id": "1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-25T23:31:46.963Z",
+      "name": "Thesis Kit Guide",
+      "parentId": "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
+        "1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG695A - Master Thesis Project (Part I)",
+        "Thesis Kit Guide"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 13395,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY/edit?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T15:21:10.609Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG695A",
+      "courseName": "Master Thesis Project (Part I)",
+      "depth": 2,
+      "extension": null,
       "id": "1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U",
       "kind": "doc",
       "materialType": "assignment",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:30.662Z",
+      "modifiedTime": "2026-12-25T23:29:55.104Z",
       "name": "README (CENG695A Master Thesis Project (Part I))",
       "parentId": "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
       "pathIds": [

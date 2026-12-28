@@ -4,8 +4,14 @@
     <title>MCCE: recently added</title>
     <link>https://mcce.khaledsaeed.tech/recent</link>
     <description>Material added to the MCCE index, updated weekly.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 13:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:21:10 GMT</lastBuildDate>
     <atom:link href="https://mcce.khaledsaeed.tech/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CENG695A: Thesis Kit Guide</title>
+      <link>https://mcce.khaledsaeed.tech/browse/1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa?file=1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY</link>
+      <guid isPermaLink="false">1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY</guid>
+      <pubDate>Mon, 28 Dec 2026 15:21:10 GMT</pubDate>
+    </item>
     <item>
       <title>CENG625: Chapter7-alternative.pptx</title>
       <link>https://mcce.khaledsaeed.tech/browse/1aB7MjII-qNG6DYj4-LOvvzvGQFtUzTvO?file=1UfL6jkoMAC3hphjeejp6gHAd6cPb6LvW</link>
@@ -298,12 +304,6 @@
       <title>CENG646: Recording-Set5-2022-Part2.mp4</title>
       <link>https://mcce.khaledsaeed.tech/browse/1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT?file=1WA9lQkaX7KaZrP2MMkN2TriCsFmEDkQt</link>
       <guid isPermaLink="false">1WA9lQkaX7KaZrP2MMkN2TriCsFmEDkQt</guid>
-      <pubDate>Mon, 09 Nov 2026 16:49:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CENG646: Recording-Set5-2022-Part3.mp4</title>
-      <link>https://mcce.khaledsaeed.tech/browse/1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT?file=1mtjTc80wllaFzZGbECShDpguKEW6pTiv</link>
-      <guid isPermaLink="false">1mtjTc80wllaFzZGbECShDpguKEW6pTiv</guid>
       <pubDate>Mon, 09 Nov 2026 16:49:31 GMT</pubDate>
     </item>
   </channel>
