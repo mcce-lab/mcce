@@ -1,14 +1,14 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-28T23:42:31.757Z",
+    "generatedAt": "2026-12-28T23:54:17.321Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
-        "fileCount": 683,
+        "fileCount": 687,
         "folderCount": 201,
         "id": "year1",
-        "totalBytes": 14608314578
+        "totalBytes": 14608317040
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
@@ -37,7 +37,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:28.597Z",
+      "modifiedTime": "2026-12-28T23:46:58.652Z",
       "name": "README (start here)",
       "parentId": "15A8bxA33GichTPcZkyXxaZnP_dRyryTq",
       "pathIds": [
@@ -115,7 +115,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:34.903Z",
+      "modifiedTime": "2026-12-28T23:47:18.992Z",
       "name": "README (First Year, Spring Semester)",
       "parentId": "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
       "pathIds": [
@@ -283,7 +283,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:31.706Z",
+      "modifiedTime": "2026-12-28T23:47:15.867Z",
       "name": "README (First Year, Fall Semester)",
       "parentId": "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
       "pathIds": [
@@ -418,6 +418,36 @@
       "courseCode": "EENG587",
       "courseName": "Wireless Communication",
       "depth": 2,
+      "extension": null,
+      "id": "1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:41.057Z",
+      "name": "README (EENG587 Wireless Communication)",
+      "parentId": "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "README (EENG587 Wireless Communication)"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 7788,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 2,
       "extension": "pdf",
       "id": "1AGyaOB2rspSSVMt0YSndMEiUGX-JZnqi",
       "kind": "pdf",
@@ -442,36 +472,6 @@
       "termLabel": "Spring 2025-2026",
       "webViewLink": "https://drive.google.com/file/d/1AGyaOB2rspSSVMt0YSndMEiUGX-JZnqi/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "EENG587",
-      "courseName": "Wireless Communication",
-      "depth": 2,
-      "extension": null,
-      "id": "1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:14.557Z",
-      "name": "README (EENG587 Wireless Communication)",
-      "parentId": "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
-        "1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "EENG587 - Wireless Communication",
-        "README (EENG587 Wireless Communication)"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 7788,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -598,6 +598,36 @@
       "courseCode": "CENG675",
       "courseName": "Multimedia Networks",
       "depth": 2,
+      "extension": null,
+      "id": "1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:42.062Z",
+      "name": "README (CENG675 Multimedia Networks)",
+      "parentId": "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "README (CENG675 Multimedia Networks)"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 7590,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 2,
       "extension": "pdf",
       "id": "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq",
       "kind": "pdf",
@@ -622,36 +652,6 @@
       "termLabel": "Spring 2017-2018",
       "webViewLink": "https://drive.google.com/file/d/1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG675",
-      "courseName": "Multimedia Networks",
-      "depth": 2,
-      "extension": null,
-      "id": "1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:17.881Z",
-      "name": "README (CENG675 Multimedia Networks)",
-      "parentId": "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
-        "1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG675 - Multimedia Networks",
-        "README (CENG675 Multimedia Networks)"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 7590,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -778,6 +778,36 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 2,
+      "extension": null,
+      "id": "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0",
+      "kind": "doc",
+      "materialType": "lab",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:46:12.396Z",
+      "name": "README (CENG566L Machine Learning Laboratory)",
+      "parentId": "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "README (CENG566L Machine Learning Laboratory)"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 7043,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 2,
       "extension": "pdf",
       "id": "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ",
       "kind": "pdf",
@@ -802,36 +832,6 @@
       "termLabel": "Spring 2023-2024",
       "webViewLink": "https://drive.google.com/file/d/1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG566L",
-      "courseName": "Machine Learning Laboratory",
-      "depth": 2,
-      "extension": null,
-      "id": "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0",
-      "kind": "doc",
-      "materialType": "lab",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:25.065Z",
-      "name": "README (CENG566L Machine Learning Laboratory)",
-      "parentId": "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
-        "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG566L - Machine Learning Laboratory",
-        "README (CENG566L Machine Learning Laboratory)"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 7043,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -958,6 +958,36 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 2,
+      "extension": null,
+      "id": "1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:46:09.524Z",
+      "name": "README (CENG566 Machine Learning)",
+      "parentId": "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "README (CENG566 Machine Learning)"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 8022,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 2,
       "extension": "pdf",
       "id": "1rSms8hX_qYsZ71su-VmDv5KQNd0s6KzG",
       "kind": "pdf",
@@ -982,36 +1012,6 @@
       "termLabel": "Spring 2025-2026",
       "webViewLink": "https://drive.google.com/file/d/1rSms8hX_qYsZ71su-VmDv5KQNd0s6KzG/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG566",
-      "courseName": "Machine Learning",
-      "depth": 2,
-      "extension": null,
-      "id": "1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:22.888Z",
-      "name": "README (CENG566 Machine Learning)",
-      "parentId": "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
-        "1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG566 - Machine Learning",
-        "README (CENG566 Machine Learning)"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 8022,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1p8g4Uw5Y5pwc2NEE5JAcOcQHh-KXGlVtpqj--EFRBXY/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -1138,6 +1138,36 @@
       "courseCode": "CENG557",
       "courseName": "Advanced Network Architectures",
       "depth": 2,
+      "extension": null,
+      "id": "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:54.659Z",
+      "name": "README (CENG557 Advanced Network Architectures)",
+      "parentId": "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "README (CENG557 Advanced Network Architectures)"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 7778,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 2,
       "extension": "pdf",
       "id": "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N",
       "kind": "pdf",
@@ -1162,36 +1192,6 @@
       "termLabel": "2026-2027",
       "webViewLink": "https://drive.google.com/file/d/15eLQUvoQELcim2caeGS1L4Vsbde55Q2N/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG557",
-      "courseName": "Advanced Network Architectures",
-      "depth": 2,
-      "extension": null,
-      "id": "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:09.473Z",
-      "name": "README (CENG557 Advanced Network Architectures)",
-      "parentId": "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
-        "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG557 - Advanced Network Architectures",
-        "README (CENG557 Advanced Network Architectures)"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 7778,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -1318,6 +1318,36 @@
       "courseCode": "CENG507",
       "courseName": "Embedded Systems",
       "depth": 2,
+      "extension": null,
+      "id": "1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:41.628Z",
+      "name": "README (CENG507 Embedded Systems)",
+      "parentId": "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "README (CENG507 Embedded Systems)"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 7623,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 2,
       "extension": "pdf",
       "id": "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb",
       "kind": "pdf",
@@ -1342,36 +1372,6 @@
       "termLabel": "2026-2027",
       "webViewLink": "https://drive.google.com/file/d/1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG507",
-      "courseName": "Embedded Systems",
-      "depth": 2,
-      "extension": null,
-      "id": "1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:50.050Z",
-      "name": "README (CENG507 Embedded Systems)",
-      "parentId": "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
-      "pathIds": [
-        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
-        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
-        "1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0"
-      ],
-      "pathNames": [
-        "First Year | Fall Semester",
-        "CENG507 - Embedded Systems",
-        "README (CENG507 Embedded Systems)"
-      ],
-      "semester": "First Year | Fall Semester",
-      "sizeBytes": 7623,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -1528,6 +1528,36 @@
       "courseCode": "EENG527",
       "courseName": "Digital Signal Processing",
       "depth": 2,
+      "extension": null,
+      "id": "1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:54.627Z",
+      "name": "README (EENG527 Digital Signal Processing)",
+      "parentId": "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
+        "1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG527 - Digital Signal Processing",
+        "README (EENG527 Digital Signal Processing)"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 7997,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG527",
+      "courseName": "Digital Signal Processing",
+      "depth": 2,
       "extension": "pdf",
       "id": "1BB3oLzkDE1G1pBv0WO2wlB0s65Bo8cOP",
       "kind": "pdf",
@@ -1552,36 +1582,6 @@
       "termLabel": "Fall 2025-2026",
       "webViewLink": "https://drive.google.com/file/d/1BB3oLzkDE1G1pBv0WO2wlB0s65Bo8cOP/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "EENG527",
-      "courseName": "Digital Signal Processing",
-      "depth": 2,
-      "extension": null,
-      "id": "1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:56.040Z",
-      "name": "README (EENG527 Digital Signal Processing)",
-      "parentId": "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
-      "pathIds": [
-        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
-        "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
-        "1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk"
-      ],
-      "pathNames": [
-        "First Year | Fall Semester",
-        "EENG527 - Digital Signal Processing",
-        "README (EENG527 Digital Signal Processing)"
-      ],
-      "semester": "First Year | Fall Semester",
-      "sizeBytes": 7997,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1xNz6rCXx_3i5_kaY4XzDMNERe7rM6QO1VyIEOUAOTqk/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -1768,6 +1768,36 @@
       "courseCode": "EENG537",
       "courseName": "Digital Communications",
       "depth": 2,
+      "extension": null,
+      "id": "17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:46:06.805Z",
+      "name": "README (EENG537 Digital Communications)",
+      "parentId": "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "README (EENG537 Digital Communications)"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 8037,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 2,
       "extension": "pdf",
       "id": "1P0h99hLzYru5Bl-EZacGM_LXvn3HSJ3H",
       "kind": "pdf",
@@ -1792,36 +1822,6 @@
       "termLabel": "Fall 2025-2026",
       "webViewLink": "https://drive.google.com/file/d/1P0h99hLzYru5Bl-EZacGM_LXvn3HSJ3H/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "EENG537",
-      "courseName": "Digital Communications",
-      "depth": 2,
-      "extension": null,
-      "id": "17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:01.069Z",
-      "name": "README (EENG537 Digital Communications)",
-      "parentId": "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
-      "pathIds": [
-        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
-        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
-        "17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk"
-      ],
-      "pathNames": [
-        "First Year | Fall Semester",
-        "EENG537 - Digital Communications",
-        "README (EENG537 Digital Communications)"
-      ],
-      "semester": "First Year | Fall Semester",
-      "sizeBytes": 8037,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -2008,6 +2008,36 @@
       "courseCode": "ENGG515",
       "courseName": "Advanced Engineering Mathematics",
       "depth": 2,
+      "extension": null,
+      "id": "1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:54.747Z",
+      "name": "README (ENGG515 Advanced Engineering Mathematics)",
+      "parentId": "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
+        "1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "ENGG515 - Advanced Engineering Mathematics",
+        "README (ENGG515 Advanced Engineering Mathematics)"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 7510,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "ENGG515",
+      "courseName": "Advanced Engineering Mathematics",
+      "depth": 2,
       "extension": "pdf",
       "id": "1EEdzOICyioICkgbJPP9PPn8hjNpaAJhp",
       "kind": "pdf",
@@ -2032,36 +2062,6 @@
       "termLabel": "Fall 2025-2026",
       "webViewLink": "https://drive.google.com/file/d/1EEdzOICyioICkgbJPP9PPn8hjNpaAJhp/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "ENGG515",
-      "courseName": "Advanced Engineering Mathematics",
-      "depth": 2,
-      "extension": null,
-      "id": "1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:05.295Z",
-      "name": "README (ENGG515 Advanced Engineering Mathematics)",
-      "parentId": "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
-      "pathIds": [
-        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
-        "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
-        "1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4"
-      ],
-      "pathNames": [
-        "First Year | Fall Semester",
-        "ENGG515 - Advanced Engineering Mathematics",
-        "README (ENGG515 Advanced Engineering Mathematics)"
-      ],
-      "semester": "First Year | Fall Semester",
-      "sizeBytes": 7510,
-      "sourceId": "year1",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1f3Fdr2e2EUlQJ2th_yHynLaBzVsQOlks08hiDkARvC4/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -5149,7 +5149,7 @@
       "kind": "doc",
       "materialType": "lecture",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:55.705Z",
+      "modifiedTime": "2026-12-28T23:45:56.730Z",
       "name": "CENG557 Lecture Videos",
       "parentId": "1ve3tkyJUPEewEpw1q8DaJLqVblvLmw23",
       "pathIds": [
@@ -9685,6 +9685,43 @@
       "courseCode": "EENG587",
       "courseName": "Wireless Communication",
       "depth": 4,
+      "extension": "txt",
+      "id": "14pMGXzqjyGk8Llp4WWs9OUdtKUmoUvHV",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:53:29.261Z",
+      "name": "Lecture-3-YT-Links.txt",
+      "parentId": "1WRIDtmkoW07f1l3Rs4kgZIYy4yXVD92Y",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "1WRIDtmkoW07f1l3Rs4kgZIYy4yXVD92Y",
+        "14pMGXzqjyGk8Llp4WWs9OUdtKUmoUvHV"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 03",
+        "Lecture-3-YT-Links.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 484,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/14pMGXzqjyGk8Llp4WWs9OUdtKUmoUvHV/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:54:17.321Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 03"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
       "extension": "pdf",
       "id": "1hvvXrWejWBLIbWsBLfRf9Gr-He-5kLBx",
       "kind": "pdf",
@@ -9722,6 +9759,43 @@
       "courseCode": "EENG587",
       "courseName": "Wireless Communication",
       "depth": 4,
+      "extension": "txt",
+      "id": "1ms2KhWKCPIY_0zgrXB9G7FW91wOSXIFe",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:53:30.712Z",
+      "name": "Lecture-4-YT-Links.txt",
+      "parentId": "18XTA8AWkYv2qnRpvyoSvrz-HE-fmMWNj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "18XTA8AWkYv2qnRpvyoSvrz-HE-fmMWNj",
+        "1ms2KhWKCPIY_0zgrXB9G7FW91wOSXIFe"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 04",
+        "Lecture-4-YT-Links.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 694,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1ms2KhWKCPIY_0zgrXB9G7FW91wOSXIFe/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:54:17.321Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 04"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
       "extension": "pdf",
       "id": "1rAQVJ5k2onVMjmf87Yr6jtb6MRd1Ga1t",
       "kind": "pdf",
@@ -9750,6 +9824,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1rAQVJ5k2onVMjmf87Yr6jtb6MRd1Ga1t/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 05"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
+      "extension": "txt",
+      "id": "1Afj0nABJiuPuPQFeMuooLoKKXwn_Kb2j",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:53:32.111Z",
+      "name": "Lecture-5-YT-Links.txt",
+      "parentId": "1NUCrneIfV0TvYr9QP9mCo0V-wueakWBn",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "1NUCrneIfV0TvYr9QP9mCo0V-wueakWBn",
+        "1Afj0nABJiuPuPQFeMuooLoKKXwn_Kb2j"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 05",
+        "Lecture-5-YT-Links.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 627,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1Afj0nABJiuPuPQFeMuooLoKKXwn_Kb2j/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:54:17.321Z"
     },
     {
       "categoryPath": [
@@ -9824,6 +9935,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/13JXy7ETk0yu5ReFsVb097z_CxgCn4T64/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 06"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
+      "extension": "txt",
+      "id": "1xyhFXzjb3Sh-E_Pry_9n3oj79WHT0ZhE",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:53:33.404Z",
+      "name": "Lecture-6-YT-Links.txt",
+      "parentId": "1VyoioXdtMD1O44-j4xN7IM2NeHtfkN-W",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "1VyoioXdtMD1O44-j4xN7IM2NeHtfkN-W",
+        "1xyhFXzjb3Sh-E_Pry_9n3oj79WHT0ZhE"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 06",
+        "Lecture-6-YT-Links.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 657,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1xyhFXzjb3Sh-E_Pry_9n3oj79WHT0ZhE/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:54:17.321Z"
     },
     {
       "categoryPath": [
@@ -31839,7 +31987,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:30.861Z",
+      "modifiedTime": "2026-12-28T23:47:01.371Z",
       "name": "README (start here)",
       "parentId": "1O5i5a7CgmPEwQ7G6MFyM75zIfmtDi5pt",
       "pathIds": [
@@ -31891,7 +32039,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:28.392Z",
+      "modifiedTime": "2026-12-28T23:47:30.109Z",
       "name": "README (Second Year, Fall Semester)",
       "parentId": "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
       "pathIds": [
@@ -32324,6 +32472,36 @@
       "courseCode": "CENG646",
       "courseName": "Data Mining",
       "depth": 2,
+      "extension": null,
+      "id": "1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:46:04.607Z",
+      "name": "README (CENG646 Data Mining)",
+      "parentId": "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "README (CENG646 Data Mining)"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 7492,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 2,
       "extension": "pdf",
       "id": "1N2CFQcJ7Ck3mJ_Qhog4QSZXuyS6X7PYc",
       "kind": "pdf",
@@ -32378,36 +32556,6 @@
       "termLabel": "Fall 2026-2027",
       "webViewLink": "https://drive.google.com/file/d/1gm6LUChjoJchMf_cG1MmtF3bUW-5x_Xv/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG646",
-      "courseName": "Data Mining",
-      "depth": 2,
-      "extension": null,
-      "id": "1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:27.906Z",
-      "name": "README (CENG646 Data Mining)",
-      "parentId": "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
-      "pathIds": [
-        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
-        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
-        "1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q"
-      ],
-      "pathNames": [
-        "Second Year | Fall Semester",
-        "CENG646 - Data Mining",
-        "README (CENG646 Data Mining)"
-      ],
-      "semester": "Second Year | Fall Semester",
-      "sizeBytes": 7492,
-      "sourceId": "year2",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -32564,6 +32712,36 @@
       "courseCode": "CENG645",
       "courseName": "Mobile Communication",
       "depth": 2,
+      "extension": null,
+      "id": "1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:53.766Z",
+      "name": "README (CENG645 Mobile Communication)",
+      "parentId": "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+        "1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG645 - Mobile Communication",
+        "README (CENG645 Mobile Communication)"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 7764,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG645",
+      "courseName": "Mobile Communication",
+      "depth": 2,
       "extension": "pdf",
       "id": "1uqVlGf4ZX1wwaZa6pSfRavYs7GCavrE-",
       "kind": "pdf",
@@ -32588,36 +32766,6 @@
       "termLabel": "Fall 2026-2027",
       "webViewLink": "https://drive.google.com/file/d/1uqVlGf4ZX1wwaZa6pSfRavYs7GCavrE-/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG645",
-      "courseName": "Mobile Communication",
-      "depth": 2,
-      "extension": null,
-      "id": "1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:27.985Z",
-      "name": "README (CENG645 Mobile Communication)",
-      "parentId": "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
-      "pathIds": [
-        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
-        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
-        "1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I"
-      ],
-      "pathNames": [
-        "Second Year | Fall Semester",
-        "CENG645 - Mobile Communication",
-        "README (CENG645 Mobile Communication)"
-      ],
-      "semester": "Second Year | Fall Semester",
-      "sizeBytes": 7764,
-      "sourceId": "year2",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -32714,6 +32862,36 @@
       "courseCode": "CENG625",
       "courseName": "Cryptography & Advanced Computer Security",
       "depth": 2,
+      "extension": null,
+      "id": "1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA",
+      "kind": "doc",
+      "materialType": "other",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T23:45:41.595Z",
+      "name": "README (CENG625 Cryptography & Advanced Computer Security)",
+      "parentId": "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "README (CENG625 Cryptography & Advanced Computer Security)"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 7976,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-05T18:26:28.380Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 2,
       "extension": "pdf",
       "id": "1AhOJ7jaNj90mhxez-1Nvxi1NojgE1d2q",
       "kind": "pdf",
@@ -32738,36 +32916,6 @@
       "termLabel": "Fall 2026-2027",
       "webViewLink": "https://drive.google.com/file/d/1AhOJ7jaNj90mhxez-1Nvxi1NojgE1d2q/view?usp=drivesdk",
       "firstSeenAt": "2026-12-28T23:42:31.757Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG625",
-      "courseName": "Cryptography & Advanced Computer Security",
-      "depth": 2,
-      "extension": null,
-      "id": "1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA",
-      "kind": "doc",
-      "materialType": "other",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:27.948Z",
-      "name": "README (CENG625 Cryptography & Advanced Computer Security)",
-      "parentId": "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
-      "pathIds": [
-        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
-        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
-        "1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA"
-      ],
-      "pathNames": [
-        "Second Year | Fall Semester",
-        "CENG625 - Cryptography & Advanced Computer Security",
-        "README (CENG625 Cryptography & Advanced Computer Security)"
-      ],
-      "semester": "Second Year | Fall Semester",
-      "sizeBytes": 7976,
-      "sourceId": "year2",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-05T18:26:28.380Z"
     },
     {
       "categoryPath": [],
@@ -48082,7 +48230,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T22:05:32.837Z",
+      "modifiedTime": "2026-12-28T23:47:03.889Z",
       "name": "README (start here)",
       "parentId": "1Ed1qu98go160SHcte4FstkPVhxX9pRK1",
       "pathIds": [
@@ -48134,7 +48282,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:45.323Z",
+      "modifiedTime": "2026-12-28T23:47:33.235Z",
       "name": "README (Second Year, Spring Semester)",
       "parentId": "1iqy4XbX8giixG1DqYfJE_iZseyxBIP5b",
       "pathIds": [
