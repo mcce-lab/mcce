@@ -1,21 +1,21 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-28T22:03:38.035Z",
+    "generatedAt": "2026-12-28T23:42:31.757Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
-        "fileCount": 626,
-        "folderCount": 199,
+        "fileCount": 683,
+        "folderCount": 201,
         "id": "year1",
-        "totalBytes": 14556081054
+        "totalBytes": 14608314578
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
-        "fileCount": 352,
+        "fileCount": 356,
         "folderCount": 88,
         "id": "year2",
-        "totalBytes": 6692767822
+        "totalBytes": 6693722317
       },
       {
         "description": "LIU - MCCE | Second Year, Spring Semester | materials, videos, exercises, and previous exams.",
@@ -37,7 +37,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:20.435Z",
+      "modifiedTime": "2026-12-28T22:05:28.597Z",
       "name": "README (start here)",
       "parentId": "15A8bxA33GichTPcZkyXxaZnP_dRyryTq",
       "pathIds": [
@@ -418,6 +418,36 @@
       "courseCode": "EENG587",
       "courseName": "Wireless Communication",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1AGyaOB2rspSSVMt0YSndMEiUGX-JZnqi",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:24.357Z",
+      "name": "EENG587-Syllabus-Spring-2025-2026.pdf",
+      "parentId": "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1AGyaOB2rspSSVMt0YSndMEiUGX-JZnqi"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "EENG587-Syllabus-Spring-2025-2026.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 125670,
+      "sourceId": "year1",
+      "termLabel": "Spring 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1AGyaOB2rspSSVMt0YSndMEiUGX-JZnqi/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 2,
       "extension": null,
       "id": "1guIfNpaGX-sPFdq408UAhcq78kNDkQITSewHYT7fy3w",
       "kind": "doc",
@@ -562,6 +592,36 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1_PJVMioRizf82bdhOZby4Lf260MTijYN",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:50.502Z",
+      "name": "CENG675-Syllabus-Spring-2017-2018.pdf",
+      "parentId": "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "CENG675-Syllabus-Spring-2017-2018.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 510372,
+      "sourceId": "year1",
+      "termLabel": "Spring 2017-2018",
+      "webViewLink": "https://drive.google.com/file/d/1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -718,6 +778,36 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:28.051Z",
+      "name": "CENG566L-Syllabus-Spring-2023-2024.pdf",
+      "parentId": "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "CENG566L-Syllabus-Spring-2023-2024.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 57906,
+      "sourceId": "year1",
+      "termLabel": "Spring 2023-2024",
+      "webViewLink": "https://drive.google.com/file/d/1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 2,
       "extension": null,
       "id": "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0",
       "kind": "doc",
@@ -862,6 +952,36 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/16C1kZKzhRlWrzvK7IZffR7Npy8bD3evQ",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1rSms8hX_qYsZ71su-VmDv5KQNd0s6KzG",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:26.265Z",
+      "name": "CENG566-Syllabus-Spring-2025-2026.pdf",
+      "parentId": "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1rSms8hX_qYsZ71su-VmDv5KQNd0s6KzG"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "CENG566-Syllabus-Spring-2025-2026.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 59035,
+      "sourceId": "year1",
+      "termLabel": "Spring 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1rSms8hX_qYsZ71su-VmDv5KQNd0s6KzG/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -1018,6 +1138,36 @@
       "courseCode": "CENG557",
       "courseName": "Advanced Network Architectures",
       "depth": 2,
+      "extension": "pdf",
+      "id": "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:44.359Z",
+      "name": "CENG557-Syllabus-2026-2027.pdf",
+      "parentId": "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "CENG557-Syllabus-2026-2027.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 220738,
+      "sourceId": "year1",
+      "termLabel": "2026-2027",
+      "webViewLink": "https://drive.google.com/file/d/15eLQUvoQELcim2caeGS1L4Vsbde55Q2N/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 2,
       "extension": null,
       "id": "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8",
       "kind": "doc",
@@ -1162,6 +1312,36 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1tcFkqQlm8Mg1AP8bwIKn7sdWQBuaCQlT",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:41.739Z",
+      "name": "CENG507-Syllabus-2026-2027.pdf",
+      "parentId": "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "CENG507-Syllabus-2026-2027.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 221017,
+      "sourceId": "year1",
+      "termLabel": "2026-2027",
+      "webViewLink": "https://drive.google.com/file/d/1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -1342,6 +1522,36 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1IZZ-HqPSNpcu5jyr5ngKppIX5ippqvuj",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG527",
+      "courseName": "Digital Signal Processing",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1BB3oLzkDE1G1pBv0WO2wlB0s65Bo8cOP",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:15.823Z",
+      "name": "EENG527-Syllabus-Fall-2025-2026.pdf",
+      "parentId": "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
+        "1BB3oLzkDE1G1pBv0WO2wlB0s65Bo8cOP"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG527 - Digital Signal Processing",
+        "EENG527-Syllabus-Fall-2025-2026.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 547745,
+      "sourceId": "year1",
+      "termLabel": "Fall 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1BB3oLzkDE1G1pBv0WO2wlB0s65Bo8cOP/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -1558,6 +1768,36 @@
       "courseCode": "EENG537",
       "courseName": "Digital Communications",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1P0h99hLzYru5Bl-EZacGM_LXvn3HSJ3H",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:18.463Z",
+      "name": "EENG537-Syllabus-Fall-2025-2026.pdf",
+      "parentId": "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1P0h99hLzYru5Bl-EZacGM_LXvn3HSJ3H"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "EENG537-Syllabus-Fall-2025-2026.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 81715,
+      "sourceId": "year1",
+      "termLabel": "Fall 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1P0h99hLzYru5Bl-EZacGM_LXvn3HSJ3H/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 2,
       "extension": null,
       "id": "17SLTNNVMqEnBv7-PSTgY4lfN7NywuJZzGTicla-2cRk",
       "kind": "doc",
@@ -1762,6 +2002,36 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1KGJ6R6ZDYjnY9dKaI-9Gr72yNZ1omS97",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "ENGG515",
+      "courseName": "Advanced Engineering Mathematics",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1EEdzOICyioICkgbJPP9PPn8hjNpaAJhp",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:22.490Z",
+      "name": "ENGG515-Syllabus-Fall-2025-2026.pdf",
+      "parentId": "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1QuvHbZxbOYjz0-pWR0g8ZPFn4jhNNsIK",
+        "1EEdzOICyioICkgbJPP9PPn8hjNpaAJhp"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "ENGG515 - Advanced Engineering Mathematics",
+        "ENGG515-Syllabus-Fall-2025-2026.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 326792,
+      "sourceId": "year1",
+      "termLabel": "Fall 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1EEdzOICyioICkgbJPP9PPn8hjNpaAJhp/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -2597,6 +2867,40 @@
       "courseName": "Multimedia Networks",
       "depth": 3,
       "extension": null,
+      "id": "15JQdFxnDckeV1w1gd2qoSp_IX3YFYher",
+      "kind": "folder",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T23:29:53.709Z",
+      "name": "Lecture 09",
+      "parentId": "1vMb2Ljwzm-HKhR0nxdApBtJsdfENNPdz",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "1vMb2Ljwzm-HKhR0nxdApBtJsdfENNPdz",
+        "15JQdFxnDckeV1w1gd2qoSp_IX3YFYher"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "Lectures",
+        "Lecture 09"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": null,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/15JQdFxnDckeV1w1gd2qoSp_IX3YFYher",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures"
+      ],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 3,
+      "extension": null,
       "id": "1toE4PD2L4EyCSIanbMuRIywV8s-cQ_AO",
       "kind": "folder",
       "materialType": "lecture",
@@ -2928,6 +3232,40 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1luedVa7dUETu7QBWydla7jMZtI0b-nhy",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 3,
+      "extension": "docx",
+      "id": "15ya3OTRID9HYryLJzDXngOHj-vhiK8q0",
+      "kind": "doc",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "modifiedTime": "2026-12-28T23:35:39.701Z",
+      "name": "SimplifiedEquations.docx",
+      "parentId": "13Yi-Gi4mmpKYaqvOrdWBvhlBgEJW8Sk4",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "13Yi-Gi4mmpKYaqvOrdWBvhlBgEJW8Sk4",
+        "15ya3OTRID9HYryLJzDXngOHj-vhiK8q0"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "Exercises",
+        "SimplifiedEquations.docx"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 16929,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/15ya3OTRID9HYryLJzDXngOHj-vhiK8q0/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -5146,6 +5484,108 @@
       "courseCode": "CENG557",
       "courseName": "Advanced Network Architectures",
       "depth": 3,
+      "extension": "pdf",
+      "id": "1dK1GWGc6Q-cfORzTmM-dfFgG6CvYm-l5",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:35:27.173Z",
+      "name": "ProblemSolvingSession.pdf",
+      "parentId": "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+        "1dK1GWGc6Q-cfORzTmM-dfFgG6CvYm-l5"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "Exercises",
+        "ProblemSolvingSession.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2280630,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1dK1GWGc6Q-cfORzTmM-dfFgG6CvYm-l5/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 3,
+      "extension": "docx",
+      "id": "1t8ayy6a2QKzJuMkB6sbowuxAlZ3XO5oo",
+      "kind": "doc",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "modifiedTime": "2026-12-28T23:35:02.777Z",
+      "name": "[Solution]SONET_Exercises.docx",
+      "parentId": "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+        "1t8ayy6a2QKzJuMkB6sbowuxAlZ3XO5oo"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "Exercises",
+        "[Solution]SONET_Exercises.docx"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 64745,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1t8ayy6a2QKzJuMkB6sbowuxAlZ3XO5oo/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 3,
+      "extension": "docx",
+      "id": "1M6dI_TV7MqTK-F6v-ez-0XR4wBKMgBlD",
+      "kind": "doc",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "modifiedTime": "2026-12-28T23:35:00.910Z",
+      "name": "[Solution]AccessNetwork_Exercises.docx",
+      "parentId": "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+        "1M6dI_TV7MqTK-F6v-ez-0XR4wBKMgBlD"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "Exercises",
+        "[Solution]AccessNetwork_Exercises.docx"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 773047,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1M6dI_TV7MqTK-F6v-ez-0XR4wBKMgBlD/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 3,
       "extension": null,
       "id": "1MiTcB3oS51j4MQmTAj7-XkApQKi83HCB",
       "kind": "folder",
@@ -5648,6 +6088,40 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/drive/folders/1cNCxoIkEuWrgKy-0b5mZKLRXYHakH_Fw",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Books"
+      ],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 3,
+      "extension": "pdf",
+      "id": "1GR_vKBH4DYv18qzKFBs8BoWZYR7xG5Mm",
+      "kind": "pdf",
+      "materialType": "book",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:34:41.560Z",
+      "name": "[Book] Mastering the FreeRTOS Real Time Kernel - Hands-On Tutorial Guide.pdf",
+      "parentId": "1FLCvJ8y7Hkaonxw1aJY14-Fbrewx1cqJ",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1FLCvJ8y7Hkaonxw1aJY14-Fbrewx1cqJ",
+        "1GR_vKBH4DYv18qzKFBs8BoWZYR7xG5Mm"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "Books",
+        "[Book] Mastering the FreeRTOS Real Time Kernel - Hands-On Tutorial Guide.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 4645020,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1GR_vKBH4DYv18qzKFBs8BoWZYR7xG5Mm/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -11019,6 +11493,43 @@
     {
       "categoryPath": [
         "Lectures",
+        "Lecture 09"
+      ],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1BoOlayZem1fLYYkgJmCTUeJPTsGFs9BN",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:35:38.230Z",
+      "name": "Lecture9.pdf",
+      "parentId": "15JQdFxnDckeV1w1gd2qoSp_IX3YFYher",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "1vMb2Ljwzm-HKhR0nxdApBtJsdfENNPdz",
+        "15JQdFxnDckeV1w1gd2qoSp_IX3YFYher",
+        "1BoOlayZem1fLYYkgJmCTUeJPTsGFs9BN"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "Lectures",
+        "Lecture 09",
+        "Lecture9.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1011076,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1BoOlayZem1fLYYkgJmCTUeJPTsGFs9BN/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
         "Lecture 01"
       ],
       "courseCode": "CENG675",
@@ -13466,6 +13977,43 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 4,
+      "extension": "ipynb",
+      "id": "1TlhgLeQeqL3el0STo-rD6dgPLWduk6Jm",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:40:47.232Z",
+      "name": "EXP1-Perceptron.ipynb",
+      "parentId": "1f1Nq3VCS2nM_sIA1n5QDmQXTHfk7NH5z",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1f1Nq3VCS2nM_sIA1n5QDmQXTHfk7NH5z",
+        "1TlhgLeQeqL3el0STo-rD6dgPLWduk6Jm"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 01",
+        "EXP1-Perceptron.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 5787,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1TlhgLeQeqL3el0STo-rD6dgPLWduk6Jm/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 01"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
       "extension": "mp4",
       "id": "1a-3ye8W231-FREWeK8Mym5gNqGyOln6V",
       "kind": "video",
@@ -13531,6 +14079,117 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1zuW-NdrGi0X6CFWR34rxki7p9YC7tsjQ/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 02"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "dat",
+      "id": "1lvOilapNZLxIocay6xAJBVbU03TVz78z",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:41:00.220Z",
+      "name": "A-B_Letters.dat",
+      "parentId": "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+        "1lvOilapNZLxIocay6xAJBVbU03TVz78z"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 02",
+        "A-B_Letters.dat"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 160,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1lvOilapNZLxIocay6xAJBVbU03TVz78z/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 02"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "1Qw-_juWEZGCwX_DKCILSsI-Cyl4K2qnQ",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:40:58.633Z",
+      "name": "EXP2-LMS-Bias.ipynb",
+      "parentId": "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+        "1Qw-_juWEZGCwX_DKCILSsI-Cyl4K2qnQ"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 02",
+        "EXP2-LMS-Bias.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 865929,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1Qw-_juWEZGCwX_DKCILSsI-Cyl4K2qnQ/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 02"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "1iMr9cDWsLCg5vQeqnjV2ehTzVDuqD8cE",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:40:52.751Z",
+      "name": "EXP2-LMS.ipynb",
+      "parentId": "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1-oxBA4MNbOY--yPFtzyhjs3MBPKFHUvj",
+        "1iMr9cDWsLCg5vQeqnjV2ehTzVDuqD8cE"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 02",
+        "EXP2-LMS.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 854553,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1iMr9cDWsLCg5vQeqnjV2ehTzVDuqD8cE/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -13614,6 +14273,154 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 4,
+      "extension": "dat",
+      "id": "1taPsiWWXqPYpbEhyy0cUUC_l3y_K3n45",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:41:08.541Z",
+      "name": "LettersTesting.dat",
+      "parentId": "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+        "1taPsiWWXqPYpbEhyy0cUUC_l3y_K3n45"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 03",
+        "LettersTesting.dat"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1512,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1taPsiWWXqPYpbEhyy0cUUC_l3y_K3n45/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 03"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "dat",
+      "id": "10-2qSaQRpTihiXKaO4Iz6XODfUvSx0Dg",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:41:07.047Z",
+      "name": "LettersTraining.dat",
+      "parentId": "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+        "10-2qSaQRpTihiXKaO4Iz6XODfUvSx0Dg"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 03",
+        "LettersTraining.dat"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1512,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/10-2qSaQRpTihiXKaO4Iz6XODfUvSx0Dg/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 03"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "17jeHgcI-i68GV6RnaLnYHuRgNLAUN4tU",
+      "kind": "pdf",
+      "materialType": "lab",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:41:04.595Z",
+      "name": "[Solution]EXP3.pdf",
+      "parentId": "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+        "17jeHgcI-i68GV6RnaLnYHuRgNLAUN4tU"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 03",
+        "[Solution]EXP3.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 109494,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/17jeHgcI-i68GV6RnaLnYHuRgNLAUN4tU/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 03"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "1CxwipAkplS54tp55-wVghYKHiM1Y9byS",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:41:01.956Z",
+      "name": "EXP3.ipynb",
+      "parentId": "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1Mjaj2k8PUIuwVyTnj3imkYWSsWJFUeOt",
+        "1CxwipAkplS54tp55-wVghYKHiM1Y9byS"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 03",
+        "EXP3.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 13932,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1CxwipAkplS54tp55-wVghYKHiM1Y9byS/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 03"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
       "extension": "mp4",
       "id": "1mAdjBMkhKT8Hc_ry32vnMgohU_pWUzlM",
       "kind": "video",
@@ -13679,6 +14486,154 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1JWlUc7pIorbmZhNfWuXgaZ__UeHcvCRD/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 04"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "dat",
+      "id": "1S-GPapQLEfq41Debd3I9ff5Kf8VRFk78",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:41:14.876Z",
+      "name": "LettersTesting.dat",
+      "parentId": "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+        "1S-GPapQLEfq41Debd3I9ff5Kf8VRFk78"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 04",
+        "LettersTesting.dat"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1512,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1S-GPapQLEfq41Debd3I9ff5Kf8VRFk78/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 04"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "dat",
+      "id": "1sWiD56vBV8S_Ro-4kZBE7J7PnLHeAXbS",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-28T23:41:13.662Z",
+      "name": "LettersTraining.dat",
+      "parentId": "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+        "1sWiD56vBV8S_Ro-4kZBE7J7PnLHeAXbS"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 04",
+        "LettersTraining.dat"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1512,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1sWiD56vBV8S_Ro-4kZBE7J7PnLHeAXbS/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 04"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "10iZkKAyESFVJqy9Mq9nu7xDaAE2PnQeZ",
+      "kind": "pdf",
+      "materialType": "lab",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:41:12.183Z",
+      "name": "[Solution]EXP4.pdf",
+      "parentId": "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+        "10iZkKAyESFVJqy9Mq9nu7xDaAE2PnQeZ"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 04",
+        "[Solution]EXP4.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 72282,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/10iZkKAyESFVJqy9Mq9nu7xDaAE2PnQeZ/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 04"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "12frctc-n8i4Tjf4o786Q_jRuW9Ty7kon",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:41:10.228Z",
+      "name": "EXP4.ipynb",
+      "parentId": "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1fFkUDFpsG1ifip-dWW_323xJuAggvlnW",
+        "12frctc-n8i4Tjf4o786Q_jRuW9Ty7kon"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 04",
+        "EXP4.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 10627,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/12frctc-n8i4Tjf4o786Q_jRuW9Ty7kon/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -13790,6 +14745,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1GD8attTykBgmPUsgB1nXkP3wtgolU6P1/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 05"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "1nZ4yxdvN18WS5GLiJncSpLXbrh_gGtO6",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:41:16.249Z",
+      "name": "EXP5-KMeans.ipynb",
+      "parentId": "1HT6Y7kKXJHRzcYHudkI3bYNooewlsJW6",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1HT6Y7kKXJHRzcYHudkI3bYNooewlsJW6",
+        "1nZ4yxdvN18WS5GLiJncSpLXbrh_gGtO6"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 05",
+        "EXP5-KMeans.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 12675,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1nZ4yxdvN18WS5GLiJncSpLXbrh_gGtO6/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -13938,6 +14930,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1UAi4nTZtjFqtfBTBEtdGk-nah6LnFKEU/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Labs",
+        "Experiment 06"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
+      "extension": "ipynb",
+      "id": "1SC3ZAb8b04sjqJXWqMluSE8kTJjkW-0S",
+      "kind": "other",
+      "materialType": "lab",
+      "mimeType": "application/x-ipynb+json",
+      "modifiedTime": "2026-12-28T23:41:17.657Z",
+      "name": "EXP6-RBF.ipynb",
+      "parentId": "1u8rdYiwx7AXWtfj9vGY4iWtZia8GDamO",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "13TMHl4xhghAzB30_m9anrIH19BdIPSLI",
+        "1u8rdYiwx7AXWtfj9vGY4iWtZia8GDamO",
+        "1SC3ZAb8b04sjqJXWqMluSE8kTJjkW-0S"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Labs",
+        "Experiment 06",
+        "EXP6-RBF.ipynb"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 6867,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1SC3ZAb8b04sjqJXWqMluSE8kTJjkW-0S/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -14872,6 +15901,43 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 4,
+      "extension": "docx",
+      "id": "1_cxo9amjTnRSCttUSVEotX4iRBTDPoRv",
+      "kind": "doc",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "modifiedTime": "2026-12-28T23:41:20.798Z",
+      "name": "Python-Installation.docx",
+      "parentId": "1w4N1gq75aI-AvEpNpUXd_H6fejCEUduz",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "16C1kZKzhRlWrzvK7IZffR7Npy8bD3evQ",
+        "1w4N1gq75aI-AvEpNpUXd_H6fejCEUduz",
+        "1_cxo9amjTnRSCttUSVEotX4iRBTDPoRv"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "Lectures",
+        "Lecture 01",
+        "Python-Installation.docx"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 458379,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1_cxo9amjTnRSCttUSVEotX4iRBTDPoRv/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 01"
+      ],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 4,
       "extension": "mp4",
       "id": "1KYLYzNRuLrAmVss5p7W3eeCNoGBglOOT",
       "kind": "video",
@@ -15501,6 +16567,117 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1OxngXe5DGxtiiSwXdH-_e14SEfoR0t6h",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:37:30.126Z",
+      "name": "Lecture1-Updated.pdf",
+      "parentId": "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+        "1OxngXe5DGxtiiSwXdH-_e14SEfoR0t6h"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 01",
+        "Lecture1-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2523576,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1OxngXe5DGxtiiSwXdH-_e14SEfoR0t6h/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 01"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1Ojxo_OarE6PXkmO57NI18qAuVQ99DV2E",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:36:52.772Z",
+      "name": "[Solution]ConfusionMatrix-3Classes.pdf",
+      "parentId": "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+        "1Ojxo_OarE6PXkmO57NI18qAuVQ99DV2E"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 01",
+        "[Solution]ConfusionMatrix-3Classes.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 311306,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1Ojxo_OarE6PXkmO57NI18qAuVQ99DV2E/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 01"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1AWcM721xNhInBZJfGdJZLRSNYopaiovj",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:36:50.021Z",
+      "name": "[Solution]Posterior-Probability.pdf",
+      "parentId": "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "10Z1lPFn3LIawrM-Dt79V-VYNkzvXne9_",
+        "1AWcM721xNhInBZJfGdJZLRSNYopaiovj"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 01",
+        "[Solution]Posterior-Probability.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 244129,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1AWcM721xNhInBZJfGdJZLRSNYopaiovj/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 01"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
       "extension": "pptx",
       "id": "1fwWF-epgGtbGnq2Pwjf_JtJeeR8Nm2Kg",
       "kind": "slides",
@@ -15686,6 +16863,43 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1S6EBOaIjhOpvWx2Io_DfiETxfKLFyBcq",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:37:47.318Z",
+      "name": "Lecture2-Updated.pdf",
+      "parentId": "1np2E-7AhxO3QzuDrJQZuQO-CxVdd5kCn",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1np2E-7AhxO3QzuDrJQZuQO-CxVdd5kCn",
+        "1S6EBOaIjhOpvWx2Io_DfiETxfKLFyBcq"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 02",
+        "Lecture2-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1838018,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1S6EBOaIjhOpvWx2Io_DfiETxfKLFyBcq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 02"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
       "extension": "pptx",
       "id": "1pv-7ouJG8qNv5FYkyWCSIWdl_pputwpy",
       "kind": "slides",
@@ -15834,6 +17048,43 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1bkjH_sC8KgTJt4748skahqTFkWmfm9fs",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:38:00.234Z",
+      "name": "Lecture3-Updated.pdf",
+      "parentId": "13IKhm3oDgSVxX3FiDqMTJb3j8pEu4O1f",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "13IKhm3oDgSVxX3FiDqMTJb3j8pEu4O1f",
+        "1bkjH_sC8KgTJt4748skahqTFkWmfm9fs"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 03",
+        "Lecture3-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1391434,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1bkjH_sC8KgTJt4748skahqTFkWmfm9fs/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 03"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
       "extension": "pptx",
       "id": "1bG0Mdrtel6GVj7OUDI5bMgBpK-kCnVdq",
       "kind": "slides",
@@ -15936,6 +17187,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1HWtrctcNqm27n0JY7TXt6LkP8QCLXU15/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 04"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1fdHyGxNNL9X1AYnWEJlTJzK9Z28Il12U",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:38:23.811Z",
+      "name": "Lecture4-Updated.pdf",
+      "parentId": "1bobObb69EeVdEn3wb5pE1-EI3YkqBJ8V",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1bobObb69EeVdEn3wb5pE1-EI3YkqBJ8V",
+        "1fdHyGxNNL9X1AYnWEJlTJzK9Z28Il12U"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 04",
+        "Lecture4-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2481172,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1fdHyGxNNL9X1AYnWEJlTJzK9Z28Il12U/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -16130,6 +17418,43 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1UsJ5i1X-IuI4NWMt_OMMUSYp_hLOZeOs",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:38:51.972Z",
+      "name": "Lecture5-Updated.pdf",
+      "parentId": "1tlbPloRZqDy8xU2W521C9qWa8gJZXyic",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1tlbPloRZqDy8xU2W521C9qWa8gJZXyic",
+        "1UsJ5i1X-IuI4NWMt_OMMUSYp_hLOZeOs"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 05",
+        "Lecture5-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 3225969,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1UsJ5i1X-IuI4NWMt_OMMUSYp_hLOZeOs/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 05"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
       "extension": "mp4",
       "id": "1B1Haa6oRrIOZBIxYXJvtg7vB_cycjWpq",
       "kind": "video",
@@ -16232,6 +17557,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1R9lxVvhKzTt_6y6BvG5FnPPCOphmWXTq/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 07"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1JAu2ozTUueRD8o6S9B2l1W4m5rVO4IMK",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:39:35.458Z",
+      "name": "Lecture7-Updated.pdf",
+      "parentId": "1bBwrg6XWLCHONS-eS4ppcTB99F7lzgGl",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1bBwrg6XWLCHONS-eS4ppcTB99F7lzgGl",
+        "1JAu2ozTUueRD8o6S9B2l1W4m5rVO4IMK"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 07",
+        "Lecture7-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2127039,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1JAu2ozTUueRD8o6S9B2l1W4m5rVO4IMK/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -16352,6 +17714,43 @@
       "courseCode": "CENG566",
       "courseName": "Machine Learning",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1A3j9j5mLZTfybFpTmM96d35y63JX8Z3p",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:39:15.805Z",
+      "name": "Lecture6-Updated.pdf",
+      "parentId": "1YMyYO_XLjy5R2yR1pLQvc65PjTpVL9Wt",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1YMyYO_XLjy5R2yR1pLQvc65PjTpVL9Wt",
+        "1A3j9j5mLZTfybFpTmM96d35y63JX8Z3p"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 06",
+        "Lecture6-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2372999,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1A3j9j5mLZTfybFpTmM96d35y63JX8Z3p/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 06"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
       "extension": "mp4",
       "id": "11H-xc5ZfUKFfFv6o9BASYsLwrLhV7PhR",
       "kind": "video",
@@ -16454,6 +17853,80 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1fjAeesmg_3_OXYUWUrfwSBKkKGVCgjNN/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1mBoF6GantYiw_ANtsJCXeiJR3frBZgjy",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:39:54.043Z",
+      "name": "Lecture8-Updated.pdf",
+      "parentId": "1irq6gHGTJV-YFViJ-E1HgIX6T6wwkVVK",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1irq6gHGTJV-YFViJ-E1HgIX6T6wwkVVK",
+        "1mBoF6GantYiw_ANtsJCXeiJR3frBZgjy"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 08",
+        "Lecture8-Updated.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1978691,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1mBoF6GantYiw_ANtsJCXeiJR3frBZgjy/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1swdTrG9kJDXlgJttSAH74QpAHRkO0H7p",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:37:03.774Z",
+      "name": "[Example]PCA-Numerical.pdf",
+      "parentId": "1irq6gHGTJV-YFViJ-E1HgIX6T6wwkVVK",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "13z5UemDYZROx0tLwe74EyIfeexA07UeS",
+        "1irq6gHGTJV-YFViJ-E1HgIX6T6wwkVVK",
+        "1swdTrG9kJDXlgJttSAH74QpAHRkO0H7p"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Lectures",
+        "Lecture 08",
+        "[Example]PCA-Numerical.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1204043,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1swdTrG9kJDXlgJttSAH74QpAHRkO0H7p/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -16982,6 +18455,43 @@
       "courseName": "Machine Learning",
       "depth": 4,
       "extension": "pdf",
+      "id": "1vV0QK8zBsbqfqOZIyOFxc_eevV8sJB_G",
+      "kind": "pdf",
+      "materialType": "assignment",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:40:13.986Z",
+      "name": "[Solution]RBF-ExamSample.pdf",
+      "parentId": "1h6x7MoG8oVMe0dRaJ8NCNBat_1cfMTuQ",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1XJvSerhmG23ds1wKxNxkmefKu99qMzfz",
+        "1h6x7MoG8oVMe0dRaJ8NCNBat_1cfMTuQ",
+        "1vV0QK8zBsbqfqOZIyOFxc_eevV8sJB_G"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Assignments",
+        "Assignment 05",
+        "[Solution]RBF-ExamSample.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1269319,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1vV0QK8zBsbqfqOZIyOFxc_eevV8sJB_G/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Assignments",
+        "Assignment 05"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
       "id": "1meYJcU0-V6gRGPP_Z6QTb6K0CHR1F8Nf",
       "kind": "pdf",
       "materialType": "assignment",
@@ -17046,6 +18556,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1SGzSw1GZ9M93UT61ocKMURPDqQAKXBAW/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Assignments",
+        "Assignment 06"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1_e84Z8fn01t1ECC_npdaVgdt6J62o5qH",
+      "kind": "pdf",
+      "materialType": "assignment",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:40:24.921Z",
+      "name": "[Solution]V2-SVM-Exercise.pdf",
+      "parentId": "1jx8ktUYdR92TC-0P9ksNq12z6q9lz26N",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1XJvSerhmG23ds1wKxNxkmefKu99qMzfz",
+        "1jx8ktUYdR92TC-0P9ksNq12z6q9lz26N",
+        "1_e84Z8fn01t1ECC_npdaVgdt6J62o5qH"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Assignments",
+        "Assignment 06",
+        "[Solution]V2-SVM-Exercise.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 1168167,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1_e84Z8fn01t1ECC_npdaVgdt6J62o5qH/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -17130,6 +18677,43 @@
       "courseName": "Machine Learning",
       "depth": 4,
       "extension": "pdf",
+      "id": "1lxHQgdho8R2PXe8HOC0X-JR0eE7Ts0uq",
+      "kind": "pdf",
+      "materialType": "assignment",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:40:45.412Z",
+      "name": "[Solution]PCA-ExercisesSet2.pdf",
+      "parentId": "1hJPlK2l28u4fOEt8CmmXmR6biFtZt1qy",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1XJvSerhmG23ds1wKxNxkmefKu99qMzfz",
+        "1hJPlK2l28u4fOEt8CmmXmR6biFtZt1qy",
+        "1lxHQgdho8R2PXe8HOC0X-JR0eE7Ts0uq"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Assignments",
+        "Assignment 07",
+        "[Solution]PCA-ExercisesSet2.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 2235455,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1lxHQgdho8R2PXe8HOC0X-JR0eE7Ts0uq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Assignments",
+        "Assignment 07"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
       "id": "1Er7SVWRMoXPlGLgiUk5SIJ-2tWfOR7Cr",
       "kind": "pdf",
       "materialType": "assignment",
@@ -17204,6 +18788,43 @@
       "courseName": "Machine Learning",
       "depth": 4,
       "extension": "pdf",
+      "id": "1D-TgalL92Vv7DVI5arghc9PQ7MCQYFUL",
+      "kind": "pdf",
+      "materialType": "assignment",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:40:01.399Z",
+      "name": "[Solution]V2-Assignment4.pdf",
+      "parentId": "1lM_KhCbcIjplz3-gjnHwHB_Mlvk1DU7Y",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1XJvSerhmG23ds1wKxNxkmefKu99qMzfz",
+        "1lM_KhCbcIjplz3-gjnHwHB_Mlvk1DU7Y",
+        "1D-TgalL92Vv7DVI5arghc9PQ7MCQYFUL"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Assignments",
+        "Assignment 04",
+        "[Solution]V2-Assignment4.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 674163,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1D-TgalL92Vv7DVI5arghc9PQ7MCQYFUL/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Assignments",
+        "Assignment 04"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
       "id": "12EUdGFBuKju6prbNucxkyptUQ15eKkx7",
       "kind": "pdf",
       "materialType": "assignment",
@@ -17268,6 +18889,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1dDinR9JbWtS2Hj3-8MKtuuBXLhdqVkum/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Exams",
+        "Midterm"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1vK1il3OrxFxWdK7TqJIylywDR2n1N3Sp",
+      "kind": "pdf",
+      "materialType": "exam",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:35:42.402Z",
+      "name": "CENG566-Midterm-FormulaSheet.pdf",
+      "parentId": "1bs7JQgu8sJaatRpieZoV5vn-Vbhu1YX_",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1oRbzunkss6sTgZBtoyGwMK8Cy-Petehl",
+        "1bs7JQgu8sJaatRpieZoV5vn-Vbhu1YX_",
+        "1vK1il3OrxFxWdK7TqJIylywDR2n1N3Sp"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Exams",
+        "Midterm",
+        "CENG566-Midterm-FormulaSheet.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 169797,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1vK1il3OrxFxWdK7TqJIylywDR2n1N3Sp/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -17490,6 +19148,43 @@
       "termLabel": "Spring 2020-2021",
       "webViewLink": "https://drive.google.com/file/d/1A4i_TxeHvOItEr82-73TtuSIt05bfMCi/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Exams",
+        "Final"
+      ],
+      "courseCode": "CENG566",
+      "courseName": "Machine Learning",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1uszCPMi0wlehAjQ5NR_AJepE_NxR-74U",
+      "kind": "pdf",
+      "materialType": "exam",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:36:47.596Z",
+      "name": "CENG566-FinalExam-FormulaSheet.pdf",
+      "parentId": "1DCqCsy5FZb_aR9eLnjX2KA6a1M5GoXaT",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1lsqY8_PBsBI_Las6QDwRc_w7DrgePgW5",
+        "1oRbzunkss6sTgZBtoyGwMK8Cy-Petehl",
+        "1DCqCsy5FZb_aR9eLnjX2KA6a1M5GoXaT",
+        "1uszCPMi0wlehAjQ5NR_AJepE_NxR-74U"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566 - Machine Learning",
+        "Exams",
+        "Final",
+        "CENG566-FinalExam-FormulaSheet.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 366291,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1uszCPMi0wlehAjQ5NR_AJepE_NxR-74U/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -18757,6 +20452,43 @@
       "courseCode": "CENG557",
       "courseName": "Advanced Network Architectures",
       "depth": 4,
+      "extension": "docx",
+      "id": "1vvboFmjqnQ67YCpfVRDf1yN2r1eeqMGr",
+      "kind": "doc",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "modifiedTime": "2026-12-28T23:35:29.596Z",
+      "name": "[Example]DeficitRoundRobin.docx",
+      "parentId": "1SKiMd6E1EykHes9RdD92zWbH2g9Tn3Sq",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "1A6TPcbEtr4CXvpseV8gSJNVzpQp6Iqxj",
+        "1SKiMd6E1EykHes9RdD92zWbH2g9Tn3Sq",
+        "1vvboFmjqnQ67YCpfVRDf1yN2r1eeqMGr"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "Exercises",
+        "QOS",
+        "[Example]DeficitRoundRobin.docx"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 133851,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1vvboFmjqnQ67YCpfVRDf1yN2r1eeqMGr/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "QOS"
+      ],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 4,
       "extension": "pdf",
       "id": "1bFVQ_lGjOUFoUIg39ZKf_eONN_OE5V-P",
       "kind": "pdf",
@@ -19904,6 +21636,43 @@
       "courseCode": "CENG507",
       "courseName": "Embedded Systems",
       "depth": 4,
+      "extension": "mp4",
+      "id": "1zG3eY_fvBK1rEvgkPQCY8YD3h7TVszks",
+      "kind": "video",
+      "materialType": "lecture",
+      "mimeType": "video/mp4",
+      "modifiedTime": "2026-12-28T23:32:42.598Z",
+      "name": "Lecture6-Part2-Demo.mp4",
+      "parentId": "1tt0nz-jV54gXrY4ptOv1F70w7aZ8YysS",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1vqU83dAPfbsLMdHxmlQOf89rKYEbb9SG",
+        "1tt0nz-jV54gXrY4ptOv1F70w7aZ8YysS",
+        "1zG3eY_fvBK1rEvgkPQCY8YD3h7TVszks"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "Lectures",
+        "Lecture 06",
+        "Lecture6-Part2-Demo.mp4"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 5697329,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1zG3eY_fvBK1rEvgkPQCY8YD3h7TVszks/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 06"
+      ],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 4,
       "extension": "pdf",
       "id": "1_poN_xy9-CZgGO6wyvevYv-Fz__dV8pQ",
       "kind": "pdf",
@@ -19969,6 +21738,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1CaWSvvMyXE6Nwya4xBh_-aHpgUrqKrtz/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 07"
+      ],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 4,
+      "extension": "mp4",
+      "id": "1ykFoEP5DFIs_8a7a-GkClnCKe_sYu5IE",
+      "kind": "video",
+      "materialType": "lecture",
+      "mimeType": "video/mp4",
+      "modifiedTime": "2026-12-28T23:33:56.230Z",
+      "name": "Lecture7-Part2-Demo.mp4",
+      "parentId": "1rrJ1XLrQQ7LVwgYcI7vIKUDIGY5RK0ew",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1vqU83dAPfbsLMdHxmlQOf89rKYEbb9SG",
+        "1rrJ1XLrQQ7LVwgYcI7vIKUDIGY5RK0ew",
+        "1ykFoEP5DFIs_8a7a-GkClnCKe_sYu5IE"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "Lectures",
+        "Lecture 07",
+        "Lecture7-Part2-Demo.mp4"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 7239590,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1ykFoEP5DFIs_8a7a-GkClnCKe_sYu5IE/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -22384,6 +24190,43 @@
       "courseName": "Digital Signal Processing",
       "depth": 4,
       "extension": "pdf",
+      "id": "1IWygOhgCLRWTTyGsSIzABje5NCPZcEVx",
+      "kind": "pdf",
+      "materialType": "exam",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:34:44.149Z",
+      "name": "(2021-2022)Final-Appendix.pdf",
+      "parentId": "1IgyjKdAU6bsyWZViNBCN8nZWK8__-JSe",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1DxWIAF_1v9ghF2VaXfsbDOOIyo5mg1yy",
+        "1MgU7llDT8BsQhtIFFkuHVGGGdkVDIt4Z",
+        "1IgyjKdAU6bsyWZViNBCN8nZWK8__-JSe",
+        "1IWygOhgCLRWTTyGsSIzABje5NCPZcEVx"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG527 - Digital Signal Processing",
+        "Exams",
+        "Final",
+        "(2021-2022)Final-Appendix.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 216781,
+      "sourceId": "year1",
+      "termLabel": "2021-2022",
+      "webViewLink": "https://drive.google.com/file/d/1IWygOhgCLRWTTyGsSIzABje5NCPZcEVx/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Exams",
+        "Final"
+      ],
+      "courseCode": "EENG527",
+      "courseName": "Digital Signal Processing",
+      "depth": 4,
+      "extension": "pdf",
       "id": "1L3J2q7LMrmlk9BPYWgcY5mekqYYx8Gj3",
       "kind": "pdf",
       "materialType": "exam",
@@ -23891,6 +25734,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1Iu4inPVZvM7csdJiwfaQNMwSCrQWnhcX/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 4,
+      "extension": null,
+      "id": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "kind": "folder",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T23:29:52.757Z",
+      "name": "MATLAB",
+      "parentId": "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": null,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [
@@ -29176,6 +31056,246 @@
     },
     {
       "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "1STKM2bqUi5EucZwBbPv98BvpFplBQdKE",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:52.391Z",
+      "name": "srrc.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "1STKM2bqUi5EucZwBbPv98BvpFplBQdKE"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "srrc.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 739,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1STKM2bqUi5EucZwBbPv98BvpFplBQdKE/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "1S1ey5BBhHtcGPn6opQinJIuDpZ8bzG5N",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:50.903Z",
+      "name": "quantalph.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "1S1ey5BBhHtcGPn6opQinJIuDpZ8bzG5N"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "quantalph.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 458,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1S1ey5BBhHtcGPn6opQinJIuDpZ8bzG5N/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "10yGYzck2219D6PTkt8EDK_AjxmQNbHKJ",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:49.547Z",
+      "name": "pam.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "10yGYzck2219D6PTkt8EDK_AjxmQNbHKJ"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "pam.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 179,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/10yGYzck2219D6PTkt8EDK_AjxmQNbHKJ/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "10_g0SNmdXFKB8A2fhx-gO6NTqZwPHKhE",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:48.162Z",
+      "name": "interpsinc.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "10_g0SNmdXFKB8A2fhx-gO6NTqZwPHKhE"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "interpsinc.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 716,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/10_g0SNmdXFKB8A2fhx-gO6NTqZwPHKhE/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "1V3K3HB0sWPGC77H8pFifXPrOWRY_sPnV",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:46.719Z",
+      "name": "clockrecOP.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "1V3K3HB0sWPGC77H8pFifXPrOWRY_sPnV"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "clockrecOP.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 2016,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1V3K3HB0sWPGC77H8pFifXPrOWRY_sPnV/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08",
+        "MATLAB"
+      ],
+      "courseCode": "EENG537",
+      "courseName": "Digital Communications",
+      "depth": 5,
+      "extension": "m",
+      "id": "1owzkXRI347rWTR56B14rNGzWjxyRKlrI",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/x-matlab",
+      "modifiedTime": "2026-12-28T23:34:45.455Z",
+      "name": "clockrecDDcost.m",
+      "parentId": "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1uFrj9_vFykJV-skuQnrfC70DZamodO3E",
+        "1t7JDXGxF97IKCPb0_oj2vq7KP9zbf72L",
+        "1EezRWvQY3CdiUF_cYDAvpopuXSLzaSMv",
+        "1GqjgSO3DxrybRIMLRkiZNioXJY80miXq",
+        "1owzkXRI347rWTR56B14rNGzWjxyRKlrI"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "EENG537 - Digital Communications",
+        "Lectures",
+        "Lecture 08",
+        "MATLAB",
+        "clockrecDDcost.m"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 1127,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1owzkXRI347rWTR56B14rNGzWjxyRKlrI/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [
         "Exercises",
         "Graph Theory",
         "Excel Solver"
@@ -29719,7 +31839,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:23.168Z",
+      "modifiedTime": "2026-12-28T22:05:30.861Z",
       "name": "README (start here)",
       "parentId": "1O5i5a7CgmPEwQ7G6MFyM75zIfmtDi5pt",
       "pathIds": [
@@ -29771,7 +31891,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:40.361Z",
+      "modifiedTime": "2026-12-28T22:05:28.392Z",
       "name": "README (Second Year, Fall Semester)",
       "parentId": "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
       "pathIds": [
@@ -29935,6 +32055,36 @@
       "courseName": "Master Thesis Project (Part I)",
       "depth": 2,
       "extension": null,
+      "id": "1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U",
+      "kind": "doc",
+      "materialType": "assignment",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T22:35:43.877Z",
+      "name": "README (CENG695A Master Thesis Project (Part I))",
+      "parentId": "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
+        "1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG695A - Master Thesis Project (Part I)",
+        "README (CENG695A Master Thesis Project (Part I))"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 6450,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U/edit?usp=drivesdk",
+      "firstSeenAt": "2026-10-26T11:39:44.554Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG695A",
+      "courseName": "Master Thesis Project (Part I)",
+      "depth": 2,
+      "extension": null,
       "id": "1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY",
       "kind": "doc",
       "materialType": "other",
@@ -29958,36 +32108,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/document/d/1iz76D30AAR1HHzQXoy3DhqPd3Z4Fb88WPthCcmoPStY/edit?usp=drivesdk",
       "firstSeenAt": "2026-12-28T15:21:10.609Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG695A",
-      "courseName": "Master Thesis Project (Part I)",
-      "depth": 2,
-      "extension": null,
-      "id": "1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U",
-      "kind": "doc",
-      "materialType": "assignment",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-25T23:29:55.104Z",
-      "name": "README (CENG695A Master Thesis Project (Part I))",
-      "parentId": "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
-      "pathIds": [
-        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
-        "1smupOYmCrHXW8edjUUAq_I7DPYYs2eZa",
-        "1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U"
-      ],
-      "pathNames": [
-        "Second Year | Fall Semester",
-        "CENG695A - Master Thesis Project (Part I)",
-        "README (CENG695A Master Thesis Project (Part I))"
-      ],
-      "semester": "Second Year | Fall Semester",
-      "sizeBytes": 6450,
-      "sourceId": "year2",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1FLbZd4D9UHSz798OxTmV1kMctmhfmp6hLw50U4ofu0U/edit?usp=drivesdk",
-      "firstSeenAt": "2026-10-26T11:39:44.554Z"
     },
     {
       "categoryPath": [],
@@ -30204,12 +32324,72 @@
       "courseCode": "CENG646",
       "courseName": "Data Mining",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1N2CFQcJ7Ck3mJ_Qhog4QSZXuyS6X7PYc",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:39.015Z",
+      "name": "CENG646-Syllabus-Fall-2025-2026.pdf",
+      "parentId": "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1N2CFQcJ7Ck3mJ_Qhog4QSZXuyS6X7PYc"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "CENG646-Syllabus-Fall-2025-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 205508,
+      "sourceId": "year2",
+      "termLabel": "Fall 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1N2CFQcJ7Ck3mJ_Qhog4QSZXuyS6X7PYc/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 2,
+      "extension": "pdf",
+      "id": "1gm6LUChjoJchMf_cG1MmtF3bUW-5x_Xv",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:36.413Z",
+      "name": "CENG646-Syllabus-Fall-2026-2027.pdf",
+      "parentId": "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1gm6LUChjoJchMf_cG1MmtF3bUW-5x_Xv"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "CENG646-Syllabus-Fall-2026-2027.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 225559,
+      "sourceId": "year2",
+      "termLabel": "Fall 2026-2027",
+      "webViewLink": "https://drive.google.com/file/d/1gm6LUChjoJchMf_cG1MmtF3bUW-5x_Xv/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 2,
       "extension": null,
       "id": "1uqYQRr_xeWjR1NqpgltZ7sQwddPV2qK3Lvz40e7nc4Q",
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:41.926Z",
+      "modifiedTime": "2026-12-28T22:05:27.906Z",
       "name": "README (CENG646 Data Mining)",
       "parentId": "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
       "pathIds": [
@@ -30384,12 +32564,42 @@
       "courseCode": "CENG645",
       "courseName": "Mobile Communication",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1uqVlGf4ZX1wwaZa6pSfRavYs7GCavrE-",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:33.328Z",
+      "name": "CENG645-Syllabus-Fall-2026-2027.pdf",
+      "parentId": "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+        "1uqVlGf4ZX1wwaZa6pSfRavYs7GCavrE-"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG645 - Mobile Communication",
+        "CENG645-Syllabus-Fall-2026-2027.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 169451,
+      "sourceId": "year2",
+      "termLabel": "Fall 2026-2027",
+      "webViewLink": "https://drive.google.com/file/d/1uqVlGf4ZX1wwaZa6pSfRavYs7GCavrE-/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG645",
+      "courseName": "Mobile Communication",
+      "depth": 2,
       "extension": null,
       "id": "1e2bFansjoKncT83JF5usXzj6CIKT1d3YsqK7nKUt77I",
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:39.795Z",
+      "modifiedTime": "2026-12-28T22:05:27.985Z",
       "name": "README (CENG645 Mobile Communication)",
       "parentId": "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
       "pathIds": [
@@ -30504,12 +32714,42 @@
       "courseCode": "CENG625",
       "courseName": "Cryptography & Advanced Computer Security",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1AhOJ7jaNj90mhxez-1Nvxi1NojgE1d2q",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T23:31:30.863Z",
+      "name": "CENG625-Syllabus-Fall-2026-2027.pdf",
+      "parentId": "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1AhOJ7jaNj90mhxez-1Nvxi1NojgE1d2q"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "CENG625-Syllabus-Fall-2026-2027.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 353977,
+      "sourceId": "year2",
+      "termLabel": "Fall 2026-2027",
+      "webViewLink": "https://drive.google.com/file/d/1AhOJ7jaNj90mhxez-1Nvxi1NojgE1d2q/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 2,
       "extension": null,
       "id": "1TDNyvjH3GS3IVlAzJ-pQzkf8Z18DyjNrpFbPwrs2vvA",
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:48:36.922Z",
+      "modifiedTime": "2026-12-28T22:05:27.948Z",
       "name": "README (CENG625 Cryptography & Advanced Computer Security)",
       "parentId": "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
       "pathIds": [
@@ -36661,6 +38901,43 @@
       "courseCode": "CENG645",
       "courseName": "Mobile Communication",
       "depth": 4,
+      "extension": null,
+      "id": "1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY",
+      "kind": "doc",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.google-apps.document",
+      "modifiedTime": "2026-12-28T22:04:14.937Z",
+      "name": "README (CENG645 Updated Lectures)",
+      "parentId": "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+        "1Z_Ts6pIX8dqKNGkazoC3vq-KpH6HVDOU",
+        "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+        "1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG645 - Mobile Communication",
+        "Lectures",
+        "Updated Lectures",
+        "README (CENG645 Updated Lectures)"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 3249,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/document/d/1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY/edit?usp=drivesdk",
+      "firstSeenAt": "2026-11-05T10:17:03.938Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Updated Lectures"
+      ],
+      "courseCode": "CENG645",
+      "courseName": "Mobile Communication",
+      "depth": 4,
       "extension": "pptx",
       "id": "1q_fHPQv5UAOLNWK8z_Kmii0L2aWbIQbf",
       "kind": "slides",
@@ -36726,43 +39003,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/presentation/d/1mC9dzFTkP5wIq4JheY9KXGwwJWQ-IeDD/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
       "firstSeenAt": "2026-12-28T22:03:38.035Z"
-    },
-    {
-      "categoryPath": [
-        "Lectures",
-        "Updated Lectures"
-      ],
-      "courseCode": "CENG645",
-      "courseName": "Mobile Communication",
-      "depth": 4,
-      "extension": null,
-      "id": "1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY",
-      "kind": "doc",
-      "materialType": "lecture",
-      "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-11-05T09:39:00.225Z",
-      "name": "README (CENG645 Updated Lectures)",
-      "parentId": "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
-      "pathIds": [
-        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
-        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
-        "1Z_Ts6pIX8dqKNGkazoC3vq-KpH6HVDOU",
-        "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
-        "1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY"
-      ],
-      "pathNames": [
-        "Second Year | Fall Semester",
-        "CENG645 - Mobile Communication",
-        "Lectures",
-        "Updated Lectures",
-        "README (CENG645 Updated Lectures)"
-      ],
-      "semester": "Second Year | Fall Semester",
-      "sizeBytes": 3249,
-      "sourceId": "year2",
-      "termLabel": null,
-      "webViewLink": "https://docs.google.com/document/d/1CQZPPfT-EjjyhmMVkkxFnakYotma1tsGzrkM-TlNesY/edit?usp=drivesdk",
-      "firstSeenAt": "2026-11-05T10:17:03.938Z"
     },
     {
       "categoryPath": [
@@ -45842,7 +48082,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-11T11:47:28.713Z",
+      "modifiedTime": "2026-12-28T22:05:32.837Z",
       "name": "README (start here)",
       "parentId": "1Ed1qu98go160SHcte4FstkPVhxX9pRK1",
       "pathIds": [
