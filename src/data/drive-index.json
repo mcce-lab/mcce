@@ -1,7 +1,7 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-28T15:21:10.609Z",
+    "generatedAt": "2026-12-28T22:03:38.035Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
@@ -12,10 +12,10 @@
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
-        "fileCount": 338,
-        "folderCount": 84,
+        "fileCount": 352,
+        "folderCount": 88,
         "id": "year2",
-        "totalBytes": 6678016817
+        "totalBytes": 6692767822
       },
       {
         "description": "LIU - MCCE | Second Year, Spring Semester | materials, videos, exercises, and previous exams.",
@@ -31065,6 +31065,108 @@
       "courseName": "Data Mining",
       "depth": 3,
       "extension": null,
+      "id": "1a0bQ3AM-w_xZmjRDXFutaPIEzKEtoJgo",
+      "kind": "folder",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T21:57:04.064Z",
+      "name": "Set 8",
+      "parentId": "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1a0bQ3AM-w_xZmjRDXFutaPIEzKEtoJgo"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 8"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": null,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/1a0bQ3AM-w_xZmjRDXFutaPIEzKEtoJgo",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 3,
+      "extension": null,
+      "id": "1C_jTdMIsWo4yFjgj1ifphpDdIVNsFbVE",
+      "kind": "folder",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T21:57:03.209Z",
+      "name": "Set 7",
+      "parentId": "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1C_jTdMIsWo4yFjgj1ifphpDdIVNsFbVE"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 7"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": null,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/1C_jTdMIsWo4yFjgj1ifphpDdIVNsFbVE",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 3,
+      "extension": null,
+      "id": "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+      "kind": "folder",
+      "materialType": "exercise",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T21:57:02.406Z",
+      "name": "Set 6",
+      "parentId": "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 6"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": null,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 3,
+      "extension": null,
       "id": "1EV8icC6fndAO_yTac-3RksobAKlVKJGf",
       "kind": "folder",
       "materialType": "exercise",
@@ -32969,6 +33071,40 @@
       "courseName": "Cryptography & Advanced Computer Security",
       "depth": 3,
       "extension": null,
+      "id": "1qGGb_SkLgQy3ntApp2McK-cSPIt7QRdr",
+      "kind": "folder",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-28T21:57:05.001Z",
+      "name": "Chapter 10-13",
+      "parentId": "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+        "1qGGb_SkLgQy3ntApp2McK-cSPIt7QRdr"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "Lectures",
+        "Chapter 10-13"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": null,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/drive/folders/1qGGb_SkLgQy3ntApp2McK-cSPIt7QRdr",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures"
+      ],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 3,
+      "extension": null,
       "id": "1jBo8rrEhbv22_Y7enMSh3Yhpyb8oh9yL",
       "kind": "folder",
       "materialType": "lecture",
@@ -33967,6 +34103,228 @@
     {
       "categoryPath": [
         "Exercises",
+        "Set 8"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1-TEZhL4wpgZOEWWwxwCIql0tvcQhsj7J",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:49.790Z",
+      "name": "Exercises-Set8-2026.pdf",
+      "parentId": "1a0bQ3AM-w_xZmjRDXFutaPIEzKEtoJgo",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1a0bQ3AM-w_xZmjRDXFutaPIEzKEtoJgo",
+        "1-TEZhL4wpgZOEWWwxwCIql0tvcQhsj7J"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 8",
+        "Exercises-Set8-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 123903,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1-TEZhL4wpgZOEWWwxwCIql0tvcQhsj7J/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "Set 7"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1SoBRmdXfxRyHH83pvQG299sbYIiK_9fr",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:47.500Z",
+      "name": "Exercises-Set7-2026.pdf",
+      "parentId": "1C_jTdMIsWo4yFjgj1ifphpDdIVNsFbVE",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1C_jTdMIsWo4yFjgj1ifphpDdIVNsFbVE",
+        "1SoBRmdXfxRyHH83pvQG299sbYIiK_9fr"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 7",
+        "Exercises-Set7-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 534560,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1SoBRmdXfxRyHH83pvQG299sbYIiK_9fr/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "Set 6"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1_d-wRHrK0uj6GAR8LcbCNnLAE-Dl4LSV",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:43.009Z",
+      "name": "Solution-Set6-2026.pdf",
+      "parentId": "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+        "1_d-wRHrK0uj6GAR8LcbCNnLAE-Dl4LSV"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 6",
+        "Solution-Set6-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 306869,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1_d-wRHrK0uj6GAR8LcbCNnLAE-Dl4LSV/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "Set 6"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1D1-yDbd3n2Wy1_Uj092Xc-VFN9rcAtxL",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:39.948Z",
+      "name": "Exercises-Set6-2026.pdf",
+      "parentId": "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1llaEeJ7k9_wTVDCmmiyFgr5k0EMLOxE9",
+        "1D1-yDbd3n2Wy1_Uj092Xc-VFN9rcAtxL"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 6",
+        "Exercises-Set6-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 246512,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1D1-yDbd3n2Wy1_Uj092Xc-VFN9rcAtxL/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "Set 5"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1tzt-OgdC2wKJUDQaC0rvF9L3GAef4fIq",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:37.584Z",
+      "name": "Solution-Set5-2026.pdf",
+      "parentId": "1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT",
+        "1tzt-OgdC2wKJUDQaC0rvF9L3GAef4fIq"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 5",
+        "Solution-Set5-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 2071645,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1tzt-OgdC2wKJUDQaC0rvF9L3GAef4fIq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
+        "Set 5"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "176DTOTPhqv6zIm_nvssx8hOqKEinMgKq",
+      "kind": "pdf",
+      "materialType": "exercise",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:23.739Z",
+      "name": "Exercises-Set5-2026.pdf",
+      "parentId": "1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "15hecoH1Vjx_utH3yvCkQ2TFs2cm4LTCJ",
+        "1z-KaG16hXMsqdea20yzS4wd0p2k4-cdT",
+        "176DTOTPhqv6zIm_nvssx8hOqKEinMgKq"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Exercises",
+        "Set 5",
+        "Exercises-Set5-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 281131,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/176DTOTPhqv6zIm_nvssx8hOqKEinMgKq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Exercises",
         "Set 5"
       ],
       "courseCode": "CENG646",
@@ -34786,6 +35144,80 @@
       "courseCode": "CENG646",
       "courseName": "Data Mining",
       "depth": 4,
+      "extension": "pdf",
+      "id": "1c-nhrTdoO2terqXxdupM_d-xPOXIfikI",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:05.900Z",
+      "name": "Lecture5-P2-2026.pdf",
+      "parentId": "1KZfZegRL_lYQbfMY-j9KiTlYA2vA-BJf",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1M-bKjleGSK8ISoT1wCNJYldn8r558bNK",
+        "1KZfZegRL_lYQbfMY-j9KiTlYA2vA-BJf",
+        "1c-nhrTdoO2terqXxdupM_d-xPOXIfikI"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Lectures",
+        "Lecture 05",
+        "Lecture5-P2-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 985342,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1c-nhrTdoO2terqXxdupM_d-xPOXIfikI/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 05"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1hG8YWtQcDrutqMMOwj522k5sCXrQU_L1",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T21:59:59.155Z",
+      "name": "Lecture5-P1-2026.pdf",
+      "parentId": "1KZfZegRL_lYQbfMY-j9KiTlYA2vA-BJf",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1M-bKjleGSK8ISoT1wCNJYldn8r558bNK",
+        "1KZfZegRL_lYQbfMY-j9KiTlYA2vA-BJf",
+        "1hG8YWtQcDrutqMMOwj522k5sCXrQU_L1"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Lectures",
+        "Lecture 05",
+        "Lecture5-P1-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 996901,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1hG8YWtQcDrutqMMOwj522k5sCXrQU_L1/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 05"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
       "extension": "mp4",
       "id": "19hlF9Jwfs4OMcCGmK61waHWmRNe7Xx6G",
       "kind": "video",
@@ -35036,6 +35468,80 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1KhmLyZNw9Bvn_ulC8cHm3FLtpp1qlTdD/view?usp=drivesdk",
       "firstSeenAt": "2026-09-04T16:23:27.892Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 06"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1vhjOA1EmY7s4vAELXHNiiaWEVqqlwrOR",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:21.094Z",
+      "name": "Lecture6-P2-2026.pdf",
+      "parentId": "1EB-qflI9Vysn_MnQGcRhg7hcYB2HQz9G",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1M-bKjleGSK8ISoT1wCNJYldn8r558bNK",
+        "1EB-qflI9Vysn_MnQGcRhg7hcYB2HQz9G",
+        "1vhjOA1EmY7s4vAELXHNiiaWEVqqlwrOR"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Lectures",
+        "Lecture 06",
+        "Lecture6-P2-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 846532,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1vhjOA1EmY7s4vAELXHNiiaWEVqqlwrOR/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 06"
+      ],
+      "courseCode": "CENG646",
+      "courseName": "Data Mining",
+      "depth": 4,
+      "extension": "pdf",
+      "id": "1IQb9YbCEkZ5-OPjRqhT6x9JWFrm5N3e0",
+      "kind": "pdf",
+      "materialType": "lecture",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-28T22:00:15.308Z",
+      "name": "Lecture6-P1-2026.pdf",
+      "parentId": "1EB-qflI9Vysn_MnQGcRhg7hcYB2HQz9G",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1WR36BsrI3AWr3tm4HpzdVnZwRg9RTnaY",
+        "1M-bKjleGSK8ISoT1wCNJYldn8r558bNK",
+        "1EB-qflI9Vysn_MnQGcRhg7hcYB2HQz9G",
+        "1IQb9YbCEkZ5-OPjRqhT6x9JWFrm5N3e0"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG646 - Data Mining",
+        "Lectures",
+        "Lecture 06",
+        "Lecture6-P1-2026.pdf"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 1382962,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1IQb9YbCEkZ5-OPjRqhT6x9JWFrm5N3e0/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
     },
     {
       "categoryPath": [
@@ -36146,6 +36652,80 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1czEXBIun7W92PH8wLK409gB4X6-f1avs/view?usp=drivesdk",
       "firstSeenAt": "2026-08-31T12:24:54.641Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Updated Lectures"
+      ],
+      "courseCode": "CENG645",
+      "courseName": "Mobile Communication",
+      "depth": 4,
+      "extension": "pptx",
+      "id": "1q_fHPQv5UAOLNWK8z_Kmii0L2aWbIQbf",
+      "kind": "slides",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "modifiedTime": "2026-12-28T21:59:52.667Z",
+      "name": "08 - Chapter 11 - Global System for Mobile (GSM).pptx",
+      "parentId": "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+        "1Z_Ts6pIX8dqKNGkazoC3vq-KpH6HVDOU",
+        "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+        "1q_fHPQv5UAOLNWK8z_Kmii0L2aWbIQbf"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG645 - Mobile Communication",
+        "Lectures",
+        "Updated Lectures",
+        "08 - Chapter 11 - Global System for Mobile (GSM).pptx"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 2233252,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/presentation/d/1q_fHPQv5UAOLNWK8z_Kmii0L2aWbIQbf/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Updated Lectures"
+      ],
+      "courseCode": "CENG645",
+      "courseName": "Mobile Communication",
+      "depth": 4,
+      "extension": "pptx",
+      "id": "1mC9dzFTkP5wIq4JheY9KXGwwJWQ-IeDD",
+      "kind": "slides",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "modifiedTime": "2026-12-28T21:59:07.144Z",
+      "name": "08 - Chapter 11 - Examples.pptx",
+      "parentId": "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1YOKu_nM9-QY_tFDpGO04fIDfUPCg69mX",
+        "1Z_Ts6pIX8dqKNGkazoC3vq-KpH6HVDOU",
+        "1n7qkNPjCXdXkS1cg6KKpKtp9Ea3kYnhF",
+        "1mC9dzFTkP5wIq4JheY9KXGwwJWQ-IeDD"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG645 - Mobile Communication",
+        "Lectures",
+        "Updated Lectures",
+        "08 - Chapter 11 - Examples.pptx"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 1004324,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/presentation/d/1mC9dzFTkP5wIq4JheY9KXGwwJWQ-IeDD/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
     },
     {
       "categoryPath": [
@@ -38851,6 +39431,43 @@
     {
       "categoryPath": [
         "Lectures",
+        "Chapter 10-13"
+      ],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 4,
+      "extension": "pptx",
+      "id": "1O3P6iBs0M6AeYwxmH9nqy1_kF_wD7Hhl",
+      "kind": "slides",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "modifiedTime": "2026-12-28T22:01:14.569Z",
+      "name": "Chapter10-13.pptx",
+      "parentId": "1qGGb_SkLgQy3ntApp2McK-cSPIt7QRdr",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+        "1qGGb_SkLgQy3ntApp2McK-cSPIt7QRdr",
+        "1O3P6iBs0M6AeYwxmH9nqy1_kF_wD7Hhl"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "Lectures",
+        "Chapter 10-13",
+        "Chapter10-13.pptx"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 1735091,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/presentation/d/1O3P6iBs0M6AeYwxmH9nqy1_kF_wD7Hhl/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
         "Chapter 12-13"
       ],
       "courseCode": "CENG625",
@@ -39106,6 +39723,43 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/presentation/d/1cngDks6FswyRk7LLTupjD-k2nXz2tWcg/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
       "firstSeenAt": "2026-08-31T12:24:54.641Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Chapter 08"
+      ],
+      "courseCode": "CENG625",
+      "courseName": "Cryptography & Advanced Computer Security",
+      "depth": 4,
+      "extension": "pptx",
+      "id": "18TgTtXVcMZBxQJBgmx-tTVjB7TYSH6ne",
+      "kind": "slides",
+      "materialType": "lecture",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "modifiedTime": "2026-12-28T22:01:03.363Z",
+      "name": "Chapter8-short.pptx",
+      "parentId": "1ssN5tdQGSzP70-I7B6ABFle7Fe3bxb_t",
+      "pathIds": [
+        "1TW50ZX2s8r7p7nzpR3kl-YBRAbpSt7g2",
+        "1kYzWBEv_rEMUHuOO2sPgGmB9llfC1CfJ",
+        "1KUOFOkCHLcrygb5oUc7tAOSHLWpVHojp",
+        "1ssN5tdQGSzP70-I7B6ABFle7Fe3bxb_t",
+        "18TgTtXVcMZBxQJBgmx-tTVjB7TYSH6ne"
+      ],
+      "pathNames": [
+        "Second Year | Fall Semester",
+        "CENG625 - Cryptography & Advanced Computer Security",
+        "Lectures",
+        "Chapter 08",
+        "Chapter8-short.pptx"
+      ],
+      "semester": "Second Year | Fall Semester",
+      "sizeBytes": 2001981,
+      "sourceId": "year2",
+      "termLabel": null,
+      "webViewLink": "https://docs.google.com/presentation/d/18TgTtXVcMZBxQJBgmx-tTVjB7TYSH6ne/edit?usp=drivesdk&ouid=110887459839678167250&rtpof=true&sd=true",
+      "firstSeenAt": "2026-12-28T22:03:38.035Z"
     },
     {
       "categoryPath": [
