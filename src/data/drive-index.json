@@ -1,7 +1,7 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-29T00:01:31.256Z",
+    "generatedAt": "2026-12-29T00:05:55.002Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
@@ -37,7 +37,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:39.544Z",
+      "modifiedTime": "2026-12-29T00:04:04.626Z",
       "name": "README (start here)",
       "parentId": "15A8bxA33GichTPcZkyXxaZnP_dRyryTq",
       "pathIds": [
@@ -115,7 +115,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:59.411Z",
+      "modifiedTime": "2026-12-29T00:04:23.881Z",
       "name": "README (First Year, Spring Semester)",
       "parentId": "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
       "pathIds": [
@@ -283,7 +283,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:56.369Z",
+      "modifiedTime": "2026-12-29T00:04:20.961Z",
       "name": "README (First Year, Fall Semester)",
       "parentId": "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
       "pathIds": [
@@ -423,7 +423,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:28.290Z",
+      "modifiedTime": "2026-12-29T00:03:53.059Z",
       "name": "README (EENG587 Wireless Communication)",
       "parentId": "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
       "pathIds": [
@@ -598,6 +598,36 @@
       "courseCode": "CENG675",
       "courseName": "Multimedia Networks",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-29T00:03:29.806Z",
+      "name": "CENG675-Syllabus-Spring-2025-2026.pdf",
+      "parentId": "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
+        "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG675 - Multimedia Networks",
+        "CENG675-Syllabus-Spring-2025-2026.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 510372,
+      "sourceId": "year1",
+      "termLabel": "Spring 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG675",
+      "courseName": "Multimedia Networks",
+      "depth": 2,
       "extension": null,
       "id": "1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU",
       "kind": "doc",
@@ -622,36 +652,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/document/d/1oA2EsdQ3aHT_IJRiDtXEOroo2IYyDmCr27gwo67OkmU/edit?usp=drivesdk",
       "firstSeenAt": "2026-10-05T18:26:28.380Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG675",
-      "courseName": "Multimedia Networks",
-      "depth": 2,
-      "extension": "pdf",
-      "id": "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq",
-      "kind": "pdf",
-      "materialType": "other",
-      "mimeType": "application/pdf",
-      "modifiedTime": "2026-12-28T23:31:50.502Z",
-      "name": "CENG675-Syllabus-Spring-2017-2018.pdf",
-      "parentId": "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1mjflikwZCsULyAoGBmmu8J8x5_26nAhW",
-        "1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG675 - Multimedia Networks",
-        "CENG675-Syllabus-Spring-2017-2018.pdf"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 510372,
-      "sourceId": "year1",
-      "termLabel": "Spring 2017-2018",
-      "webViewLink": "https://drive.google.com/file/d/1hN_27KFjONM7MO3V6BGemsW_A5zb7Zdq/view?usp=drivesdk",
-      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -778,6 +778,36 @@
       "courseCode": "CENG566L",
       "courseName": "Machine Learning Laboratory",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-29T00:03:30.925Z",
+      "name": "CENG566L-Syllabus-Spring-2025-2026.pdf",
+      "parentId": "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
+        "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG566L - Machine Learning Laboratory",
+        "CENG566L-Syllabus-Spring-2025-2026.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 57906,
+      "sourceId": "year1",
+      "termLabel": "Spring 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG566L",
+      "courseName": "Machine Learning Laboratory",
+      "depth": 2,
       "extension": null,
       "id": "1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0",
       "kind": "doc",
@@ -802,36 +832,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/document/d/1VO8kGs9TcoqC0ukva3YNiHPqabpp8LbqyowqnrbIGu0/edit?usp=drivesdk",
       "firstSeenAt": "2026-10-05T18:26:28.380Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG566L",
-      "courseName": "Machine Learning Laboratory",
-      "depth": 2,
-      "extension": "pdf",
-      "id": "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ",
-      "kind": "pdf",
-      "materialType": "other",
-      "mimeType": "application/pdf",
-      "modifiedTime": "2026-12-28T23:31:28.051Z",
-      "name": "CENG566L-Syllabus-Spring-2023-2024.pdf",
-      "parentId": "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1f-pH8oPVzXN_Yz0TesY1BRvwHsjoe3H5",
-        "1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG566L - Machine Learning Laboratory",
-        "CENG566L-Syllabus-Spring-2023-2024.pdf"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 57906,
-      "sourceId": "year1",
-      "termLabel": "Spring 2023-2024",
-      "webViewLink": "https://drive.google.com/file/d/1XVRGyIxJaOo_eVHe6QbomWz1StNIewNJ/view?usp=drivesdk",
-      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -1138,6 +1138,36 @@
       "courseCode": "CENG557",
       "courseName": "Advanced Network Architectures",
       "depth": 2,
+      "extension": "pdf",
+      "id": "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-29T00:02:18.323Z",
+      "name": "CENG557-Syllabus-Spring-2025-2026.pdf",
+      "parentId": "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
+        "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "CENG557 - Advanced Network Architectures",
+        "CENG557-Syllabus-Spring-2025-2026.pdf"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 220738,
+      "sourceId": "year1",
+      "termLabel": "Spring 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/15eLQUvoQELcim2caeGS1L4Vsbde55Q2N/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG557",
+      "courseName": "Advanced Network Architectures",
+      "depth": 2,
       "extension": null,
       "id": "1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8",
       "kind": "doc",
@@ -1162,36 +1192,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/document/d/1i1qqMcKLYyOIHcx5fE09IbP6rAn-MM0ljHDYkAckdm8/edit?usp=drivesdk",
       "firstSeenAt": "2026-10-05T18:26:28.380Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG557",
-      "courseName": "Advanced Network Architectures",
-      "depth": 2,
-      "extension": "pdf",
-      "id": "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N",
-      "kind": "pdf",
-      "materialType": "other",
-      "mimeType": "application/pdf",
-      "modifiedTime": "2026-12-28T23:31:44.359Z",
-      "name": "CENG557-Syllabus-2026-2027.pdf",
-      "parentId": "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
-      "pathIds": [
-        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
-        "1NGKWicSFltorrxLrhb4UEj6OinZ1rzeV",
-        "15eLQUvoQELcim2caeGS1L4Vsbde55Q2N"
-      ],
-      "pathNames": [
-        "First Year | Spring Semester",
-        "CENG557 - Advanced Network Architectures",
-        "CENG557-Syllabus-2026-2027.pdf"
-      ],
-      "semester": "First Year | Spring Semester",
-      "sizeBytes": 220738,
-      "sourceId": "year1",
-      "termLabel": "2026-2027",
-      "webViewLink": "https://drive.google.com/file/d/15eLQUvoQELcim2caeGS1L4Vsbde55Q2N/view?usp=drivesdk",
-      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -1318,6 +1318,36 @@
       "courseCode": "CENG507",
       "courseName": "Embedded Systems",
       "depth": 2,
+      "extension": "pdf",
+      "id": "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb",
+      "kind": "pdf",
+      "materialType": "other",
+      "mimeType": "application/pdf",
+      "modifiedTime": "2026-12-29T00:02:17.303Z",
+      "name": "CENG507-Syllabus-Fall-2025-2026.pdf",
+      "parentId": "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+      "pathIds": [
+        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
+        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
+        "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb"
+      ],
+      "pathNames": [
+        "First Year | Fall Semester",
+        "CENG507 - Embedded Systems",
+        "CENG507-Syllabus-Fall-2025-2026.pdf"
+      ],
+      "semester": "First Year | Fall Semester",
+      "sizeBytes": 221017,
+      "sourceId": "year1",
+      "termLabel": "Fall 2025-2026",
+      "webViewLink": "https://drive.google.com/file/d/1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-28T23:42:31.757Z"
+    },
+    {
+      "categoryPath": [],
+      "courseCode": "CENG507",
+      "courseName": "Embedded Systems",
+      "depth": 2,
       "extension": null,
       "id": "1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0",
       "kind": "doc",
@@ -1342,36 +1372,6 @@
       "termLabel": null,
       "webViewLink": "https://docs.google.com/document/d/1RMbJ7vm5IP9ljy5Gm939MjbRTl35OLgT8RTJ9UmTrS0/edit?usp=drivesdk",
       "firstSeenAt": "2026-10-05T18:26:28.380Z"
-    },
-    {
-      "categoryPath": [],
-      "courseCode": "CENG507",
-      "courseName": "Embedded Systems",
-      "depth": 2,
-      "extension": "pdf",
-      "id": "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb",
-      "kind": "pdf",
-      "materialType": "other",
-      "mimeType": "application/pdf",
-      "modifiedTime": "2026-12-28T23:31:41.739Z",
-      "name": "CENG507-Syllabus-2026-2027.pdf",
-      "parentId": "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
-      "pathIds": [
-        "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
-        "1432OoeuqOyaf-cNuDrYiAr6vcuy7k3Ee",
-        "1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb"
-      ],
-      "pathNames": [
-        "First Year | Fall Semester",
-        "CENG507 - Embedded Systems",
-        "CENG507-Syllabus-2026-2027.pdf"
-      ],
-      "semester": "First Year | Fall Semester",
-      "sizeBytes": 221017,
-      "sourceId": "year1",
-      "termLabel": "2026-2027",
-      "webViewLink": "https://drive.google.com/file/d/1L6l_v1r1zy7OMvLifQXMAjtOLVlpCZfb/view?usp=drivesdk",
-      "firstSeenAt": "2026-12-28T23:42:31.757Z"
     },
     {
       "categoryPath": [],
@@ -32098,7 +32098,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:42.345Z",
+      "modifiedTime": "2026-12-29T00:04:07.671Z",
       "name": "README (start here)",
       "parentId": "1O5i5a7CgmPEwQ7G6MFyM75zIfmtDi5pt",
       "pathIds": [
@@ -48341,7 +48341,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:56:44.924Z",
+      "modifiedTime": "2026-12-29T00:04:10.367Z",
       "name": "README (start here)",
       "parentId": "1Ed1qu98go160SHcte4FstkPVhxX9pRK1",
       "pathIds": [
