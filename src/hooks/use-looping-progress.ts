@@ -1,6 +1,7 @@
 import type { MotionValue } from "motion/react";
 import { animate, useMotionValue, useReducedMotion } from "motion/react";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
+import { useLoopRunning } from "@/hooks/use-loop-running";
 
 export interface LoopingProgress {
   durationSeconds: number;
@@ -18,11 +19,14 @@ export interface LoopingProgressValues {
 }
 
 /** Runs a drawing on its own clock rather than the reader's scroll position.
- * When motion is reduced it settles on the finished state instead of cycling. */
+ * When motion is reduced it settles on the finished state instead of cycling,
+ * and out of view it stops, then carries on from the same point. */
 export function useLoopingProgress(
   loop: LoopingProgress
 ): LoopingProgressValues {
   const shouldReduceMotion = useReducedMotion();
+  const isRunning = useLoopRunning();
+  const elapsed = useRef(0);
   const progress = useMotionValue(0);
   const opacity = useMotionValue(1);
 
@@ -30,6 +34,9 @@ export function useLoopingProgress(
     if (shouldReduceMotion) {
       progress.set(1);
       opacity.set(1);
+      return;
+    }
+    if (!isRunning) {
       return;
     }
 
@@ -50,12 +57,17 @@ export function useLoopingProgress(
       }),
     ];
 
+    for (const run of runs) {
+      run.time = elapsed.current;
+    }
+
     return () => {
+      elapsed.current = runs[0].time;
       for (const run of runs) {
         run.stop();
       }
     };
-  }, [shouldReduceMotion, progress, opacity, loop]);
+  }, [shouldReduceMotion, isRunning, progress, opacity, loop]);
 
   return { opacity, progress };
 }

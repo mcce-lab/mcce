@@ -1,15 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { SearchIcon } from "lucide-react";
-import { m, useReducedMotion } from "motion/react";
 import { FeatureTile } from "@/components/marketing/feature-tile";
 import { Badge } from "@/components/ui/badge";
 import { SEARCH_PREVIEW_CHIPS, SEARCH_PREVIEW_QUERY } from "@/config/features";
 
-const CARET_BLINK_SECONDS = 1.2;
-
 export function SearchFeatureTile() {
-  const shouldReduceMotion = useReducedMotion();
-
   return (
     <Link className="block h-full" search={{ q: "" }} to="/search">
       <FeatureTile
@@ -24,14 +19,9 @@ export function SearchFeatureTile() {
           <div className="bg-background flex items-center gap-2 rounded border-2 px-3 py-2 shadow-sm">
             <SearchIcon className="text-muted-foreground size-4 shrink-0" />
             <span className="truncate text-sm">{SEARCH_PREVIEW_QUERY}</span>
-            <m.span
-              animate={shouldReduceMotion ? undefined : { opacity: [1, 0, 1] }}
+            <span
               aria-hidden="true"
-              className="bg-foreground h-4 w-0.5 shrink-0"
-              transition={{
-                duration: CARET_BLINK_SECONDS,
-                repeat: Number.POSITIVE_INFINITY,
-              }}
+              className="caret-blink bg-foreground h-4 w-0.5 shrink-0"
             />
           </div>
 

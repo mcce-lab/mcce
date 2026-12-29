@@ -60,9 +60,7 @@ export const CONTACT_DOT_WINDOW: StaggerWindow = {
 
 /** Runs on its own clock rather than the loop's, so the mark keeps a pulse
  * through the long hold instead of freezing once everything has arrived. */
-export const CONTACT_DOT_PULSE_SECONDS = 1.4;
 export const CONTACT_DOT_PULSE_DELAY = 0.16;
-export const CONTACT_DOT_PULSE_OPACITY = [1, 0.35, 1];
 
 export const CONTACT_MARK_LOOP: LoopingProgress = {
   durationSeconds: 8,
