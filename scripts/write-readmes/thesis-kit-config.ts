@@ -14,11 +14,11 @@ export const SKILL_COLUMN_WIDTHS = [188, 136, 300] as const;
 export const KIT_REQUIREMENT_ROWS: string[][] = [
   [
     "Windows",
-    "The report engine drives Word on Windows. macOS and Linux are not supported.",
+    "The report engine drives Word on Windows. macOS and Linux are not supported, but the report can be edited from any computer in Word for the web.",
   ],
   [
     "Desktop Microsoft Word",
-    "Tested with Microsoft 365. Office 2016 or later should work but is untested. Word for the web does not work.",
+    "Tested with Microsoft 365. Office 2016 or later should work but is untested. The free Word for the web can edit the report in between, but it cannot replace desktop Word.",
   ],
   [
     'Python 3.11 or later, from <a href="https://www.python.org/downloads/windows/">python.org</a>',

@@ -11,7 +11,8 @@ import type {
 /**
  * Copy for /thesis/kit. Every claim here comes from the kit's repository
  * (README, CHANGELOG, docs/design.md, docs/decisions.md, ACCESSIBILITY.md,
- * the skills and the LIU pack) as of v0.7.1, read 2026-12-26. The version,
+ * docs/word-for-the-web.md, the skills and the LIU pack) as of v0.8.0, read
+ * 2026-12-29. The version,
  * the release, and the skill list are not here: they come from
  * src/data/thesis-kit.json, which a scheduled sync keeps current.
  */
@@ -251,7 +252,7 @@ export const THESIS_KIT_SETUP_PROMPT: ThesisKitCommand = {
     "",
     "1. Check this computer and tell me what you find:",
     "   - Windows",
-    "   - desktop Microsoft Word (the kit is tested with Microsoft 365; Office 2016 or later should work but is untested), not Word for the web",
+    "   - desktop Microsoft Word (the kit is tested with Microsoft 365; Office 2016 or later should work but is untested). The free Word for the web can edit the report in between, but it cannot replace desktop Word",
     "   - Python 3.11 or later, with the py launcher (py --version)",
     "   - Git for Windows (recommended, not required)",
     "   For anything missing, tell me where to get it, wait until I have installed it, then check again.",
@@ -371,6 +372,11 @@ export const THESIS_KIT_CHECKS: ThesisNamedItem[] = [
   },
   {
     detail:
+      "Edit the report in the free Word for the web, from any computer, then bring it back. The kit says what changed, which citations and captions were lost, and what to do next, and desktop Word refreshes every number.",
+    title: "Write in the browser, build on Windows",
+  },
+  {
+    detail:
       "Your original file is never changed. You see each edit before it is made, nothing is saved if any other text would change, and a before-and-after table shows your supervisor how each note was answered.",
     title: "Only the edits you agreed to",
   },
@@ -448,8 +454,23 @@ export const THESIS_KIT_PRIVACY: ThesisNamedItem[] = [
 export const THESIS_KIT_LIMITS: ThesisNamedItem[] = [
   {
     detail:
-      "The report module drives desktop Microsoft Word on Windows. macOS, Linux, and Word for the web are not supported. It is tested with Microsoft 365 Word on Windows 11. Office 2016 or later should work but is untested.",
-    title: "Windows and desktop Word only",
+      "Placing chapters, live citations and captions, the checks, and the PDF need desktop Microsoft Word on Windows. One such computer in the group is enough. The kit does not run on macOS or Linux. It is tested with Microsoft 365 Word on Windows 11. Office 2016 or later should work but is untested.",
+    title: "The report is built on Windows",
+  },
+  {
+    detail:
+      "You can write, comment, and track changes there. No command was found to insert a caption or a cross-reference or to update a field, so type a citation as [2] and a mention as Figure 1-1, and the kit makes them live afterwards. New captions wait for Windows.",
+    title: "Word for the web is for editing",
+  },
+  {
+    detail:
+      "While a copy is out on the web, the kit does not change the report, and it does not merge two versions. A copy is not taken back while its text refers to a deleted caption, heading, or reference, or if a section break was added or removed. You upload and download the file yourself.",
+    title: "One copy on the web at a time",
+  },
+  {
+    detail:
+      "The web round trip was tested on the demo report, with a free account. Footnotes, equations, new pictures, and new tables made on the web, and two people editing at the same moment, were not tested. Look at such parts in desktop Word.",
+    title: "Untested on the web",
   },
   {
     detail:
@@ -487,6 +508,11 @@ export const THESIS_KIT_LIMITS: ThesisNamedItem[] = [
     title: "Some fixes are by hand",
   },
 ];
+
+export const THESIS_KIT_LIMITS_LINK: ThesisKitLink = {
+  href: repoPath("docs/word-for-the-web.md"),
+  label: "Word for the web: how it works and every limit",
+};
 
 export const THESIS_KIT_DEMO = {
   linkLabel: "Open the demo thesis",
@@ -538,8 +564,8 @@ export const THESIS_KIT_FAQ: ThesisKitQuestion[] = [
   },
   {
     answer:
-      "Windows, desktop Microsoft Word, Python 3.11 or later with the py launcher, and Claude Code. The doctor skill checks the computer and installs the Python packages it needs, after asking.",
-    question: "What do I need to run it?",
+      "Windows, desktop Microsoft Word, Python 3.11 or later with the py launcher, and Claude Code. The free Word for the web is not enough on its own: you can edit the report there from any computer, a Mac included, but one Windows computer with desktop Word still builds and checks it.",
+    question: "What do I need, and is the free Word for the web enough?",
   },
   {
     answer:

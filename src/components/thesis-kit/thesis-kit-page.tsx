@@ -1,4 +1,5 @@
 import { SectionDividerDots } from "@/components/marketing/section-divider-dots";
+import { TextLink } from "@/components/text-link";
 import { ThesisJump } from "@/components/thesis/thesis-jump";
 import { ThesisNamedSection } from "@/components/thesis/thesis-named-section";
 import { ThesisKitChecks } from "@/components/thesis-kit/thesis-kit-checks";
@@ -17,6 +18,7 @@ import { ThesisKitStartPoints } from "@/components/thesis-kit/thesis-kit-start-p
 import { THESIS_KIT_PATH } from "@/config/thesis";
 import {
   THESIS_KIT_LIMITS,
+  THESIS_KIT_LIMITS_LINK,
   THESIS_KIT_ORDER,
   THESIS_KIT_PRIVACY,
   THESIS_KIT_SECTIONS,
@@ -53,7 +55,13 @@ export function ThesisKitPage({ kit }: ThesisKitPageProps) {
         id={limits.id}
         items={THESIS_KIT_LIMITS}
         title={limits.title}
-      />
+      >
+        <p className="text-sm">
+          <TextLink href={THESIS_KIT_LIMITS_LINK.href}>
+            {THESIS_KIT_LIMITS_LINK.label}
+          </TextLink>
+        </p>
+      </ThesisNamedSection>
       <SectionDividerDots />
       <ThesisKitDemo />
       <ThesisKitPacks />
