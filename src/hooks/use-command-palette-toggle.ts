@@ -26,14 +26,25 @@ export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
   }, [loadDialog]);
 
   const handleOpenChange = useCallback(
-    (nextOpen: boolean) => {
-      if (nextOpen) {
-        playClick();
-        setHasOpened(true);
+    async (nextOpen: boolean) => {
+      if (!nextOpen) {
+        setOpen(false);
+        return;
       }
-      setOpen(nextOpen);
+      playClick();
+      try {
+        await loadDialog();
+        setHasOpened(true);
+        setOpen(true);
+      } catch {
+        // A tab left open across a deploy asks for a file that is gone. A fresh
+        // page has the new one, and offline there is nothing to go to.
+        if (navigator.onLine) {
+          window.location.assign("/search");
+        }
+      }
     },
-    [playClick]
+    [loadDialog, playClick]
   );
   const handleOpenClick = useCallback(
     () => handleOpenChange(true),

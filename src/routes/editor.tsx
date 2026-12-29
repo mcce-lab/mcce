@@ -1,16 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { EditorViewportNotice } from "@/components/pdf-editor/editor-viewport-notice";
-import { PdfEditorWorkspace } from "@/components/pdf-editor/pdf-editor-workspace";
+import { EditorWorkspaceLoader } from "@/components/pdf-editor/editor-workspace-loader";
 import { EDITOR_NARROW_ONLY_CLASS } from "@/config/pdf-editor";
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import { useEditorViewport } from "@/hooks/use-editor-viewport";
 import { useIsHydrated } from "@/hooks/use-is-hydrated";
 import { useLocalEditorFile } from "@/hooks/use-local-editor-file";
 import { isLocalFileId } from "@/lib/pdf-editor/editor-search";
-import {
-  editorFileQueryOptions,
-  editorTreeQueryOptions,
-} from "@/lib/pdf-editor/queries";
+import { preloadWorkspace } from "@/lib/pdf-editor/preload-workspace";
+import { editorFileQueryOptions } from "@/lib/pdf-editor/queries";
 import type { EditorSearch } from "@/lib/pdf-editor/types";
 import { readOptionalString } from "@/lib/search-params";
 import { buildPageMeta } from "@/lib/seo/meta";
@@ -32,12 +30,12 @@ export const Route = createFileRoute("/editor")({
   loader: async ({ context, deps }) => {
     const besideId =
       deps.beside && !isLocalFileId(deps.beside) ? deps.beside : undefined;
-    const [tree, file, besideFile] = await Promise.all([
-      context.queryClient.ensureQueryData(editorTreeQueryOptions),
+    const [file, besideFile] = await Promise.all([
       context.queryClient.ensureQueryData(editorFileQueryOptions(deps.file)),
       context.queryClient.ensureQueryData(editorFileQueryOptions(besideId)),
+      preloadWorkspace(context.queryClient),
     ]);
-    return { besideFile, file, tree };
+    return { besideFile, file };
   },
   // Typed up front so inference does not depend on key order, which the
   // formatter sorts alphabetically, putting this after the loader that reads it.
@@ -57,7 +55,7 @@ export const Route = createFileRoute("/editor")({
 });
 
 function EditorPage() {
-  const { besideFile, file, tree } = Route.useLoaderData();
+  const { besideFile, file } = Route.useLoaderData();
   const { beside, clips, focus, local, set, setId } = Route.useSearch();
   // A file from the index wins if the URL somehow names both.
   const localFile = useLocalEditorFile(file ? undefined : local);
@@ -85,11 +83,10 @@ function EditorPage() {
     node !== null && besideNode !== null && besideNode.id !== node.id;
 
   return (
-    <PdfEditorWorkspace
+    <EditorWorkspaceLoader
       beside={isSplit ? besideNode : null}
       focus={focus}
       node={node}
-      nodes={tree}
       setLink={{ beside, clips, set, setId }}
     />
   );

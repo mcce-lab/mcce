@@ -9,6 +9,7 @@ import { AppErrorBoundary } from "@/components/app-error-boundary";
 import { AppHeader } from "@/components/app-header";
 import { DevToolsPanel } from "@/components/dev-tools-panel";
 import { SiteFooter } from "@/components/footer/site-footer";
+import { NavigationProgress } from "@/components/navigation-progress";
 import { NotFound } from "@/components/not-found";
 import { PageMargins } from "@/components/page-margins";
 import { RecentNodesProvider } from "@/components/providers/recent-nodes-provider";
@@ -262,6 +263,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             <SavedNodesProvider>
               <RecentNodesProvider>
                 <AppErrorBoundary>
+                  <NavigationProgress />
                   <AppShell>{children}</AppShell>
                 </AppErrorBoundary>
               </RecentNodesProvider>
