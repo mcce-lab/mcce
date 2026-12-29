@@ -1,12 +1,14 @@
-import { useMemo } from "react";
+import { useDeferredValue, useMemo } from "react";
 import { buildChildrenMap } from "@/lib/drive/children-map";
 import { buildFacetOptions } from "@/lib/drive/facets";
 import { filterNodes } from "@/lib/drive/filter";
-import { searchNodes } from "@/lib/drive/search";
+import { findNodes, hasSearchCriteria } from "@/lib/drive/find-nodes";
 import type { DriveNode, SearchFilterValues } from "@/lib/drive/types";
 
 export function useDriveSearch(nodes: DriveNode[], values: SearchFilterValues) {
-  const { q, semester, course, kind, material } = values;
+  const { semester, course, kind, material } = values;
+  // The field keeps up with typing while the results follow a moment later.
+  const q = useDeferredValue(values.q);
 
   const facets = useMemo(() => buildFacetOptions(nodes), [nodes]);
   const childrenMap = useMemo(() => buildChildrenMap(nodes), [nodes]);
@@ -18,21 +20,17 @@ export function useDriveSearch(nodes: DriveNode[], values: SearchFilterValues) {
     return buildFacetOptions(filterNodes(nodes, { semester })).courses;
   }, [nodes, facets.courses, semester]);
 
-  const hasCriteria =
-    q.trim().length > 0 || Boolean(semester || course || kind || material);
+  const results = useMemo(
+    () => findNodes(nodes, { course, kind, material, q, semester }),
+    [nodes, q, semester, course, kind, material]
+  );
 
-  const results = useMemo(() => {
-    if (!hasCriteria) {
-      return [];
-    }
-    const filtered = filterNodes(nodes, {
-      courseCode: course,
-      kind,
-      materialType: material,
-      semester,
-    });
-    return searchNodes(filtered, q);
-  }, [nodes, q, semester, course, kind, material, hasCriteria]);
-
-  return { childrenMap, courseOptions, facets, hasCriteria, results };
+  return {
+    childrenMap,
+    courseOptions,
+    criteriaKey: JSON.stringify([q, semester, course, kind, material]),
+    facets,
+    hasCriteria: hasSearchCriteria({ course, kind, material, q, semester }),
+    results,
+  };
 }

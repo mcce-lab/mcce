@@ -21,3 +21,7 @@ export const SEARCH_SYNONYMS: Record<string, string[]> = {
 export function expandToken(token: string): string[] {
   return [token, ...(SEARCH_SYNONYMS[token] ?? [])];
 }
+
+/** Cards added to a long result list at a time, and how far ahead of the screen. */
+export const SEARCH_RESULTS_STEP = 48;
+export const SEARCH_RESULTS_MARGIN = "1200px";
