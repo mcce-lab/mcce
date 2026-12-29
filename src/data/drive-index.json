@@ -1,14 +1,14 @@
 {
   "meta": {
     "baselineAt": "2026-08-17T06:41:16.505Z",
-    "generatedAt": "2026-12-28T23:54:17.321Z",
+    "generatedAt": "2026-12-29T00:01:31.256Z",
     "sources": [
       {
         "description": "LIU - MCCE | First Year, Both Semesters | materials, videos, exercises, and previous exams.",
-        "fileCount": 687,
+        "fileCount": 690,
         "folderCount": 201,
         "id": "year1",
-        "totalBytes": 14608317040
+        "totalBytes": 14608317571
       },
       {
         "description": "LIU - MCCE | Second Year, Fall Semester | materials, videos, exercises, and previous exams.",
@@ -37,7 +37,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:46:58.652Z",
+      "modifiedTime": "2026-12-28T23:56:39.544Z",
       "name": "README (start here)",
       "parentId": "15A8bxA33GichTPcZkyXxaZnP_dRyryTq",
       "pathIds": [
@@ -115,7 +115,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:47:18.992Z",
+      "modifiedTime": "2026-12-28T23:56:59.411Z",
       "name": "README (First Year, Spring Semester)",
       "parentId": "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
       "pathIds": [
@@ -283,7 +283,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:47:15.867Z",
+      "modifiedTime": "2026-12-28T23:56:56.369Z",
       "name": "README (First Year, Fall Semester)",
       "parentId": "1SGGavAf2Z-ki5o0bDa4jyvZ_RYsEXbzV",
       "pathIds": [
@@ -423,7 +423,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:45:41.057Z",
+      "modifiedTime": "2026-12-28T23:56:28.290Z",
       "name": "README (EENG587 Wireless Communication)",
       "parentId": "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
       "pathIds": [
@@ -10018,6 +10018,43 @@
       "courseCode": "EENG587",
       "courseName": "Wireless Communication",
       "depth": 4,
+      "extension": "txt",
+      "id": "1O2NVefIX6slYg2r-IiOuiYeOT956X2iq",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-29T00:00:46.870Z",
+      "name": "Lecture-7-Practice-Link.txt",
+      "parentId": "194EYTIzslOi0O_u36WAoyFNZDPXviNsb",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "194EYTIzslOi0O_u36WAoyFNZDPXviNsb",
+        "1O2NVefIX6slYg2r-IiOuiYeOT956X2iq"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 07",
+        "Lecture-7-Practice-Link.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 159,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1O2NVefIX6slYg2r-IiOuiYeOT956X2iq/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-29T00:01:31.256Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 07"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
       "extension": "mp4",
       "id": "1WD4WyVtq0JImgIa_S89XeaclOVWlXZkV",
       "kind": "video",
@@ -10120,6 +10157,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/1Z3zekz2X06yeS3-b2fZ6IpBI15S3wDYG/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 08"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
+      "extension": "txt",
+      "id": "1H_p0Xwa_ISj_0e4uRdSdSKimSfngTMOK",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-29T00:00:48.050Z",
+      "name": "Lecture-8-Practice-Link.txt",
+      "parentId": "1PklSxAeef4WeUZYyvm_UBm1l3FpqQPEj",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "1PklSxAeef4WeUZYyvm_UBm1l3FpqQPEj",
+        "1H_p0Xwa_ISj_0e4uRdSdSKimSfngTMOK"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 08",
+        "Lecture-8-Practice-Link.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 198,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1H_p0Xwa_ISj_0e4uRdSdSKimSfngTMOK/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-29T00:01:31.256Z"
     },
     {
       "categoryPath": [
@@ -10268,6 +10342,43 @@
       "termLabel": null,
       "webViewLink": "https://drive.google.com/file/d/19Ll6Is7-VOT4t_5XlthANdQwVAyLIduv/view?usp=drivesdk",
       "firstSeenAt": "2026-08-17T06:41:16.505Z"
+    },
+    {
+      "categoryPath": [
+        "Lectures",
+        "Lecture 09"
+      ],
+      "courseCode": "EENG587",
+      "courseName": "Wireless Communication",
+      "depth": 4,
+      "extension": "txt",
+      "id": "1QacKrxDM_QQ1U2v41SP28leeh_-8R6w4",
+      "kind": "text",
+      "materialType": "lecture",
+      "mimeType": "text/plain",
+      "modifiedTime": "2026-12-29T00:00:50.431Z",
+      "name": "Lecture-9-Practice-Link.txt",
+      "parentId": "1_DxfbOB6H8nxtoIKIoTDKVCuXsFwbLTM",
+      "pathIds": [
+        "1w9brDt63Ma-miOLPet9JNru8AnWzpfRI",
+        "12terLwVgzvDHZAifTdF8uPqd1IL1vZHA",
+        "1LR2xe_6sBZqB7E8g7b04slBq9BEw-J2y",
+        "1_DxfbOB6H8nxtoIKIoTDKVCuXsFwbLTM",
+        "1QacKrxDM_QQ1U2v41SP28leeh_-8R6w4"
+      ],
+      "pathNames": [
+        "First Year | Spring Semester",
+        "EENG587 - Wireless Communication",
+        "Lectures",
+        "Lecture 09",
+        "Lecture-9-Practice-Link.txt"
+      ],
+      "semester": "First Year | Spring Semester",
+      "sizeBytes": 174,
+      "sourceId": "year1",
+      "termLabel": null,
+      "webViewLink": "https://drive.google.com/file/d/1QacKrxDM_QQ1U2v41SP28leeh_-8R6w4/view?usp=drivesdk",
+      "firstSeenAt": "2026-12-29T00:01:31.256Z"
     },
     {
       "categoryPath": [
@@ -31987,7 +32098,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:47:01.371Z",
+      "modifiedTime": "2026-12-28T23:56:42.345Z",
       "name": "README (start here)",
       "parentId": "1O5i5a7CgmPEwQ7G6MFyM75zIfmtDi5pt",
       "pathIds": [
@@ -48230,7 +48341,7 @@
       "kind": "doc",
       "materialType": "other",
       "mimeType": "application/vnd.google-apps.document",
-      "modifiedTime": "2026-12-28T23:47:03.889Z",
+      "modifiedTime": "2026-12-28T23:56:44.924Z",
       "name": "README (start here)",
       "parentId": "1Ed1qu98go160SHcte4FstkPVhxX9pRK1",
       "pathIds": [
