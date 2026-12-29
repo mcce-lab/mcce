@@ -3,6 +3,7 @@
 @import "shadcn/tailwind.css";
 @import "@fontsource/archivo-black";
 @import "@fontsource-variable/space-grotesk";
+@import "./styles/font-fallbacks.css";
 @import "./styles/pdf-text-layer.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -66,8 +67,8 @@
   --scrollbar-size: 10px;
   --scrollbar-track: var(--muted);
   --scrollbar-hatch: color-mix(in oklab, var(--border) 14%, transparent);
-  --font-head: "Archivo Black", sans-serif;
-  --font-sans: "Space Grotesk Variable", sans-serif;
+  --font-head: "Archivo Black", "Archivo Black Fallback", sans-serif;
+  --font-sans: "Space Grotesk Variable", "Space Grotesk Fallback", sans-serif;
   --radius: 0.25rem;
   --background: #fff7e8;
   --foreground: #1a1815;
