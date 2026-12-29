@@ -10,33 +10,34 @@ import { RESOURCES_HERO } from "@/config/resources/copy";
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import { useResourceResults } from "@/hooks/use-resource-results";
 import type {
+  BadgeFilter,
+  ResourceEntry,
   ResourceFilterValues,
-  ResourcesIndex,
 } from "@/lib/resources/types";
 import { categoryUrl, RESOURCES_URL } from "@/lib/seo/resources-head";
 import { buildToolsSchema } from "@/lib/seo/resources-schema";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
 
 interface ResourcesCategoryPageProps {
+  /** Across the whole catalog, not only this category. */
+  badgeCounts: Record<BadgeFilter, number>;
   category: ResourceCategory;
-  index: ResourcesIndex;
   onChange: (patch: Partial<ResourceFilterValues>) => void;
   onClear: () => void;
+  tools: ResourceEntry[];
   values: ResourceFilterValues;
 }
 
 export function ResourcesCategoryPage({
+  badgeCounts,
   category,
-  index,
   onChange,
   onClear,
+  tools,
   values,
 }: ResourcesCategoryPageProps) {
   const scoped = { ...values, category: category.id };
-  const { badgeCounts, hasCriteria, results } = useResourceResults(
-    index.tools,
-    scoped
-  );
+  const { hasCriteria, results } = useResourceResults(tools, scoped);
   const url = categoryUrl(category.id);
 
   return (
