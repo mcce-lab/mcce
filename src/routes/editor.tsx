@@ -7,8 +7,11 @@ import { useEditorViewport } from "@/hooks/use-editor-viewport";
 import { useIsHydrated } from "@/hooks/use-is-hydrated";
 import { useLocalEditorFile } from "@/hooks/use-local-editor-file";
 import { isLocalFileId } from "@/lib/pdf-editor/editor-search";
-import { preloadWorkspace } from "@/lib/pdf-editor/preload-workspace";
-import { editorFileQueryOptions } from "@/lib/pdf-editor/queries";
+import { isSmallScreen } from "@/lib/pdf-editor/is-small-screen";
+import {
+  editorFileQueryOptions,
+  editorTreeQueryOptions,
+} from "@/lib/pdf-editor/queries";
 import type { EditorSearch } from "@/lib/pdf-editor/types";
 import { readOptionalString } from "@/lib/search-params";
 import { buildPageMeta } from "@/lib/seo/meta";
@@ -33,7 +36,10 @@ export const Route = createFileRoute("/editor")({
     const [file, besideFile] = await Promise.all([
       context.queryClient.ensureQueryData(editorFileQueryOptions(deps.file)),
       context.queryClient.ensureQueryData(editorFileQueryOptions(besideId)),
-      preloadWorkspace(context.queryClient),
+      // A small screen only shows a notice, which has no use for the file list.
+      isSmallScreen()
+        ? undefined
+        : context.queryClient.ensureQueryData(editorTreeQueryOptions),
     ]);
     return { besideFile, file };
   },
