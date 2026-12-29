@@ -1,0 +1,32 @@
+/* Waits a moment before showing, so a page that opens at once does not flash. */
+.navigation-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 4px;
+  pointer-events: none;
+  background: var(--primary);
+  transform-origin: left;
+  animation: navigation-progress 8s cubic-bezier(0, 0.7, 0.2, 1) 120ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation-progress {
+    animation: navigation-progress-appear 1ms 120ms both;
+  }
+}
+
+@keyframes navigation-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(0.95);
+  }
+}
+
+@keyframes navigation-progress-appear {
+  from {
+    opacity: 0;
+  }
+}
