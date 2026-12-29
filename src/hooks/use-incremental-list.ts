@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 /** Survives leaving the page, so Back returns to a list tall enough to restore the scroll position. */
 let lastShown: { count: number; key: string } | undefined;
@@ -18,6 +18,7 @@ export function useIncrementalList<T>(
   );
   const count = shown.key === key ? shown.count : step;
   const hasMore = count < items.length;
+  const visible = useMemo(() => items.slice(0, count), [items, count]);
 
   useEffect(() => {
     lastShown = { count, key };
@@ -38,5 +39,5 @@ export function useIncrementalList<T>(
     return () => observer.disconnect();
   }, [count, hasMore, key, margin, step]);
 
-  return { hasMore, sentinelRef, visible: items.slice(0, count) };
+  return { hasMore, sentinelRef, visible };
 }

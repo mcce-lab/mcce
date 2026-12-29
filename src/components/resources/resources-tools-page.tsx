@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+import { IncrementalList } from "@/components/incremental-list";
 import { SectionDividerDots } from "@/components/marketing/section-divider-dots";
 import { ResourceBadgeLegend } from "@/components/resources/resource-badge-legend";
 import { ResourceCategoryJump } from "@/components/resources/resource-category-jump";
@@ -36,12 +38,12 @@ export function ResourcesToolsPage({
   tools,
   values,
 }: ResourcesToolsPageProps) {
-  const { badgeCounts, hasCriteria, results, sections } = useResourceResults(
-    tools,
-    values
+  const { badgeCounts, hasCriteria, isRanked, listKey, results, sections } =
+    useResourceResults(tools, values);
+  const schema = useMemo(
+    () => buildToolsSchema(tools, "MCCE tools", RESOURCES_URL),
+    [tools]
   );
-  const isRanked = Boolean(values.q?.trim());
-  const showJump = !(isRanked || values.category) && sections.length > 1;
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 py-8 sm:p-6 sm:py-14">
@@ -64,9 +66,15 @@ export function ResourcesToolsPage({
 
       {results.length === 0 ? <ResourceEmptyState onClear={onClear} /> : null}
 
-      {isRanked ? <ResourceGrid tools={results} /> : null}
+      {isRanked ? (
+        <IncrementalList items={results} listKey={listKey}>
+          {(visible) => <ResourceGrid tools={visible} />}
+        </IncrementalList>
+      ) : null}
 
-      {showJump ? <ResourceCategoryJump sections={sections} /> : null}
+      {sections.length > 1 ? (
+        <ResourceCategoryJump sections={sections} />
+      ) : null}
 
       {isRanked
         ? null
@@ -81,7 +89,7 @@ export function ResourcesToolsPage({
       <ResourceBadgeLegend />
       <ResourceSuggestBlock />
 
-      <JsonLd data={buildToolsSchema(tools, "MCCE tools", RESOURCES_URL)} />
+      <JsonLd data={schema} />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: SITE_NAME, url: SITE_URL },

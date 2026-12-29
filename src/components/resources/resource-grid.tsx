@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { ResourceCard } from "@/components/resources/resource-card";
 import type { ResourceEntry } from "@/lib/resources/types";
 
@@ -5,7 +6,7 @@ interface ResourceGridProps {
   tools: ResourceEntry[];
 }
 
-export function ResourceGrid({ tools }: ResourceGridProps) {
+function ResourceGridList({ tools }: ResourceGridProps) {
   return (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {tools.map((tool) => (
@@ -16,3 +17,6 @@ export function ResourceGrid({ tools }: ResourceGridProps) {
     </ul>
   );
 }
+
+/** Memoised so typing in the filters does not draw the same cards again. */
+export const ResourceGrid = memo(ResourceGridList);

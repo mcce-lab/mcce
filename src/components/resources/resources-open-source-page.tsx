@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+import { IncrementalList } from "@/components/incremental-list";
 import { SectionDividerDots } from "@/components/marketing/section-divider-dots";
 import { RepoChecklist } from "@/components/resources/repo-checklist";
 import { RepoDomainSection } from "@/components/resources/repo-domain-section";
@@ -30,8 +32,14 @@ export function ResourcesOpenSourcePage({
   repos,
   values,
 }: ResourcesOpenSourcePageProps) {
-  const { hasCriteria, results, sections } = useRepoResults(repos, values);
-  const isRanked = Boolean(values.q?.trim());
+  const { hasCriteria, isRanked, listKey, results, sections } = useRepoResults(
+    repos,
+    values
+  );
+  const schema = useMemo(
+    () => buildReposSchema(repos, RESOURCES_OPEN_SOURCE_URL),
+    [repos]
+  );
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 py-8 sm:p-6 sm:py-14">
@@ -51,7 +59,11 @@ export function ResourcesOpenSourcePage({
       </ResourcesHero>
 
       {results.length === 0 ? <ResourceEmptyState onClear={onClear} /> : null}
-      {isRanked ? <RepoGrid repos={results} /> : null}
+      {isRanked ? (
+        <IncrementalList items={results} listKey={listKey}>
+          {(visible) => <RepoGrid repos={visible} />}
+        </IncrementalList>
+      ) : null}
       {isRanked
         ? null
         : sections.map((section) => (
@@ -61,7 +73,7 @@ export function ResourcesOpenSourcePage({
       <SectionDividerDots />
       <RepoChecklist />
 
-      <JsonLd data={buildReposSchema(repos, RESOURCES_OPEN_SOURCE_URL)} />
+      <JsonLd data={schema} />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: SITE_NAME, url: SITE_URL },

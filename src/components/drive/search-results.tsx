@@ -1,14 +1,8 @@
 import { memo } from "react";
 import { NodeGrid } from "@/components/drive/node-grid";
 import { SearchEmptyState } from "@/components/drive/search-empty-state";
-import { SEARCH_RESULTS_MARGIN, SEARCH_RESULTS_STEP } from "@/config/search";
-import { useIncrementalList } from "@/hooks/use-incremental-list";
+import { IncrementalList } from "@/components/incremental-list";
 import type { DriveNode } from "@/lib/drive/types";
-
-const RESULTS_WINDOW = {
-  margin: SEARCH_RESULTS_MARGIN,
-  step: SEARCH_RESULTS_STEP,
-} as const;
 
 interface SearchResultsProps {
   childrenMap: Map<string, DriveNode[]>;
@@ -26,12 +20,6 @@ function SearchResultList({
   isLoading,
   results,
 }: SearchResultsProps) {
-  const { hasMore, sentinelRef, visible } = useIncrementalList(
-    results,
-    criteriaKey,
-    RESULTS_WINDOW
-  );
-
   if (!hasCriteria) {
     return (
       <SearchEmptyState
@@ -60,10 +48,11 @@ function SearchResultList({
   }
 
   return (
-    <>
-      <NodeGrid childrenMap={childrenMap} nodes={visible} showPath />
-      {hasMore ? <div aria-hidden="true" ref={sentinelRef} /> : null}
-    </>
+    <IncrementalList items={results} listKey={criteriaKey}>
+      {(visible) => (
+        <NodeGrid childrenMap={childrenMap} nodes={visible} showPath />
+      )}
+    </IncrementalList>
   );
 }
 
