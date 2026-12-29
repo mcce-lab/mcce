@@ -2,10 +2,10 @@
   "license": "Apache-2.0",
   "pluginName": "thesis",
   "release": {
-    "name": "v0.7.1: Tracked changes that belong together",
-    "publishedAt": "2026-12-23T00:54:58Z",
-    "tag": "v0.7.1",
-    "url": "https://github.com/mcce-lab/agentic-thesis-kit/releases/tag/v0.7.1"
+    "name": "v0.8.0: Your report in Word for the web, and back",
+    "publishedAt": "2026-12-29T13:08:07Z",
+    "tag": "v0.8.0",
+    "url": "https://github.com/mcce-lab/agentic-thesis-kit/releases/tag/v0.8.0"
   },
   "skills": [
     {
@@ -57,8 +57,8 @@
       "startsFrom": "the recorded runs, a design, the students' own drawings"
     },
     {
-      "description": "Build and check the thesis report in the university's Word template, in a workspace made by agentic-thesis-kit (Windows with desktop Word). Use to place a chapter draft into the report, audit the report against the template, check every cross-reference and citation, add a citation, rebuild the reference list, export PDF pages to look at, or save a snapshot. Works only through Word itself; never edits a .docx file directly and never changes the template.",
-      "givesYou": "the report in the university's Word template: styles, captions, cross-references and the reference list done by Word, then audited, with PDF pages to look at and dated snapshots",
+      "description": "Build and check the thesis report in the university's Word template, in a workspace made by agentic-thesis-kit (Windows with desktop Word). Use to place a chapter draft into the report, audit the report against the template, check every cross-reference and citation, add a citation, rebuild the reference list, export PDF pages to look at, save a snapshot, or let the students edit the report in Word for the web and bring it back (\"can we write in Word online\", \"my partner has a Mac\", \"I edited it in the browser\"). Works only through Word itself; never edits a .docx file directly and never changes the template.",
+      "givesYou": "the report in the university's Word template: styles, captions, cross-references and the reference list done by Word, then audited, with PDF pages to look at and dated snapshots; a copy to edit in Word for the web, and a check of what came back",
       "name": "report",
       "startsFrom": "finished drafts"
     },
@@ -93,5 +93,5 @@
       "startsFrom": "the computer"
     }
   ],
-  "version": "0.7.1"
+  "version": "0.8.0"
 }
