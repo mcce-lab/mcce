@@ -1,7 +1,7 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useCallback, useState } from "react";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
-  EDITOR_PATH,
   LOCAL_PDF_PROBLEM_COPY,
   LOCAL_PDF_SAVE_FAILED,
   PDF_HEADER_SEARCH_BYTES,

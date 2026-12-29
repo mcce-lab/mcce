@@ -1,13 +1,13 @@
 import {
-  THESIS_GUIDE_PATH,
-  THESIS_KIT_PATH,
-  THESIS_RESOURCES_PATH,
-} from "../../src/config/thesis";
-import {
   THESIS_KIT_DEMO_URL,
   THESIS_KIT_REPO_URL,
   THESIS_KIT_START_POINTS,
 } from "../../src/config/thesis-kit";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
+  THESIS_RESOURCES_PATH,
+} from "../../src/config/thesis-paths";
 import type { ThesisNamedItem } from "../../src/lib/thesis/types";
 import { formatSkillCommand } from "../../src/lib/thesis-kit/skill-command";
 import type { ThesisKitData } from "../../src/lib/thesis-kit/types";

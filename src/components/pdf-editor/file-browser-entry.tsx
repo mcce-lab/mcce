@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { useCallback } from "react";
 import { KindIcon } from "@/components/drive/kind-icon";
 import { OpenFileDot } from "@/components/pdf-editor/open-file-dot";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
-  EDITOR_PATH,
   FILE_LINK_ACTIVE_OPTIONS,
   FILE_ROW_ACTIVE_CLASS,
   FILE_ROW_CLASS,

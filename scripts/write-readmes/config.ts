@@ -2,7 +2,7 @@ import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "../../src/config/thesis";
+} from "../../src/config/thesis-paths";
 import type { ResourceCategoryId } from "../../src/lib/resources/types";
 
 export const ROOT_README_NAME = "README (start here)";

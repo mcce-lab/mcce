@@ -4,12 +4,12 @@ import {
   THESIS_KIT_ANYTIME_SKILLS,
   THESIS_KIT_ENGINE_SKILLS,
   THESIS_KIT_FAQ,
-  THESIS_KIT_HEAD,
   THESIS_KIT_ORDER,
   THESIS_KIT_SECTIONS,
   THESIS_KIT_STAGES,
   THESIS_KIT_START_POINTS,
 } from "@/config/thesis-kit";
+import { THESIS_KIT_HEAD } from "@/config/thesis-kit-head";
 import { readThesisKit } from "@/lib/thesis-kit/read";
 
 const MAX_DESCRIPTION_LENGTH = 160;

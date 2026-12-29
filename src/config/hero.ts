@@ -8,7 +8,7 @@ import {
   MapIcon,
 } from "lucide-react";
 import type { HeroQuickLink } from "@/components/marketing/types";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 
 /** The pages a first-time reader would otherwise only find in the nav menu. */
 export const HERO_QUICK_LINKS: HeroQuickLink[] = [

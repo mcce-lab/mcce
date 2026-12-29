@@ -1,6 +1,6 @@
 import type { FeatureCardItem } from "@/config/features";
 import { THESIS_NAV_ENTRIES, THESIS_NAV_GROUP } from "@/config/navigation";
-import type { ThesisSectionPath } from "@/config/thesis";
+import type { ThesisSectionPath } from "@/config/thesis-paths";
 
 export const HOME_THESIS_HEADING = "Starting the thesis?";
 

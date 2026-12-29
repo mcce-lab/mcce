@@ -1,4 +1,4 @@
-import { THESIS_GUIDE_PATH } from "../../src/config/thesis";
+import { THESIS_GUIDE_PATH } from "../../src/config/thesis-paths";
 import type { CurriculumCourse } from "../../src/lib/curriculum/types";
 import { ROOT_README_NAME } from "./config";
 import type { ReadmeContext, SemesterFolder } from "./context";

@@ -9,21 +9,21 @@ import {
   ToolCaseIcon,
 } from "lucide-react";
 import type { COURSE_CARD_COLORS } from "@/config/courses";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { LINKS_NAV_LABEL } from "@/config/links";
 import type { NavRoute } from "@/config/navigation";
-import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
 } from "@/config/resources/copy";
 import { DRIVE_SOURCES } from "@/config/sources";
+import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit-head";
 import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
-import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit";
+} from "@/config/thesis-paths";
 
 export interface SitemapEntry {
   description: string;

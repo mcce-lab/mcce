@@ -15,9 +15,9 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
   EDITOR_HEADER_ICON_BUTTON_CLASS,
-  EDITOR_PATH,
   STUDY_SET_EMPTY,
   STUDY_SET_SAVE_DESCRIPTION,
   STUDY_SET_SAVE_LABEL,

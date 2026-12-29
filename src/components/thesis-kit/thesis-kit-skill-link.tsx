@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { THESIS_KIT_PATH } from "@/config/thesis";
+import { THESIS_KIT_PATH } from "@/config/thesis-paths";
 import { skillAnchorId } from "@/lib/thesis-kit/skill-anchor";
 
 interface ThesisKitSkillLinkProps {

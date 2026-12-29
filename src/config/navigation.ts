@@ -28,7 +28,7 @@ import {
 } from "lucide-react";
 import type { COURSE_CARD_COLORS } from "@/config/courses";
 import { DRIVE_DIRECT_LINKS } from "@/config/drive-links";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
@@ -36,12 +36,12 @@ import {
 } from "@/config/resources/copy";
 import { PROGRAM_OFFICIAL_POS_URL, PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
-import type { ThesisSectionPath } from "@/config/thesis";
+import type { ThesisSectionPath } from "@/config/thesis-paths";
 import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
+} from "@/config/thesis-paths";
 
 /** The command palette shows a shortlist; the search page is where everything is. */
 export const COMMAND_RESULT_LIMIT = 8;

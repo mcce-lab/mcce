@@ -3,8 +3,8 @@ import { CheckIcon, Columns2Icon, LinkIcon, PencilIcon } from "lucide-react";
 import { useCallback, useState } from "react";
 import { DeleteStudySetButton } from "@/components/pdf-editor/delete-study-set-button";
 import { StudySetNameDialog } from "@/components/pdf-editor/study-set-name-dialog";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
-  EDITOR_PATH,
   ROW_ACTION_CLASS,
   STUDY_SET_COPIED,
   STUDY_SET_COPY_FAILED,

@@ -6,7 +6,7 @@ import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
+} from "@/config/thesis-paths";
 /**
  * Stands in for a date on pages whose content is the Drive index itself. They
  * follow the newest indexed file instead of a date written here.

@@ -8,9 +8,9 @@ import {
   ContextMenuItem,
   ContextMenuTrigger,
 } from "@/components/ui/context-menu";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
   CLOSE_TAB_LABEL,
-  EDITOR_PATH,
   FILE_LINK_ACTIVE_OPTIONS,
   OPEN_BESIDE_LABEL,
   PANE_LABELS,

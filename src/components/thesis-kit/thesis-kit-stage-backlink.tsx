@@ -1,10 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon } from "lucide-react";
-import { THESIS_KIT_PATH } from "@/config/thesis";
 import {
   THESIS_KIT_SECTIONS,
   THESIS_KIT_STAGE_BACKLINK,
 } from "@/config/thesis-kit";
+import { THESIS_KIT_PATH } from "@/config/thesis-paths";
 
 /** Closes a guide section with a link to the kit's stage map. */
 export function ThesisKitStageBacklink() {

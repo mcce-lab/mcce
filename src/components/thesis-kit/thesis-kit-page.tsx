@@ -15,7 +15,6 @@ import { ThesisKitSetup } from "@/components/thesis-kit/thesis-kit-setup";
 import { ThesisKitSkillList } from "@/components/thesis-kit/thesis-kit-skill-list";
 import { ThesisKitStageMap } from "@/components/thesis-kit/thesis-kit-stage-map";
 import { ThesisKitStartPoints } from "@/components/thesis-kit/thesis-kit-start-points";
-import { THESIS_KIT_PATH } from "@/config/thesis";
 import {
   THESIS_KIT_LIMITS,
   THESIS_KIT_LIMITS_LINK,
@@ -23,6 +22,7 @@ import {
   THESIS_KIT_PRIVACY,
   THESIS_KIT_SECTIONS,
 } from "@/config/thesis-kit";
+import { THESIS_KIT_PATH } from "@/config/thesis-paths";
 import type { ThesisKitData } from "@/lib/thesis-kit/types";
 
 interface ThesisKitPageProps {
