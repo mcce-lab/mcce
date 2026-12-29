@@ -1,17 +1,17 @@
 import { SearchIcon } from "lucide-react";
-import { lazy, Suspense } from "react";
 import { Button } from "@/components/ui/button";
 import { COMMAND_PALETTE_LABEL } from "@/config/navigation";
 import { useCommandPaletteToggle } from "@/hooks/use-command-palette-toggle";
 
-const loadDialog = () => import("@/components/command-palette-dialog");
-
-const LazyDialog = lazy(async () => ({
-  default: (await loadDialog()).CommandPaletteDialog,
-}));
+async function loadDialog() {
+  const { CommandPaletteDialog } = await import(
+    "@/components/command-palette-dialog"
+  );
+  return CommandPaletteDialog;
+}
 
 export function CommandPalette() {
-  const { handleOpenChange, handleOpenClick, hasOpened, open } =
+  const { Dialog, handleOpenChange, handleOpenClick, open } =
     useCommandPaletteToggle(loadDialog);
 
   return (
@@ -29,11 +29,7 @@ export function CommandPalette() {
           ⌘K
         </kbd>
       </Button>
-      {hasOpened ? (
-        <Suspense>
-          <LazyDialog onOpenChange={handleOpenChange} open={open} />
-        </Suspense>
-      ) : null}
+      {Dialog ? <Dialog onOpenChange={handleOpenChange} open={open} /> : null}
     </>
   );
 }

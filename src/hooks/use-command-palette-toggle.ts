@@ -1,16 +1,34 @@
+import type { ComponentType } from "react";
 import { useCallback, useEffect, useState } from "react";
 import { useCommandPaletteHotkey } from "@/hooks/use-command-palette-hotkey";
 import { useSound } from "@/hooks/use-sound";
 import { clickSoftSound } from "@/lib/click-soft";
 
+export interface PaletteDialogProps {
+  onOpenChange: (open: boolean) => void;
+  open: boolean;
+}
+
+type PaletteDialog = ComponentType<PaletteDialogProps>;
+
 /**
- * Opens and closes the palette. Its dialog is a separate download, fetched once
- * the page is idle so that the first press still opens it at once.
+ * Opens and closes the palette. Its dialog is a separate download, fetched and
+ * mounted closed once the page is idle so that the first press opens it at once.
+ *
+ * The dialog is kept in state rather than behind `lazy`, whose fallback React
+ * holds on screen for a moment even when the download has already finished.
  */
-export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
+export function useCommandPaletteToggle(
+  loadDialog: () => Promise<PaletteDialog>
+) {
   const [open, setOpen] = useState(false);
-  const [hasOpened, setHasOpened] = useState(false);
+  const [Dialog, setDialog] = useState<PaletteDialog | null>(null);
   const [playClick] = useSound(clickSoftSound, { volume: 0.4 });
+
+  const mountDialog = useCallback(async () => {
+    const loaded = await loadDialog();
+    setDialog(() => loaded);
+  }, [loadDialog]);
 
   useEffect(() => {
     // Safari has no idle callback; there the first press starts the download.
@@ -18,12 +36,12 @@ export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
       return;
     }
     const handle = window.requestIdleCallback(() => {
-      loadDialog().catch(() => {
+      mountDialog().catch(() => {
         // Opening the palette tries again.
       });
     });
     return () => window.cancelIdleCallback(handle);
-  }, [loadDialog]);
+  }, [mountDialog]);
 
   const handleOpenChange = useCallback(
     async (nextOpen: boolean) => {
@@ -33,8 +51,9 @@ export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
       }
       playClick();
       try {
-        await loadDialog();
-        setHasOpened(true);
+        if (!Dialog) {
+          await mountDialog();
+        }
         setOpen(true);
       } catch {
         // A tab left open across a deploy asks for a file that is gone. A fresh
@@ -44,7 +63,7 @@ export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
         }
       }
     },
-    [loadDialog, playClick]
+    [Dialog, mountDialog, playClick]
   );
   const handleOpenClick = useCallback(
     () => handleOpenChange(true),
@@ -53,5 +72,5 @@ export function useCommandPaletteToggle(loadDialog: () => Promise<unknown>) {
 
   useCommandPaletteHotkey(open, handleOpenChange);
 
-  return { handleOpenChange, handleOpenClick, hasOpened, open };
+  return { Dialog, handleOpenChange, handleOpenClick, open };
 }
