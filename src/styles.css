@@ -4,6 +4,7 @@
 @import "@fontsource/archivo-black";
 @import "@fontsource-variable/space-grotesk";
 @import "./styles/font-fallbacks.css";
+@import "./styles/deferred-section.css";
 @import "./styles/pdf-text-layer.css";
 
 @custom-variant dark (&:where(.dark, .dark *));

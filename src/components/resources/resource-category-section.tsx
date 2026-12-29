@@ -1,4 +1,6 @@
 import { ResourceGrid } from "@/components/resources/resource-grid";
+import { TOOL_SECTION_SIZE } from "@/config/deferred-section";
+import { estimateSectionSize } from "@/lib/estimate-section-size";
 import type { CategorySection } from "@/lib/resources/group";
 
 interface ResourceCategorySectionProps {
@@ -12,7 +14,11 @@ export function ResourceCategorySection({
   const CategoryIcon = category.icon;
 
   return (
-    <section className="flex scroll-mt-20 flex-col gap-4" id={category.id}>
+    <section
+      className="deferred-section flex scroll-mt-20 flex-col gap-4"
+      id={category.id}
+      style={estimateSectionSize([tools.length], TOOL_SECTION_SIZE)}
+    >
       <div className="flex items-center gap-3 border-b-2 pb-2">
         <div
           className="flex size-8 shrink-0 items-center justify-center rounded border-2 border-black"
