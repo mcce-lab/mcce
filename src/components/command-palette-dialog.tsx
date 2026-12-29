@@ -12,16 +12,12 @@ import {
 } from "@/components/ui/command";
 import { COMMAND_PALETTE_LABEL } from "@/config/navigation";
 import { useCommandPalette } from "@/hooks/use-command-palette";
-
-interface CommandPaletteDialogProps {
-  onOpenChange: (open: boolean) => void;
-  open: boolean;
-}
+import type { PaletteDialogProps } from "@/hooks/use-command-palette-toggle";
 
 export function CommandPaletteDialog({
   onOpenChange,
   open,
-}: CommandPaletteDialogProps) {
+}: PaletteDialogProps) {
   const {
     goToFullSearch,
     goToNode,
