@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon } from "lucide-react";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import { THESIS_GUIDE_PATH } from "@/config/thesis-paths";
 
 export function ThesisGuideLink() {
   return (

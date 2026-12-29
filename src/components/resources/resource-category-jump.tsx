@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { renderDeferredSections } from "@/lib/render-deferred-sections";
 import type { CategorySection } from "@/lib/resources/group";
 
 interface ResourceCategoryJumpProps {
@@ -14,6 +15,7 @@ export function ResourceCategoryJump({ sections }: ResourceCategoryJumpProps) {
           className="hover:bg-primary rounded border-2 px-2 py-1 text-xs font-medium transition"
           hash={category.id}
           key={category.id}
+          onClick={renderDeferredSections}
           to="."
         >
           {category.label}

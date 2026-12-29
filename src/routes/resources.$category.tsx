@@ -5,7 +5,7 @@ import { ResourcesCategoryPage } from "@/components/resources/resources-category
 import { BADGE_FILTERS } from "@/config/resources/badges";
 import { RESOURCE_CATEGORY_BY_ID } from "@/config/resources/categories";
 import { useHydratedSearch } from "@/hooks/use-hydrated-search";
-import { resourcesIndexQueryOptions } from "@/lib/resources/queries";
+import { categoryQueryOptions } from "@/lib/resources/queries";
 import type {
   ResourceCategoryId,
   ResourceFilterValues,
@@ -17,8 +17,10 @@ export const Route = createFileRoute("/resources/$category")({
   component: CategoryPage,
   // `loader` must precede `head`: otherwise the loader data type is not yet
   // known when `head` is checked, and useLoaderData degrades to undefined.
-  loader: ({ context }) =>
-    context.queryClient.ensureQueryData(resourcesIndexQueryOptions),
+  loader: ({ context, params }) =>
+    context.queryClient.ensureQueryData(
+      categoryQueryOptions(params.category as ResourceCategoryId)
+    ),
   head: ({ params }) =>
     buildCategoryHead(
       RESOURCE_CATEGORY_BY_ID.get(params.category as ResourceCategoryId),
@@ -32,7 +34,7 @@ export const Route = createFileRoute("/resources/$category")({
 
 function CategoryPage() {
   const { category: categoryId } = Route.useParams();
-  const index = Route.useLoaderData();
+  const { badgeCounts, tools } = Route.useLoaderData();
   const values = useHydratedSearch(Route.useSearch());
   const navigate = Route.useNavigate();
   const category = RESOURCE_CATEGORY_BY_ID.get(
@@ -59,10 +61,11 @@ function CategoryPage() {
 
   return (
     <ResourcesCategoryPage
+      badgeCounts={badgeCounts}
       category={category}
-      index={index}
       onChange={handleChange}
       onClear={handleClear}
+      tools={tools}
       values={values}
     />
   );

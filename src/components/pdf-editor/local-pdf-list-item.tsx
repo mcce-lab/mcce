@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { FileTextIcon } from "lucide-react";
 import { OpenFileDot } from "@/components/pdf-editor/open-file-dot";
 import { RemoveLocalPdfButton } from "@/components/pdf-editor/remove-local-pdf-button";
+import { EDITOR_PATH } from "@/config/editor-path";
 import {
-  EDITOR_PATH,
   FILE_LINK_ACTIVE_OPTIONS,
   FILE_ROW_ACTIVE_CLASS,
   FILE_ROW_CLASS,

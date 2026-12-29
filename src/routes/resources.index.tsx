@@ -4,7 +4,7 @@ import { ResourcesToolsPage } from "@/components/resources/resources-tools-page"
 import { BADGE_FILTERS } from "@/config/resources/badges";
 import { RESOURCE_CATEGORIES } from "@/config/resources/categories";
 import { useHydratedSearch } from "@/hooks/use-hydrated-search";
-import { resourcesIndexQueryOptions } from "@/lib/resources/queries";
+import { toolsQueryOptions } from "@/lib/resources/queries";
 import type { ResourceFilterValues } from "@/lib/resources/types";
 import {
   readOptionalList,
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/resources/")({
   component: ResourcesPage,
   head: buildResourcesHead,
   loader: ({ context }) =>
-    context.queryClient.ensureQueryData(resourcesIndexQueryOptions),
+    context.queryClient.ensureQueryData(toolsQueryOptions),
   validateSearch: (search: Record<string, unknown>): ResourceFilterValues => ({
     badge: readOptionalList(search.badge, BADGE_FILTERS),
     category: readOptionalOneOf(search.category, CATEGORY_IDS),
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/resources/")({
 });
 
 function ResourcesPage() {
-  const index = Route.useLoaderData();
+  const { tools } = Route.useLoaderData();
   const values = useHydratedSearch(Route.useSearch());
   const navigate = Route.useNavigate();
 
@@ -50,9 +50,9 @@ function ResourcesPage() {
 
   return (
     <ResourcesToolsPage
-      index={index}
       onChange={handleChange}
       onClear={handleClear}
+      tools={tools}
       values={values}
     />
   );

@@ -1,0 +1,21 @@
+/* Stand-ins shown until the web fonts arrive, sized to take up the same space
+   so the text does not move when they do. The percentages come from measuring
+   each web font against Arial. */
+@font-face {
+  font-family: "Space Grotesk Fallback";
+  font-weight: 300 700;
+  src: local("Arial"), local("Roboto");
+  size-adjust: 108.2%;
+  ascent-override: 90.9%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Archivo Black Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  size-adjust: 115.4%;
+  ascent-override: 89.7%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}

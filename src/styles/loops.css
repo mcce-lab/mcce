@@ -1,0 +1,65 @@
+/* Decorative loops that only fade or move. They are CSS rather than Motion so
+   the browser can run them without waking the page on every frame. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-drift {
+    animation:
+      drift-rise 7s ease-in-out infinite,
+      drift-tilt 7s ease-in-out infinite;
+  }
+
+  .caret-blink {
+    animation: caret-blink 1.2s ease-in-out infinite;
+  }
+
+  .seal-pulse {
+    animation: seal-pulse 1.6s ease-in-out infinite;
+  }
+
+  .typing-pulse {
+    animation: typing-pulse 1.4s ease-in-out infinite;
+  }
+
+  .loops-paused,
+  .loops-paused * {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes drift-rise {
+  50% {
+    translate: 0 -8px;
+  }
+}
+
+@keyframes drift-tilt {
+  33.33% {
+    rotate: 5deg;
+  }
+  66.67% {
+    rotate: -3deg;
+  }
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* One pulse, then a rest while the other pins take their turn. */
+@keyframes seal-pulse {
+  0%,
+  37.5%,
+  to {
+    opacity: 0;
+  }
+  18.75% {
+    opacity: 1;
+  }
+}
+
+@keyframes typing-pulse {
+  50% {
+    opacity: 0.35;
+  }
+}

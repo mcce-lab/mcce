@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useDeferredValue, useMemo } from "react";
 import { countByBadge } from "@/lib/resources/facets";
 import { filterResources } from "@/lib/resources/filter";
 import { groupByCategory } from "@/lib/resources/group";
@@ -12,24 +12,33 @@ export function useResourceResults(
   tools: ResourceEntry[],
   values: ResourceFilterValues
 ) {
-  const { badge, category } = values;
-  const q = values.q ?? "";
+  // The filters respond at once while the cards follow a moment later.
+  const badge = useDeferredValue(values.badge);
+  const category = useDeferredValue(values.category);
+  const q = useDeferredValue(values.q ?? "");
 
   const badgeCounts = useMemo(() => countByBadge(tools), [tools]);
 
-  const hasCriteria =
-    q.trim().length > 0 || Boolean(category) || Boolean(badge?.length);
+  // A query shows one ranked list; without one, every category is a section.
+  const isRanked = q.trim().length > 0;
+  const hasCriteria = isRanked || Boolean(category) || Boolean(badge?.length);
 
   const results = useMemo(
     () => searchItems(filterResources(tools, { badge, category }), q),
     [tools, badge, category, q]
   );
 
-  // Idle shows every category as a section; a query shows one ranked list.
   const sections = useMemo(
-    () => (q.trim().length > 0 ? [] : groupByCategory(results)),
-    [results, q]
+    () => (isRanked ? [] : groupByCategory(results)),
+    [results, isRanked]
   );
 
-  return { badgeCounts, hasCriteria, results, sections };
+  return {
+    badgeCounts,
+    hasCriteria,
+    isRanked,
+    listKey: JSON.stringify([q, category, badge]),
+    results,
+    sections,
+  };
 }

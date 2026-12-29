@@ -1,7 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { ExamTermGroup } from "@/components/exams/exam-term-group";
+import { EXAM_SECTION_SIZE } from "@/config/deferred-section";
 import { getCourseIcon } from "@/lib/drive/courses";
 import type { ExamCourseGroup } from "@/lib/drive/types";
+import { estimateSectionSize } from "@/lib/estimate-section-size";
 
 interface ExamCourseSectionProps {
   group: ExamCourseGroup;
@@ -11,7 +13,14 @@ export function ExamCourseSection({ group }: ExamCourseSectionProps) {
   const CourseIcon = getCourseIcon(group.code, group.name);
 
   return (
-    <section className="flex scroll-mt-20 flex-col gap-4" id={group.code}>
+    <section
+      className="deferred-section flex scroll-mt-20 flex-col gap-4"
+      id={group.code}
+      style={estimateSectionSize(
+        group.terms.map((term) => term.items.length),
+        EXAM_SECTION_SIZE
+      )}
+    >
       <div className="flex items-center gap-3 border-b-2 pb-2">
         <div className="bg-primary flex size-8 shrink-0 items-center justify-center rounded border-2 border-black">
           <CourseIcon className="size-4" />

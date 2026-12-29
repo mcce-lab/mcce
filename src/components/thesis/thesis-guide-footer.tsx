@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { THESIS_CHECK_NOTE, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import { THESIS_CHECK_NOTE } from "@/config/thesis";
+import { THESIS_RESOURCES_PATH } from "@/config/thesis-paths";
 
 export function ThesisGuideFooter() {
   return (

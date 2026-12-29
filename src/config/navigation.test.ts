@@ -5,7 +5,7 @@ import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
+} from "@/config/thesis-paths";
 
 function pathsOf(value: string): string[] {
   const group = NAV_GROUPS.find((candidate) => candidate.value === value);

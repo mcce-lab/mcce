@@ -1,6 +1,8 @@
 import { ResourceGrid } from "@/components/resources/resource-grid";
 import { Badge } from "@/components/ui/badge";
+import { STAGE_SECTION_SIZE } from "@/config/deferred-section";
 import { THESIS_TERM_LABELS } from "@/config/resources/thesis-stages";
+import { estimateSectionSize } from "@/lib/estimate-section-size";
 import type { StageSection } from "@/lib/resources/group";
 
 interface ThesisStageSectionProps {
@@ -15,7 +17,11 @@ export function ThesisStageSection({
   const { stage, tools } = section;
 
   return (
-    <section className="flex scroll-mt-20 flex-col gap-4" id={stage.id}>
+    <section
+      className="deferred-section flex scroll-mt-20 flex-col gap-4"
+      id={stage.id}
+      style={estimateSectionSize([tools.length], STAGE_SECTION_SIZE)}
+    >
       <div className="flex flex-col gap-2 border-b-2 pb-3">
         <div className="flex items-center gap-3">
           <span className="bg-primary font-head flex size-8 shrink-0 items-center justify-center rounded border-2 border-black text-sm">

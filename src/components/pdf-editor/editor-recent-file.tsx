@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { KindIcon } from "@/components/drive/kind-icon";
-import { EDITOR_PATH, FILE_LINK_ACTIVE_OPTIONS } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
+import { FILE_LINK_ACTIVE_OPTIONS } from "@/config/pdf-editor";
 import { usePlaceFileSearch } from "@/hooks/use-place-file-search";
 import type { EditorTreeNode } from "@/lib/pdf-editor/types";
 

@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { RepoCard } from "@/components/resources/repo-card";
 import type { RepoEntry } from "@/lib/resources/types";
 
@@ -5,7 +6,7 @@ interface RepoGridProps {
   repos: RepoEntry[];
 }
 
-export function RepoGrid({ repos }: RepoGridProps) {
+function RepoGridList({ repos }: RepoGridProps) {
   return (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {repos.map((repo) => (
@@ -16,3 +17,6 @@ export function RepoGrid({ repos }: RepoGridProps) {
     </ul>
   );
 }
+
+/** Memoised so typing in the filters does not draw the same cards again. */
+export const RepoGrid = memo(RepoGridList);

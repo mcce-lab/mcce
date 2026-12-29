@@ -2,13 +2,13 @@ import { Link } from "@tanstack/react-router";
 import { BookOpenTextIcon, RouteIcon, SquareTerminalIcon } from "lucide-react";
 import { ThesisPartCard } from "@/components/thesis/thesis-part-card";
 import { Button } from "@/components/ui/button";
+import { THESIS_PARTS } from "@/config/thesis";
+import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit-head";
 import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
-  THESIS_PARTS,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
-import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit";
+} from "@/config/thesis-paths";
 
 interface CourseThesisPanelProps {
   code: string;

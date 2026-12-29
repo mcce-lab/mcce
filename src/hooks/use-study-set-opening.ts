@@ -1,6 +1,6 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { useStudySetClips } from "@/hooks/use-study-set-clips";
 import {
   openSavedSet,

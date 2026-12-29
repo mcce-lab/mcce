@@ -3,7 +3,7 @@ import { ArrowRightIcon, MonitorIcon } from "lucide-react";
 import { EditorPreview } from "@/components/marketing/editor-preview";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { useEditorViewport } from "@/hooks/use-editor-viewport";
 
 export function EditorFeatureTile() {

@@ -13,8 +13,9 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { SITE_NAME, SITE_URL } from "@/config/site";
+import { useDriveIndex } from "@/hooks/use-drive-index";
 import { resolveNodeIds } from "@/lib/drive/by-id";
-import { driveIndexQueryOptions } from "@/lib/drive/queries";
+import { prefetchDriveIndex } from "@/lib/drive/prefetch-index";
 import type { FilePreviewSearch } from "@/lib/drive/types";
 import { readOptionalString } from "@/lib/search-params";
 import { buildPageMeta } from "@/lib/seo/meta";
@@ -33,20 +34,17 @@ export const Route = createFileRoute("/saved")({
       url: SAVED_URL,
     }),
   }),
-  loader: ({ context }) =>
-    context.queryClient.ensureQueryData(driveIndexQueryOptions),
+  loader: ({ context }) => prefetchDriveIndex(context.queryClient),
   validateSearch: (search: Record<string, unknown>): FilePreviewSearch => ({
     file: readOptionalString(search.file),
   }),
 });
 
 function SavedPage() {
-  const driveIndex = Route.useLoaderData();
+  const nodes = useDriveIndex();
   const { ids } = useSavedNodes();
-  const saved = useMemo(
-    () => resolveNodeIds(driveIndex.nodes, ids),
-    [driveIndex.nodes, ids]
-  );
+  const saved = useMemo(() => resolveNodeIds(nodes ?? [], ids), [nodes, ids]);
+  const isLoading = !nodes && ids.length > 0;
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 py-8 sm:p-6 sm:py-14">
@@ -58,9 +56,13 @@ function SavedPage() {
             <EmptyMedia variant="icon">
               <BookmarkIcon />
             </EmptyMedia>
-            <EmptyTitle>Nothing saved yet</EmptyTitle>
+            <EmptyTitle>
+              {isLoading ? "Loading your files" : "Nothing saved yet"}
+            </EmptyTitle>
             <EmptyDescription>
-              Open any file and choose Save to keep it here.
+              {isLoading
+                ? "They appear as soon as the file index has loaded."
+                : "Open any file and choose Save to keep it here."}
             </EmptyDescription>
           </EmptyHeader>
         </Empty>
@@ -68,7 +70,7 @@ function SavedPage() {
         <NodeGrid nodes={saved} />
       )}
 
-      <FilePreviewHost nodes={driveIndex.nodes} />
+      {nodes ? <FilePreviewHost nodes={nodes} /> : null}
     </main>
   );
 }

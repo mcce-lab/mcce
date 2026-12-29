@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRightIcon } from "lucide-react";
 import { ThesisKitSkillLinks } from "@/components/thesis-kit/thesis-kit-skill-links";
 import { Badge } from "@/components/ui/badge";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
 import { THESIS_KIT_GUIDE_LINK_PREFIX } from "@/config/thesis-kit";
+import { THESIS_GUIDE_PATH } from "@/config/thesis-paths";
 import type { ThesisKitData, ThesisKitStage } from "@/lib/thesis-kit/types";
 
 interface ThesisKitStageRowProps {

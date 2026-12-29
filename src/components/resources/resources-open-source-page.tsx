@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+import { IncrementalList } from "@/components/incremental-list";
 import { SectionDividerDots } from "@/components/marketing/section-divider-dots";
 import { RepoChecklist } from "@/components/resources/repo-checklist";
 import { RepoDomainSection } from "@/components/resources/repo-domain-section";
@@ -9,7 +11,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { OPEN_SOURCE_HERO } from "@/config/resources/copy";
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import { useRepoResults } from "@/hooks/use-repo-results";
-import type { RepoFilterValues, ResourcesIndex } from "@/lib/resources/types";
+import type { RepoEntry, RepoFilterValues } from "@/lib/resources/types";
 import {
   RESOURCES_OPEN_SOURCE_URL,
   RESOURCES_URL,
@@ -18,29 +20,32 @@ import { buildReposSchema } from "@/lib/seo/resources-schema";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
 
 interface ResourcesOpenSourcePageProps {
-  index: ResourcesIndex;
   onChange: (patch: Partial<RepoFilterValues>) => void;
   onClear: () => void;
+  repos: RepoEntry[];
   values: RepoFilterValues;
 }
 
 export function ResourcesOpenSourcePage({
-  index,
   onChange,
   onClear,
+  repos,
   values,
 }: ResourcesOpenSourcePageProps) {
-  const { hasCriteria, results, sections } = useRepoResults(
-    index.repos,
+  const { hasCriteria, isRanked, listKey, results, sections } = useRepoResults(
+    repos,
     values
   );
-  const isRanked = Boolean(values.q?.trim());
+  const schema = useMemo(
+    () => buildReposSchema(repos, RESOURCES_OPEN_SOURCE_URL),
+    [repos]
+  );
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 py-8 sm:p-6 sm:py-14">
       <ResourcesHero
         badge={OPEN_SOURCE_HERO.badge}
-        description={`${index.meta.repoCount} public GitHub repositories for coursework and thesis work, each with its licence class and maintenance state.`}
+        description={`${repos.length} public GitHub repositories for coursework and thesis work, each with its licence class and maintenance state.`}
         highlight={OPEN_SOURCE_HERO.highlight}
         title={OPEN_SOURCE_HERO.title}
       >
@@ -54,7 +59,11 @@ export function ResourcesOpenSourcePage({
       </ResourcesHero>
 
       {results.length === 0 ? <ResourceEmptyState onClear={onClear} /> : null}
-      {isRanked ? <RepoGrid repos={results} /> : null}
+      {isRanked ? (
+        <IncrementalList items={results} listKey={listKey}>
+          {(visible) => <RepoGrid repos={visible} />}
+        </IncrementalList>
+      ) : null}
       {isRanked
         ? null
         : sections.map((section) => (
@@ -64,7 +73,7 @@ export function ResourcesOpenSourcePage({
       <SectionDividerDots />
       <RepoChecklist />
 
-      <JsonLd data={buildReposSchema(index.repos, RESOURCES_OPEN_SOURCE_URL)} />
+      <JsonLd data={schema} />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: SITE_NAME, url: SITE_URL },

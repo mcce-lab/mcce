@@ -9,10 +9,10 @@ import {
   MapIcon,
   SearchIcon,
 } from "lucide-react";
+import { EDITOR_PATH } from "@/config/editor-path";
 import type { NavRoute } from "@/config/navigation";
-import { EDITOR_PATH } from "@/config/pdf-editor";
 import { SITE_URL } from "@/config/site";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import { THESIS_GUIDE_PATH } from "@/config/thesis-paths";
 
 export const LINKS_PATH = "/links";
 export const LINKS_URL = `${SITE_URL}${LINKS_PATH}`;

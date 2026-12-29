@@ -17,8 +17,8 @@ import { SITE_NAME, SITE_URL } from "@/config/site";
 import { useThesisSections } from "@/hooks/use-thesis-sections";
 import { countByBadge } from "@/lib/resources/facets";
 import type {
+  ResourceEntry,
   ResourceFilterValues,
-  ResourcesIndex,
 } from "@/lib/resources/types";
 
 import { buildThesisSchema } from "@/lib/seo/resources-schema";
@@ -26,29 +26,26 @@ import { buildBreadcrumbSchema } from "@/lib/seo/schema";
 import { THESIS_GUIDE_URL, THESIS_RESOURCES_URL } from "@/lib/seo/thesis-head";
 
 interface ResourcesThesisPageProps {
-  index: ResourcesIndex;
   onChange: (patch: Partial<ResourceFilterValues>) => void;
   onClear: () => void;
+  tools: ResourceEntry[];
   values: ResourceFilterValues;
 }
 
 export function ResourcesThesisPage({
-  index,
   onChange,
   onClear,
+  tools,
   values,
 }: ResourcesThesisPageProps) {
-  const { count, hasCriteria, sections } = useThesisSections(
-    index.tools,
-    values
-  );
+  const { count, hasCriteria, sections } = useThesisSections(tools, values);
   const toolsById = useMemo(
-    () => new Map(index.tools.map((tool) => [tool.id, tool])),
-    [index.tools]
+    () => new Map(tools.map((tool) => [tool.id, tool])),
+    [tools]
   );
   const badgeCounts = useMemo(
-    () => countByBadge(index.tools.filter((tool) => tool.thesisStages?.length)),
-    [index.tools]
+    () => countByBadge(tools.filter((tool) => tool.thesisStages?.length)),
+    [tools]
   );
   const stageOrder = new Map(
     THESIS_STAGES.map((stage, order) => [stage.id, order])

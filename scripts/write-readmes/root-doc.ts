@@ -1,5 +1,5 @@
 import { SITE_URL } from "../../src/config/site";
-import { THESIS_GUIDE_PATH } from "../../src/config/thesis";
+import { THESIS_GUIDE_PATH } from "../../src/config/thesis-paths";
 import type { DriveSource } from "../../src/lib/drive/types";
 import { ROOT_README_NAME, SOURCE_NOTES } from "./config";
 import type { ReadmeContext } from "./context";

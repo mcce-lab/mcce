@@ -4,15 +4,12 @@ import { FilePreviewHost } from "@/components/drive/file-preview-host";
 import { SearchFilters } from "@/components/drive/search-filters";
 import { SearchResults } from "@/components/drive/search-results";
 import { SITE_NAME, SITE_URL } from "@/config/site";
+import { useDriveIndex } from "@/hooks/use-drive-index";
 import { useDriveSearch } from "@/hooks/use-drive-search";
-import { driveIndexQueryOptions } from "@/lib/drive/queries";
-import type {
-  DriveNodeKind,
-  FilePreviewSearch,
-  MaterialType,
-  SearchFilterValues,
-} from "@/lib/drive/types";
-import { readOptionalString } from "@/lib/search-params";
+import { loadFirstResults } from "@/lib/drive/load-first-results";
+import { prefetchDriveIndex } from "@/lib/drive/prefetch-index";
+import { readSearchValues } from "@/lib/drive/search-values";
+import type { DriveNode, SearchFilterValues } from "@/lib/drive/types";
 import { buildPageMeta } from "@/lib/seo/meta";
 import { formatPageTitle } from "@/lib/seo/page-title";
 
@@ -30,31 +27,42 @@ export const Route = createFileRoute("/search")({
       url: SEARCH_URL,
     }),
   }),
-  loader: ({ context }) =>
-    context.queryClient.ensureQueryData(driveIndexQueryOptions),
-  validateSearch: (
-    search: Record<string, unknown>
-  ): SearchFilterValues & FilePreviewSearch => ({
-    course: readOptionalString(search.course),
-    file: readOptionalString(search.file),
-    kind: readOptionalString(search.kind) as DriveNodeKind | undefined,
-    material: readOptionalString(search.material) as MaterialType | undefined,
-    q: typeof search.q === "string" ? search.q : "",
-    semester: readOptionalString(search.semester),
-  }),
+  loader: ({ context, location }) => {
+    prefetchDriveIndex(context.queryClient);
+    // The browser gets the whole index, so only a page load needs these.
+    return import.meta.env.SSR
+      ? loadFirstResults(readSearchValues(location.search))
+      : undefined;
+  },
+  validateSearch: readSearchValues,
 });
 
+const NO_NODES: DriveNode[] = [];
+
 function SearchPage() {
-  const driveIndex = Route.useLoaderData();
+  const index = useDriveIndex();
+  const firstResults = Route.useLoaderData();
+  const nodes = index ?? firstResults ?? NO_NODES;
   const values = Route.useSearch();
   const navigate = Route.useNavigate();
 
-  const { childrenMap, courseOptions, facets, hasCriteria, results } =
-    useDriveSearch(driveIndex.nodes, values);
+  const {
+    childrenMap,
+    courseOptions,
+    criteriaKey,
+    facets,
+    hasCriteria,
+    results,
+  } = useDriveSearch(nodes, values);
 
+  // Typing replaces history so the back button steps between filter states,
+  // not between characters; select changes push.
   const handleChange = useCallback(
     (patch: Partial<SearchFilterValues>) => {
-      navigate({ search: (prev) => ({ ...prev, ...patch }) });
+      navigate({
+        replace: "q" in patch,
+        search: (prev) => ({ ...prev, ...patch }),
+      });
     },
     [navigate]
   );
@@ -72,11 +80,13 @@ function SearchPage() {
 
       <SearchResults
         childrenMap={childrenMap}
+        criteriaKey={criteriaKey}
         hasCriteria={hasCriteria}
+        isLoading={!index}
         results={results}
       />
 
-      <FilePreviewHost nodes={driveIndex.nodes} />
+      <FilePreviewHost nodes={nodes} />
     </main>
   );
 }

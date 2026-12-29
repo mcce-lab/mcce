@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { renderDeferredSections } from "@/lib/render-deferred-sections";
 import type { StageSection } from "@/lib/resources/group";
 
 interface ThesisStageJumpProps {
@@ -13,6 +14,7 @@ export function ThesisStageJump({ sections }: ThesisStageJumpProps) {
           className="hover:bg-primary rounded border-2 px-2 py-1 text-xs font-medium transition"
           hash={stage.id}
           key={stage.id}
+          onClick={renderDeferredSections}
           to="."
         >
           <span className="text-muted-foreground mr-1">{index}</span>

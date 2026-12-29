@@ -3,7 +3,7 @@ import { useCallback } from "react";
 import { ResourcesThesisPage } from "@/components/resources/resources-thesis-page";
 import { BADGE_FILTERS } from "@/config/resources/badges";
 import { useHydratedSearch } from "@/hooks/use-hydrated-search";
-import { resourcesIndexQueryOptions } from "@/lib/resources/queries";
+import { thesisToolsQueryOptions } from "@/lib/resources/queries";
 import type { ResourceFilterValues } from "@/lib/resources/types";
 import { readOptionalList, readOptionalQuery } from "@/lib/search-params";
 import { buildThesisResourcesHead } from "@/lib/seo/thesis-head";
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/thesis/resources")({
   component: ThesisPage,
   head: buildThesisResourcesHead,
   loader: ({ context }) =>
-    context.queryClient.ensureQueryData(resourcesIndexQueryOptions),
+    context.queryClient.ensureQueryData(thesisToolsQueryOptions),
   validateSearch: (search: Record<string, unknown>): ResourceFilterValues => ({
     badge: readOptionalList(search.badge, BADGE_FILTERS),
     q: readOptionalQuery(search.q),
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/thesis/resources")({
 });
 
 function ThesisPage() {
-  const index = Route.useLoaderData();
+  const { tools } = Route.useLoaderData();
   const values = useHydratedSearch(Route.useSearch());
   const navigate = Route.useNavigate();
 
@@ -40,9 +40,9 @@ function ThesisPage() {
 
   return (
     <ResourcesThesisPage
-      index={index}
       onChange={handleChange}
       onClear={handleClear}
+      tools={tools}
       values={values}
     />
   );

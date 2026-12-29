@@ -12,8 +12,6 @@ import type {
   TextStyle,
 } from "@/lib/pdf-editor/types";
 
-export const EDITOR_PATH = "/editor";
-
 export const EDITOR_MIN_WIDTH_PX = 1225;
 export const EDITOR_VIEWPORT_QUERY = `(min-width: ${EDITOR_MIN_WIDTH_PX}px)`;
 

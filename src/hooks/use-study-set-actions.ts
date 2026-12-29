@@ -1,6 +1,6 @@
 import { useRouter } from "@tanstack/react-router";
 import { useCallback } from "react";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { useCopyToClipboard } from "@/hooks/use-copy-to-clipboard";
 import { buildStudySetSearch } from "@/lib/pdf-editor/study-set-link";
 import { removeStudySet, renameStudySet } from "@/lib/pdf-editor/study-sets";

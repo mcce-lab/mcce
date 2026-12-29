@@ -1,7 +1,5 @@
-import { m } from "motion/react";
 import type { ReactNode } from "react";
-import { HERO_DECORATION_POSITION } from "@/config/page-hero";
-import { useHeroDrift } from "@/hooks/use-hero-drift";
+import { DriftingDrawing } from "@/components/marketing/drifting-drawing";
 
 interface PageHeroDecorationProps {
   dark: ReactNode;
@@ -16,22 +14,14 @@ export function PageHeroDecoration({
   light,
   width,
 }: PageHeroDecorationProps) {
-  const drift = useHeroDrift();
-
   return (
     <>
-      <m.div
-        {...drift}
-        className={`${HERO_DECORATION_POSITION} hidden ${width} lg:block dark:hidden`}
-      >
+      <DriftingDrawing className={`hidden ${width} lg:block dark:hidden`}>
         {light}
-      </m.div>
-      <m.div
-        {...drift}
-        className={`${HERO_DECORATION_POSITION} hidden ${width} lg:dark:block`}
-      >
+      </DriftingDrawing>
+      <DriftingDrawing className={`hidden ${width} lg:dark:block`}>
         {dark}
-      </m.div>
+      </DriftingDrawing>
     </>
   );
 }

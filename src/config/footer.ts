@@ -1,7 +1,7 @@
+import { EDITOR_PATH } from "@/config/editor-path";
 import { LINKS_NAV_LABEL } from "@/config/links";
 import type { NavRoute } from "@/config/navigation";
 import { THESIS_NAV_ENTRIES } from "@/config/navigation";
-import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,

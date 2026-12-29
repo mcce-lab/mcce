@@ -1,6 +1,6 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { replaceFiles, showFile } from "@/lib/pdf-editor/desk";
 import { closeFile, forgetFile } from "@/lib/pdf-editor/desk-close";
 import { findNextFile, moveFile } from "@/lib/pdf-editor/desk-order";

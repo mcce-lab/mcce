@@ -1,4 +1,4 @@
-import { THESIS_KIT_PATH, THESIS_PARTS } from "../../src/config/thesis";
+import { THESIS_PARTS } from "../../src/config/thesis";
 import {
   THESIS_KIT_FIRST_SESSION,
   THESIS_KIT_FOOTER_NOTE,
@@ -11,6 +11,7 @@ import {
   THESIS_KIT_START_NOTE,
   THESIS_KIT_UPDATE,
 } from "../../src/config/thesis-kit";
+import { THESIS_KIT_PATH } from "../../src/config/thesis-paths";
 import { readThesisKit } from "../../src/lib/thesis-kit/read";
 import type { ThesisKitData } from "../../src/lib/thesis-kit/types";
 import type { ReadmeContext } from "./context";

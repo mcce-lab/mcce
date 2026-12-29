@@ -1,5 +1,5 @@
 import { redirect } from "@tanstack/react-router";
-import { THESIS_RESOURCES_PATH } from "@/config/thesis";
+import { THESIS_RESOURCES_PATH } from "@/config/thesis-paths";
 
 /**
  * The page lived at /resources/thesis until the thesis got its own section.

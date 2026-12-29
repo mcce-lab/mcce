@@ -7,7 +7,7 @@ import {
   REUSE_CLASSES,
 } from "@/config/resources/repo-domains";
 import { useHydratedSearch } from "@/hooks/use-hydrated-search";
-import { resourcesIndexQueryOptions } from "@/lib/resources/queries";
+import { reposQueryOptions } from "@/lib/resources/queries";
 import type { RepoFilterValues } from "@/lib/resources/types";
 import { readOptionalOneOf, readOptionalQuery } from "@/lib/search-params";
 import { buildOpenSourceHead } from "@/lib/seo/resources-head";
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources/open-source")({
   component: OpenSourcePage,
   head: buildOpenSourceHead,
   loader: ({ context }) =>
-    context.queryClient.ensureQueryData(resourcesIndexQueryOptions),
+    context.queryClient.ensureQueryData(reposQueryOptions),
   validateSearch: (search: Record<string, unknown>): RepoFilterValues => ({
     domain: readOptionalOneOf(search.domain, DOMAIN_IDS),
     license: readOptionalOneOf(search.license, REUSE_CLASSES),
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/resources/open-source")({
 });
 
 function OpenSourcePage() {
-  const index = Route.useLoaderData();
+  const { repos } = Route.useLoaderData();
   const values = useHydratedSearch(Route.useSearch());
   const navigate = Route.useNavigate();
 
@@ -48,9 +48,9 @@ function OpenSourcePage() {
 
   return (
     <ResourcesOpenSourcePage
-      index={index}
       onChange={handleChange}
       onClear={handleClear}
+      repos={repos}
       values={values}
     />
   );

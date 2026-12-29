@@ -1,4 +1,6 @@
 import { RepoGrid } from "@/components/resources/repo-grid";
+import { REPO_SECTION_SIZE } from "@/config/deferred-section";
+import { estimateSectionSize } from "@/lib/estimate-section-size";
 import type { DomainSection } from "@/lib/resources/group";
 
 interface RepoDomainSectionProps {
@@ -9,7 +11,11 @@ export function RepoDomainSection({ section }: RepoDomainSectionProps) {
   const { domain, repos } = section;
 
   return (
-    <section className="flex scroll-mt-20 flex-col gap-4" id={domain.id}>
+    <section
+      className="deferred-section flex scroll-mt-20 flex-col gap-4"
+      id={domain.id}
+      style={estimateSectionSize([repos.length], REPO_SECTION_SIZE)}
+    >
       <div className="flex items-center gap-3 border-b-2 pb-2">
         <div className="min-w-0 flex-1">
           <h2 className="font-head truncate text-lg sm:text-xl" tabIndex={-1}>

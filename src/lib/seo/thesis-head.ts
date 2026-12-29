@@ -1,10 +1,13 @@
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import {
+  THESIS_KIT_HEAD,
+  THESIS_KIT_OG_IMAGE_PATH,
+} from "@/config/thesis-kit-head";
+import {
   THESIS_GUIDE_PATH,
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
-} from "@/config/thesis";
-import { THESIS_KIT_HEAD, THESIS_KIT_OG_IMAGE_PATH } from "@/config/thesis-kit";
+} from "@/config/thesis-paths";
 import { buildPageMeta } from "@/lib/seo/meta";
 import { formatPageTitle } from "@/lib/seo/page-title";
 

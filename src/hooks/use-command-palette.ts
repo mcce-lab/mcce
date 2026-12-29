@@ -4,36 +4,23 @@ import { useCallback, useMemo, useState } from "react";
 import { useRecentNodes } from "@/components/providers/recent-nodes-provider";
 import { COMMAND_RESULT_LIMIT } from "@/config/navigation";
 import { useCommandPages } from "@/hooks/use-command-pages";
-import { useCommandPaletteHotkey } from "@/hooks/use-command-palette-hotkey";
-import { useSound } from "@/hooks/use-sound";
-import { clickSoftSound } from "@/lib/click-soft";
 import { resolveNodeIds } from "@/lib/drive/by-id";
 import { driveIndexQueryOptions } from "@/lib/drive/queries";
 import { searchNodes } from "@/lib/drive/search";
 import type { DriveNode } from "@/lib/drive/types";
 
-export function useCommandPalette() {
-  const [open, setOpen] = useState(false);
+/** What the open palette lists, and where choosing an entry goes. */
+export function useCommandPalette(
+  open: boolean,
+  onOpenChange: (open: boolean) => void
+) {
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
   const { data: driveIndex } = useQuery({
     ...driveIndexQueryOptions,
     enabled: open,
   });
-  const [playClick] = useSound(clickSoftSound, { volume: 0.4 });
   const { ids: recentIds } = useRecentNodes();
-
-  const handleOpenChange = useCallback(
-    (nextOpen: boolean) => {
-      if (nextOpen) {
-        playClick();
-      }
-      setOpen(nextOpen);
-    },
-    [playClick]
-  );
-
-  useCommandPaletteHotkey(open, handleOpenChange);
 
   const results = useMemo(() => {
     if (!(driveIndex && query.trim())) {
@@ -53,9 +40,9 @@ export function useCommandPalette() {
   );
 
   const close = useCallback(() => {
-    setOpen(false);
+    onOpenChange(false);
     setQuery("");
-  }, []);
+  }, [onOpenChange]);
   const { goToPage, pages } = useCommandPages(query, close);
 
   const goToNode = useCallback(
@@ -87,8 +74,6 @@ export function useCommandPalette() {
     goToFullSearch,
     goToNode,
     goToPage,
-    handleOpenChange,
-    open,
     pages,
     query,
     recent,

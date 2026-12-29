@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useDeferredValue, useMemo } from "react";
 import { filterResources } from "@/lib/resources/filter";
 import { groupByStage } from "@/lib/resources/group";
 import { searchItems } from "@/lib/resources/search";
@@ -14,8 +14,9 @@ export function useThesisSections(
   tools: ResourceEntry[],
   values: ThesisFilterValues
 ) {
-  const { badge } = values;
-  const q = values.q ?? "";
+  // The filters respond at once while the cards follow a moment later.
+  const badge = useDeferredValue(values.badge);
+  const q = useDeferredValue(values.q ?? "");
 
   const staged = useMemo(
     () =>

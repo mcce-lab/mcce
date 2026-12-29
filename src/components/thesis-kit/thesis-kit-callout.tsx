@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon, SquareTerminalIcon } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { THESIS_KIT_PATH } from "@/config/thesis";
 import { THESIS_KIT_CALLOUT } from "@/config/thesis-kit";
+import { THESIS_KIT_PATH } from "@/config/thesis-paths";
 
 export function ThesisKitCallout() {
   return (

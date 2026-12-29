@@ -1,6 +1,6 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useCallback } from "react";
-import { EDITOR_PATH } from "@/config/pdf-editor";
+import { EDITOR_PATH } from "@/config/editor-path";
 import { closePane, focusPane, swapPanes } from "@/lib/pdf-editor/pane-layout";
 import { openInOtherPane, placeFileOnSide } from "@/lib/pdf-editor/pane-search";
 import type {
