@@ -4,7 +4,7 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { domAnimation, LazyMotion } from "motion/react";
+import { LazyMotion } from "motion/react";
 import { AppErrorBoundary } from "@/components/app-error-boundary";
 import { AppHeader } from "@/components/app-header";
 import { DevToolsPanel } from "@/components/dev-tools-panel";
@@ -34,6 +34,9 @@ import { THEME_INIT_SCRIPT, ThemeProvider } from "@/hooks/use-theme";
 import { buildWebSiteSchema } from "@/lib/seo/schema";
 
 import appCss from "../styles.css?url";
+
+const loadMotionFeatures = () =>
+  import("@/lib/motion-features").then((module) => module.default);
 
 interface RouterContext {
   queryClient: QueryClient;
@@ -254,7 +257,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <body>
         {/* Every `m.*` component in the tree reads its animation and gesture
             support from here, instead of each bundling its own copy. */}
-        <LazyMotion features={domAnimation} strict>
+        <LazyMotion features={loadMotionFeatures} strict>
           <ThemeProvider>
             <SavedNodesProvider>
               <RecentNodesProvider>
